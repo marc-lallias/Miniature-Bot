@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+# Lance l'ingestion depuis n'importe quel répertoire.
+set -euo pipefail
+ROOT="$(cd "$(dirname "$0")/../.." && pwd)"
+PY="$ROOT/Technical/venv/bin/python"
+if [[ ! -x "$PY" ]]; then
+  echo "Environnement Python absent. Crée-le une fois :" >&2
+  echo "  python3 -m venv \"$ROOT/Technical/venv\"" >&2
+  echo "  \"$ROOT/Technical/venv/bin/pip\" install -r \"$ROOT/Technical/requirements.txt\"" >&2
+  exit 1
+fi
+exec "$PY" "$ROOT/Technical/scripts/ingest_youtube.py" "$@"

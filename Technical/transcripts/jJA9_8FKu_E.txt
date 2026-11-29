@@ -1,0 +1,5 @@
+# video_id: jJA9_8FKu_E
+# title: Miniature Painting with Oils -  Three Basic Techniques, One I learned from Bob Ross!
+# channel: Grimdark Compendium
+# status: unavailable
+# reason: IpBlocked: Could not retrieve a transcript for the video https://www.youtube.com/watch?v=jJA9_8FKu_E! This is most likely caused by:

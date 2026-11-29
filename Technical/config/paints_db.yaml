@@ -1,0 +1,1858 @@
+meta:
+  hex_approximate: true
+  note: Les valeurs hex sont des approximations communautaires, pas des mesures officielles des fabricants.
+    Elles servent à regrouper les fiches Paints/By-Hex et à afficher un swatch.
+paints:
+- brand: Citadel
+  name: Abaddon Black
+  type: Acrylique
+  range: Base
+  hex: '030403'
+  hex_approximate: true
+  code: null
+  aliases:
+  - abandon black
+  - abadon black
+  - abbadon black
+  - abbaddon black
+- brand: Citadel
+  name: Corax White
+  type: Acrylique
+  range: Base
+  hex: E6E7E3
+  hex_approximate: true
+  code: null
+  aliases:
+  - corax
+- brand: Citadel
+  name: Celestra Grey
+  type: Acrylique
+  range: Base
+  hex: 99A8AD
+  hex_approximate: true
+  code: null
+  aliases:
+  - celestra grey
+  - celestra gray
+  - celestra
+- brand: Citadel
+  name: Administratum Grey
+  type: Acrylique
+  range: Layer
+  hex: 8F9699
+  hex_approximate: true
+  code: null
+  aliases:
+  - administratum gray
+- brand: Citadel
+  name: Ulthuan Grey
+  type: Acrylique
+  range: Layer
+  hex: C6D3D0
+  hex_approximate: true
+  code: null
+  aliases:
+  - ulthuan gray
+- brand: Citadel
+  name: White Scar
+  type: Acrylique
+  range: Layer
+  hex: FFFFFF
+  hex_approximate: true
+  code: null
+  aliases: []
+- brand: Citadel
+  name: Grey Seer
+  type: Acrylique
+  range: Base
+  hex: A8ADAD
+  hex_approximate: true
+  code: null
+  aliases:
+  - gray seer
+- brand: Citadel
+  name: Corvus Black
+  type: Acrylique
+  range: Base
+  hex: '171717'
+  hex_approximate: true
+  code: null
+  aliases: []
+- brand: Citadel
+  name: Mechanicus Standard Grey
+  type: Acrylique
+  range: Base
+  hex: 3C4A4C
+  hex_approximate: true
+  code: null
+  aliases:
+  - mechanicus standard gray
+  - mechanicus grey
+- brand: Citadel
+  name: Dawnstone
+  type: Acrylique
+  range: Layer
+  hex: '707573'
+  hex_approximate: true
+  code: null
+  aliases: []
+- brand: Citadel
+  name: Eshin Grey
+  type: Acrylique
+  range: Layer
+  hex: 4A4949
+  hex_approximate: true
+  code: null
+  aliases:
+  - eshin gray
+- brand: Citadel
+  name: Dark Reaper
+  type: Acrylique
+  range: Layer
+  hex: 3B5456
+  hex_approximate: true
+  code: null
+  aliases: []
+- brand: Citadel
+  name: Stormvermin Fur
+  type: Acrylique
+  range: Layer
+  hex: '746154'
+  hex_approximate: true
+  code: null
+  aliases: []
+- brand: Citadel
+  name: Macragge Blue
+  type: Acrylique
+  range: Base
+  hex: 0D407F
+  hex_approximate: true
+  code: null
+  aliases:
+  - macrag
+  - mccrag blue
+  - maccrag blue
+  - macrag blue
+- brand: Citadel
+  name: Kantor Blue
+  type: Acrylique
+  range: Base
+  hex: '032757'
+  hex_approximate: true
+  code: null
+  aliases:
+  - canter blue
+  - cantor blue
+- brand: Citadel
+  name: Altdorf Guard Blue
+  type: Acrylique
+  range: Layer
+  hex: 1F54A5
+  hex_approximate: true
+  code: null
+  aliases:
+  - altdorf
+- brand: Citadel
+  name: Calgar Blue
+  type: Acrylique
+  range: Layer
+  hex: 4272B8
+  hex_approximate: true
+  code: null
+  aliases: []
+- brand: Citadel
+  name: Teclis Blue
+  type: Acrylique
+  range: Layer
+  hex: 3877C0
+  hex_approximate: true
+  code: null
+  aliases: []
+- brand: Citadel
+  name: Lothern Blue
+  type: Acrylique
+  range: Layer
+  hex: 34A4D0
+  hex_approximate: true
+  code: null
+  aliases:
+  - lotheren blue
+- brand: Citadel
+  name: Caledor Sky
+  type: Acrylique
+  range: Layer
+  hex: 3A6DB5
+  hex_approximate: true
+  code: null
+  aliases: []
+- brand: Citadel
+  name: Fenrisian Grey
+  type: Acrylique
+  range: Layer
+  hex: 7098B3
+  hex_approximate: true
+  code: null
+  aliases:
+  - fenrisian gray
+- brand: Citadel
+  name: Russ Grey
+  type: Acrylique
+  range: Layer
+  hex: '547588'
+  hex_approximate: true
+  code: null
+  aliases:
+  - russ gray
+- brand: Citadel
+  name: The Fang
+  type: Acrylique
+  range: Base
+  hex: 3B5368
+  hex_approximate: true
+  code: null
+  aliases: []
+- brand: Citadel
+  name: Thunderhawk Blue
+  type: Acrylique
+  range: Layer
+  hex: 396A70
+  hex_approximate: true
+  code: null
+  aliases: []
+- brand: Citadel
+  name: Caliban Green
+  type: Acrylique
+  range: Base
+  hex: 00401E
+  hex_approximate: true
+  code: null
+  aliases: []
+- brand: Citadel
+  name: Waaagh Flesh
+  type: Acrylique
+  range: Base
+  hex: 1E5429
+  hex_approximate: true
+  code: null
+  aliases:
+  - waagh flesh
+  - wag flesh
+  - waaagh
+- brand: Citadel
+  name: Warboss Green
+  type: Acrylique
+  range: Layer
+  hex: 3D7B4B
+  hex_approximate: true
+  code: null
+  aliases: []
+- brand: Citadel
+  name: Skarsnik Green
+  type: Acrylique
+  range: Layer
+  hex: 5F9A4E
+  hex_approximate: true
+  code: null
+  aliases:
+  - skarsnick green
+- brand: Citadel
+  name: Warpstone Glow
+  type: Acrylique
+  range: Layer
+  hex: '177530'
+  hex_approximate: true
+  code: null
+  aliases: []
+- brand: Citadel
+  name: Moot Green
+  type: Acrylique
+  range: Layer
+  hex: 52B236
+  hex_approximate: true
+  code: null
+  aliases: []
+- brand: Citadel
+  name: Death Guard Green
+  type: Acrylique
+  range: Base
+  hex: 6D7249
+  hex_approximate: true
+  code: null
+  aliases:
+  - deathguard green
+- brand: Citadel
+  name: Deathworld Forest
+  type: Acrylique
+  range: Base
+  hex: '556229'
+  hex_approximate: true
+  code: null
+  aliases: []
+- brand: Citadel
+  name: Castellan Green
+  type: Acrylique
+  range: Base
+  hex: 2C3E1F
+  hex_approximate: true
+  code: null
+  aliases: []
+- brand: Citadel
+  name: Loren Forest
+  type: Acrylique
+  range: Layer
+  hex: 50703A
+  hex_approximate: true
+  code: null
+  aliases: []
+- brand: Citadel
+  name: Straken Green
+  type: Acrylique
+  range: Layer
+  hex: 627E3D
+  hex_approximate: true
+  code: null
+  aliases: []
+- brand: Citadel
+  name: Nurgling Green
+  type: Acrylique
+  range: Layer
+  hex: 849C4A
+  hex_approximate: true
+  code: null
+  aliases: []
+- brand: Citadel
+  name: Mephiston Red
+  type: Acrylique
+  range: Base
+  hex: 9B1116
+  hex_approximate: true
+  code: null
+  aliases:
+  - mephiston
+  - mephestone red
+  - mephistone
+- brand: Citadel
+  name: Evil Sunz Scarlet
+  type: Acrylique
+  range: Layer
+  hex: C01418
+  hex_approximate: true
+  code: null
+  aliases:
+  - evil suns scarlet
+  - evil sons scarlet
+- brand: Citadel
+  name: Wild Rider Red
+  type: Acrylique
+  range: Layer
+  hex: EA3B1F
+  hex_approximate: true
+  code: null
+  aliases: []
+- brand: Citadel
+  name: Wazdakka Red
+  type: Acrylique
+  range: Layer
+  hex: 8C1E1E
+  hex_approximate: true
+  code: null
+  aliases:
+  - wasdakka
+- brand: Citadel
+  name: Khorne Red
+  type: Acrylique
+  range: Base
+  hex: 6B0E0E
+  hex_approximate: true
+  code: null
+  aliases:
+  - korn red
+  - corn red
+- brand: Citadel
+  name: Averland Sunset
+  type: Acrylique
+  range: Base
+  hex: FBB81C
+  hex_approximate: true
+  code: null
+  aliases:
+  - averland
+- brand: Citadel
+  name: Yriel Yellow
+  type: Acrylique
+  range: Layer
+  hex: FFD824
+  hex_approximate: true
+  code: null
+  aliases:
+  - uriel yellow
+  - yriel
+- brand: Citadel
+  name: Flash Gitz Yellow
+  type: Acrylique
+  range: Layer
+  hex: FFE14A
+  hex_approximate: true
+  code: null
+  aliases:
+  - flash gits yellow
+  - flash gitz
+- brand: Citadel
+  name: Dorn Yellow
+  type: Acrylique
+  range: Layer
+  hex: FFF5A5
+  hex_approximate: true
+  code: null
+  aliases: []
+- brand: Citadel
+  name: Naggaroth Night
+  type: Acrylique
+  range: Base
+  hex: 3B2B50
+  hex_approximate: true
+  code: null
+  aliases:
+  - nagaroth night
+- brand: Citadel
+  name: Xereus Purple
+  type: Acrylique
+  range: Layer
+  hex: 6D3078
+  hex_approximate: true
+  code: null
+  aliases:
+  - zereus purple
+- brand: Citadel
+  name: Genestealer Purple
+  type: Acrylique
+  range: Layer
+  hex: 7958A3
+  hex_approximate: true
+  code: null
+  aliases: []
+- brand: Citadel
+  name: Pink Horror
+  type: Acrylique
+  range: Layer
+  hex: 903D7B
+  hex_approximate: true
+  code: null
+  aliases: []
+- brand: Citadel
+  name: Emperor's Children
+  type: Acrylique
+  range: Layer
+  hex: C9648A
+  hex_approximate: true
+  code: null
+  aliases:
+  - emperors children
+- brand: Citadel
+  name: Steel Legion Drab
+  type: Acrylique
+  range: Base
+  hex: 5F5337
+  hex_approximate: true
+  code: null
+  aliases: []
+- brand: Citadel
+  name: Tallarn Sand
+  type: Acrylique
+  range: Layer
+  hex: A48A4C
+  hex_approximate: true
+  code: null
+  aliases:
+  - talarn sand
+- brand: Citadel
+  name: Zandri Dust
+  type: Acrylique
+  range: Base
+  hex: 988E5D
+  hex_approximate: true
+  code: null
+  aliases:
+  - zandri
+- brand: Citadel
+  name: Ushabti Bone
+  type: Acrylique
+  range: Layer
+  hex: C6C07A
+  hex_approximate: true
+  code: null
+  aliases:
+  - ushabti
+  - ushabti bone
+- brand: Citadel
+  name: Screaming Skull
+  type: Acrylique
+  range: Layer
+  hex: D1CBA8
+  hex_approximate: true
+  code: null
+  aliases: []
+- brand: Citadel
+  name: Rakarth Flesh
+  type: Acrylique
+  range: Base
+  hex: C9B9A8
+  hex_approximate: true
+  code: null
+  aliases:
+  - rakarth
+- brand: Citadel
+  name: Kislev Flesh
+  type: Acrylique
+  range: Layer
+  hex: D6A875
+  hex_approximate: true
+  code: null
+  aliases: []
+- brand: Citadel
+  name: Cadian Fleshtone
+  type: Acrylique
+  range: Layer
+  hex: C67654
+  hex_approximate: true
+  code: null
+  aliases:
+  - cadian flesh
+- brand: Citadel
+  name: Bugman's Glow
+  type: Acrylique
+  range: Base
+  hex: 81533E
+  hex_approximate: true
+  code: null
+  aliases:
+  - bugmans glow
+  - bugman glow
+- brand: Citadel
+  name: Bestigor Flesh
+  type: Acrylique
+  range: Layer
+  hex: D18B58
+  hex_approximate: true
+  code: null
+  aliases: []
+- brand: Citadel
+  name: Flayed One Flesh
+  type: Acrylique
+  range: Layer
+  hex: E8C8A8
+  hex_approximate: true
+  code: null
+  aliases: []
+- brand: Citadel
+  name: Karak Stone
+  type: Acrylique
+  range: Layer
+  hex: BB9D73
+  hex_approximate: true
+  code: null
+  aliases: []
+- brand: Citadel
+  name: Baneblade Brown
+  type: Acrylique
+  range: Layer
+  hex: 937C5E
+  hex_approximate: true
+  code: null
+  aliases: []
+- brand: Citadel
+  name: Gorthor Brown
+  type: Acrylique
+  range: Layer
+  hex: 6B5040
+  hex_approximate: true
+  code: null
+  aliases: []
+- brand: Citadel
+  name: Rhinox Hide
+  type: Acrylique
+  range: Base
+  hex: 47291B
+  hex_approximate: true
+  code: null
+  aliases:
+  - rhinox
+- brand: Citadel
+  name: Mournfang Brown
+  type: Acrylique
+  range: Base
+  hex: 5E2F1C
+  hex_approximate: true
+  code: null
+  aliases:
+  - mourn fang
+- brand: Citadel
+  name: XV-88
+  type: Acrylique
+  range: Base
+  hex: 72491E
+  hex_approximate: true
+  code: null
+  aliases:
+  - xv88
+  - xv 88
+- brand: Citadel
+  name: Balor Brown
+  type: Acrylique
+  range: Layer
+  hex: 8B5916
+  hex_approximate: true
+  code: null
+  aliases: []
+- brand: Citadel
+  name: Deathclaw Brown
+  type: Acrylique
+  range: Layer
+  hex: B3684A
+  hex_approximate: true
+  code: null
+  aliases: []
+- brand: Citadel
+  name: Skrag Brown
+  type: Acrylique
+  range: Layer
+  hex: 8F4A1F
+  hex_approximate: true
+  code: null
+  aliases: []
+- brand: Citadel
+  name: Tau Light Ochre
+  type: Acrylique
+  range: Layer
+  hex: BF6E1D
+  hex_approximate: true
+  code: null
+  aliases:
+  - tau ochre
+- brand: Citadel
+  name: Jokaero Orange
+  type: Acrylique
+  range: Base
+  hex: C8520B
+  hex_approximate: true
+  code: null
+  aliases:
+  - jokero orange
+- brand: Citadel
+  name: Troll Slayer Orange
+  type: Acrylique
+  range: Layer
+  hex: F16C23
+  hex_approximate: true
+  code: null
+  aliases: []
+- brand: Citadel
+  name: Fire Dragon Bright
+  type: Acrylique
+  range: Layer
+  hex: F0892F
+  hex_approximate: true
+  code: null
+  aliases: []
+- brand: Citadel
+  name: Leadbelcher
+  type: Metallique
+  range: Base
+  hex: '888989'
+  hex_approximate: true
+  code: null
+  aliases:
+  - lead belcher
+  - lead belchers
+- brand: Citadel
+  name: Ironbreaker
+  type: Metallique
+  range: Layer
+  hex: 9A9A9A
+  hex_approximate: true
+  code: null
+  aliases:
+  - iron breaker
+- brand: Citadel
+  name: Runefang Steel
+  type: Metallique
+  range: Layer
+  hex: C1C4C8
+  hex_approximate: true
+  code: null
+  aliases:
+  - rune fang steel
+- brand: Citadel
+  name: Stormhost Silver
+  type: Metallique
+  range: Layer
+  hex: E6E6E6
+  hex_approximate: true
+  code: null
+  aliases: []
+- brand: Citadel
+  name: Iron Warriors
+  type: Metallique
+  range: Base
+  hex: 5A5A5A
+  hex_approximate: true
+  code: null
+  aliases: []
+- brand: Citadel
+  name: Balthasar Gold
+  type: Metallique
+  range: Base
+  hex: 7A5B2B
+  hex_approximate: true
+  code: null
+  aliases:
+  - balthazar gold
+- brand: Citadel
+  name: Retributor Armour
+  type: Metallique
+  range: Base
+  hex: C5A155
+  hex_approximate: true
+  code: null
+  aliases:
+  - retributor armor
+  - retributor
+- brand: Citadel
+  name: Auric Armour Gold
+  type: Metallique
+  range: Layer
+  hex: E6C34A
+  hex_approximate: true
+  code: null
+  aliases:
+  - auric armor gold
+  - auric gold
+- brand: Citadel
+  name: Liberator Gold
+  type: Metallique
+  range: Layer
+  hex: D4AF37
+  hex_approximate: true
+  code: null
+  aliases: []
+- brand: Citadel
+  name: Hashut Copper
+  type: Metallique
+  range: Base
+  hex: 8B4A2B
+  hex_approximate: true
+  code: null
+  aliases: []
+- brand: Citadel
+  name: Sycorax Bronze
+  type: Metallique
+  range: Layer
+  hex: A67C52
+  hex_approximate: true
+  code: null
+  aliases: []
+- brand: Citadel
+  name: Runelord Brass
+  type: Metallique
+  range: Layer
+  hex: B58A3A
+  hex_approximate: true
+  code: null
+  aliases:
+  - rune lord brass
+- brand: Citadel
+  name: Brass Scorpion
+  type: Metallique
+  range: Layer
+  hex: 8B5A2B
+  hex_approximate: true
+  code: null
+  aliases: []
+- brand: Citadel
+  name: Canoptek Alloy
+  type: Metallique
+  range: Layer
+  hex: C5B48C
+  hex_approximate: true
+  code: null
+  aliases: []
+- brand: Citadel
+  name: Nuln Oil
+  type: Wash
+  range: Shade
+  hex: 1A1A1A
+  hex_approximate: true
+  code: null
+  aliases:
+  - null oil
+  - nulan oil
+  - nullin oil
+  - noon oil
+  - nuln
+- brand: Citadel
+  name: Agrax Earthshade
+  type: Wash
+  range: Shade
+  hex: 3B2A1C
+  hex_approximate: true
+  code: null
+  aliases:
+  - agrax
+  - agrax earth shade
+  - agra earthshade
+- brand: Citadel
+  name: Reikland Fleshshade
+  type: Wash
+  range: Shade
+  hex: 6B2E1F
+  hex_approximate: true
+  code: null
+  aliases:
+  - reikland
+  - rhineland flesh shade
+  - reikland flesh shade
+- brand: Citadel
+  name: Seraphim Sepia
+  type: Wash
+  range: Shade
+  hex: 5A3D1F
+  hex_approximate: true
+  code: null
+  aliases:
+  - seraphim
+- brand: Citadel
+  name: Drakenhof Nightshade
+  type: Wash
+  range: Shade
+  hex: 1A2A4A
+  hex_approximate: true
+  code: null
+  aliases:
+  - drakenhof
+  - dragon hof
+- brand: Citadel
+  name: Biel-Tan Green
+  type: Wash
+  range: Shade
+  hex: 1B4D2E
+  hex_approximate: true
+  code: null
+  aliases:
+  - biel tan green
+  - bieltan green
+- brand: Citadel
+  name: Carroburg Crimson
+  type: Wash
+  range: Shade
+  hex: 4A1020
+  hex_approximate: true
+  code: null
+  aliases:
+  - carroburg
+- brand: Citadel
+  name: Druchii Violet
+  type: Wash
+  range: Shade
+  hex: 3A1A3A
+  hex_approximate: true
+  code: null
+  aliases:
+  - druchi violet
+  - druchii
+- brand: Citadel
+  name: Coelia Greenshade
+  type: Wash
+  range: Shade
+  hex: 0A3A3A
+  hex_approximate: true
+  code: null
+  aliases:
+  - coelia
+- brand: Citadel
+  name: Athonian Camoshade
+  type: Wash
+  range: Shade
+  hex: 3A3A1A
+  hex_approximate: true
+  code: null
+  aliases:
+  - athonian
+- brand: Citadel
+  name: Casandora Yellow
+  type: Wash
+  range: Shade
+  hex: B8860B
+  hex_approximate: true
+  code: null
+  aliases:
+  - cassandora yellow
+  - casandora
+- brand: Citadel
+  name: Fuegan Orange
+  type: Wash
+  range: Shade
+  hex: B8470A
+  hex_approximate: true
+  code: null
+  aliases:
+  - fuegan
+- brand: Citadel
+  name: Black Templar
+  type: Contrast
+  range: Contrast
+  hex: 1A1A1A
+  hex_approximate: true
+  code: null
+  aliases: []
+- brand: Citadel
+  name: Skeleton Horde
+  type: Contrast
+  range: Contrast
+  hex: C8B898
+  hex_approximate: true
+  code: null
+  aliases: []
+- brand: Citadel
+  name: Guilliman Flesh
+  type: Contrast
+  range: Contrast
+  hex: C57A5A
+  hex_approximate: true
+  code: null
+  aliases:
+  - gilliman flesh
+  - guilliman
+- brand: Citadel
+  name: Iyanden Yellow
+  type: Contrast
+  range: Contrast
+  hex: F5C211
+  hex_approximate: true
+  code: null
+  aliases:
+  - iyanden
+- brand: Citadel
+  name: Blood Angels Red
+  type: Contrast
+  range: Contrast
+  hex: BB181E
+  hex_approximate: true
+  code: null
+  aliases: []
+- brand: Citadel
+  name: Flesh Tearers Red
+  type: Contrast
+  range: Contrast
+  hex: 4A0E10
+  hex_approximate: true
+  code: null
+  aliases: []
+- brand: Citadel
+  name: Space Wolves Grey
+  type: Contrast
+  range: Contrast
+  hex: 6A8A9A
+  hex_approximate: true
+  code: null
+  aliases:
+  - space wolves gray
+- brand: Citadel
+  name: Talassar Blue
+  type: Contrast
+  range: Contrast
+  hex: 0050A0
+  hex_approximate: true
+  code: null
+  aliases:
+  - talasar blue
+- brand: Citadel
+  name: Dark Angels Green
+  type: Contrast
+  range: Contrast
+  hex: 00502F
+  hex_approximate: true
+  code: null
+  aliases: []
+- brand: Citadel
+  name: Wyldwood
+  type: Contrast
+  range: Contrast
+  hex: 3A2010
+  hex_approximate: true
+  code: null
+  aliases:
+  - wildwood
+  - wyld wood
+- brand: Citadel
+  name: Cygor Brown
+  type: Contrast
+  range: Contrast
+  hex: 4A2010
+  hex_approximate: true
+  code: null
+  aliases: []
+- brand: Citadel
+  name: Gryph-charger Grey
+  type: Contrast
+  range: Contrast
+  hex: 6A7A8A
+  hex_approximate: true
+  code: null
+  aliases:
+  - gryph charger grey
+  - griff charger
+- brand: Citadel
+  name: Basilicanum Grey
+  type: Contrast
+  range: Contrast
+  hex: 4A4A4A
+  hex_approximate: true
+  code: null
+  aliases:
+  - basilicanum gray
+- brand: Citadel
+  name: Apothecary White
+  type: Contrast
+  range: Contrast
+  hex: E8E8E8
+  hex_approximate: true
+  code: null
+  aliases: []
+- brand: Citadel
+  name: Plaguebearer Flesh
+  type: Contrast
+  range: Contrast
+  hex: 8A9A4A
+  hex_approximate: true
+  code: null
+  aliases:
+  - plague bearer flesh
+- brand: Citadel
+  name: Magos Purple
+  type: Contrast
+  range: Contrast
+  hex: 6A3A6A
+  hex_approximate: true
+  code: null
+  aliases: []
+- brand: Citadel
+  name: Volupus Pink
+  type: Contrast
+  range: Contrast
+  hex: C02060
+  hex_approximate: true
+  code: null
+  aliases: []
+- brand: Citadel
+  name: Aethermatic Blue
+  type: Contrast
+  range: Contrast
+  hex: 4AB8C8
+  hex_approximate: true
+  code: null
+  aliases:
+  - athermatic blue
+- brand: Citadel
+  name: Gryph-hound Orange
+  type: Contrast
+  range: Contrast
+  hex: D45820
+  hex_approximate: true
+  code: null
+  aliases:
+  - gryph hound orange
+- brand: Citadel
+  name: Nazdreg Yellow
+  type: Contrast
+  range: Contrast
+  hex: C8A010
+  hex_approximate: true
+  code: null
+  aliases:
+  - nazdreg
+- brand: Citadel
+  name: Militarum Green
+  type: Contrast
+  range: Contrast
+  hex: 4A6A30
+  hex_approximate: true
+  code: null
+  aliases: []
+- brand: Citadel
+  name: Ork Flesh
+  type: Contrast
+  range: Contrast
+  hex: 3A7A30
+  hex_approximate: true
+  code: null
+  aliases: []
+- brand: Citadel
+  name: Darkoath Flesh
+  type: Contrast
+  range: Contrast
+  hex: A07050
+  hex_approximate: true
+  code: null
+  aliases:
+  - dark oath flesh
+- brand: Citadel
+  name: Garaghak's Sewer
+  type: Contrast
+  range: Contrast
+  hex: 5A4020
+  hex_approximate: true
+  code: null
+  aliases:
+  - garaghaks sewer
+  - garaghak sewer
+  - garaghak's sewer
+- brand: Citadel
+  name: Gore-grunta Fur
+  type: Contrast
+  range: Contrast
+  hex: 6B3A20
+  hex_approximate: true
+  code: null
+  aliases:
+  - gore grunta fur
+- brand: Citadel
+  name: Snakebite Leather
+  type: Contrast
+  range: Contrast
+  hex: 8B5A20
+  hex_approximate: true
+  code: null
+  aliases: []
+- brand: Citadel
+  name: Terradon Turquoise
+  type: Contrast
+  range: Contrast
+  hex: 1A6A6A
+  hex_approximate: true
+  code: null
+  aliases: []
+- brand: Citadel
+  name: Thondia Brown
+  type: Contrast
+  range: Contrast
+  hex: 5A3018
+  hex_approximate: true
+  code: null
+  aliases:
+  - thondia
+- brand: Vallejo Model Color
+  name: Black
+  type: Acrylique
+  range: Model Color
+  hex: '000000'
+  hex_approximate: true
+  code: '70.950'
+  aliases:
+  - vallejo black
+- brand: Vallejo Model Color
+  name: White
+  type: Acrylique
+  range: Model Color
+  hex: FFFFFF
+  hex_approximate: true
+  code: '70.951'
+  aliases:
+  - vallejo white
+- brand: Vallejo Model Color
+  name: Deck Tan
+  type: Acrylique
+  range: Model Color
+  hex: C8C0A8
+  hex_approximate: true
+  code: '70.986'
+  aliases:
+  - decktan
+- brand: Vallejo Model Color
+  name: Olive Drab
+  type: Acrylique
+  range: Model Color
+  hex: 4A5A32
+  hex_approximate: true
+  code: '70.887'
+  aliases: []
+- brand: Vallejo Model Color
+  name: Flat Red
+  type: Acrylique
+  range: Model Color
+  hex: C11F2A
+  hex_approximate: true
+  code: '70.957'
+  aliases: []
+- brand: Vallejo Model Color
+  name: Ultramarine
+  type: Acrylique
+  range: Model Color
+  hex: 1A3A8A
+  hex_approximate: true
+  code: '70.839'
+  aliases: []
+- brand: Vallejo Model Color
+  name: Prussian Blue
+  type: Acrylique
+  range: Model Color
+  hex: 1A2A4A
+  hex_approximate: true
+  code: '70.965'
+  aliases: []
+- brand: Vallejo Model Color
+  name: Dark Prussian Blue
+  type: Acrylique
+  range: Model Color
+  hex: 0A1A30
+  hex_approximate: true
+  code: '70.899'
+  aliases: []
+- brand: Vallejo Model Color
+  name: Flat Yellow
+  type: Acrylique
+  range: Model Color
+  hex: F0D000
+  hex_approximate: true
+  code: '70.953'
+  aliases: []
+- brand: Vallejo Model Color
+  name: Iraqi Sand
+  type: Acrylique
+  range: Model Color
+  hex: C8B070
+  hex_approximate: true
+  code: '70.819'
+  aliases: []
+- brand: Vallejo Model Color
+  name: German Cam. Black Brown
+  type: Acrylique
+  range: Model Color
+  hex: 3A2018
+  hex_approximate: true
+  code: '70.822'
+  aliases:
+  - german camouflage black brown
+  - black brown
+- brand: Vallejo Model Color
+  name: Flat Earth
+  type: Acrylique
+  range: Model Color
+  hex: 7A5A38
+  hex_approximate: true
+  code: '70.983'
+  aliases: []
+- brand: Vallejo Model Color
+  name: Green Ochre
+  type: Acrylique
+  range: Model Color
+  hex: A09040
+  hex_approximate: true
+  code: '70.914'
+  aliases: []
+- brand: Vallejo Model Color
+  name: Burnt Umber
+  type: Acrylique
+  range: Model Color
+  hex: 5A3018
+  hex_approximate: true
+  code: '70.941'
+  aliases: []
+- brand: Vallejo Model Color
+  name: Mahogany Brown
+  type: Acrylique
+  range: Model Color
+  hex: 5A2018
+  hex_approximate: true
+  code: '70.846'
+  aliases: []
+- brand: Vallejo Model Color
+  name: Cork Brown
+  type: Acrylique
+  range: Model Color
+  hex: A07040
+  hex_approximate: true
+  code: '70.843'
+  aliases: []
+- brand: Vallejo Model Color
+  name: Leather Brown
+  type: Acrylique
+  range: Model Color
+  hex: 6A3A20
+  hex_approximate: true
+  code: '70.871'
+  aliases: []
+- brand: Vallejo Model Color
+  name: Sunny Skin Tone
+  type: Acrylique
+  range: Model Color
+  hex: E0A070
+  hex_approximate: true
+  code: '70.845'
+  aliases: []
+- brand: Vallejo Model Color
+  name: Basic Skin Tone
+  type: Acrylique
+  range: Model Color
+  hex: D09070
+  hex_approximate: true
+  code: '70.815'
+  aliases: []
+- brand: Vallejo Model Color
+  name: Brown Rose
+  type: Acrylique
+  range: Model Color
+  hex: B07060
+  hex_approximate: true
+  code: '70.803'
+  aliases: []
+- brand: Vallejo Model Color
+  name: Gunmetal Grey
+  type: Metallique
+  range: Model Color
+  hex: 5A5A5C
+  hex_approximate: true
+  code: '70.863'
+  aliases:
+  - gunmetal gray
+  - gunmetal
+- brand: Vallejo Model Color
+  name: Silver
+  type: Metallique
+  range: Model Color
+  hex: C8C8C8
+  hex_approximate: true
+  code: '70.997'
+  aliases: []
+- brand: Vallejo Model Color
+  name: Gold
+  type: Metallique
+  range: Model Color
+  hex: C8A030
+  hex_approximate: true
+  code: '70.996'
+  aliases: []
+- brand: Vallejo Model Color
+  name: Light Grey
+  type: Acrylique
+  range: Model Color
+  hex: B0B0B0
+  hex_approximate: true
+  code: '70.990'
+  aliases:
+  - light gray
+- brand: Vallejo Model Color
+  name: Dark Grey
+  type: Acrylique
+  range: Model Color
+  hex: 4A4A4A
+  hex_approximate: true
+  code: '70.994'
+  aliases:
+  - dark gray
+- brand: Vallejo Model Color
+  name: Neutral Grey
+  type: Acrylique
+  range: Model Color
+  hex: '808080'
+  hex_approximate: true
+  code: '70.992'
+  aliases:
+  - neutral gray
+- brand: Vallejo Model Color
+  name: Sky Grey
+  type: Acrylique
+  range: Model Color
+  hex: A8B0B4
+  hex_approximate: true
+  code: '70.989'
+  aliases:
+  - sky gray
+- brand: Vallejo Model Color
+  name: Deep Sky Blue
+  type: Acrylique
+  range: Model Color
+  hex: 2A6A9A
+  hex_approximate: true
+  code: '70.844'
+  aliases: []
+- brand: Vallejo Model Color
+  name: Carmine Red
+  type: Acrylique
+  range: Model Color
+  hex: 9A1020
+  hex_approximate: true
+  code: '70.908'
+  aliases: []
+- brand: Vallejo Model Color
+  name: Scarlet
+  type: Acrylique
+  range: Model Color
+  hex: D02020
+  hex_approximate: true
+  code: '70.817'
+  aliases: []
+- brand: Vallejo Model Color
+  name: Orange Fire
+  type: Acrylique
+  range: Model Color
+  hex: E05010
+  hex_approximate: true
+  code: '70.851'
+  aliases: []
+- brand: Vallejo Model Color
+  name: Lemon Yellow
+  type: Acrylique
+  range: Model Color
+  hex: F0E040
+  hex_approximate: true
+  code: '70.952'
+  aliases: []
+- brand: Vallejo Model Color
+  name: Flat Green
+  type: Acrylique
+  range: Model Color
+  hex: 2A5A28
+  hex_approximate: true
+  code: '70.968'
+  aliases: []
+- brand: Vallejo Model Color
+  name: Intermediate Green
+  type: Acrylique
+  range: Model Color
+  hex: 4A7A38
+  hex_approximate: true
+  code: '70.891'
+  aliases: []
+- brand: Vallejo Model Color
+  name: Bone White
+  type: Acrylique
+  range: Model Color
+  hex: D8D0B0
+  hex_approximate: true
+  code: '70.918'
+  aliases:
+  - vallejo bone
+- brand: Vallejo Model Color
+  name: Ivory
+  type: Acrylique
+  range: Model Color
+  hex: E8E0C0
+  hex_approximate: true
+  code: '70.918'
+  aliases: []
+- brand: Army Painter
+  name: Matt Black
+  type: Acrylique
+  range: Warpaints
+  hex: 0A0A0A
+  hex_approximate: true
+  code: null
+  aliases: []
+- brand: Army Painter
+  name: Matt White
+  type: Acrylique
+  range: Warpaints
+  hex: F5F5F5
+  hex_approximate: true
+  code: null
+  aliases: []
+- brand: Army Painter
+  name: Dragon Red
+  type: Acrylique
+  range: Warpaints
+  hex: B01018
+  hex_approximate: true
+  code: null
+  aliases: []
+- brand: Army Painter
+  name: Ultramarine Blue
+  type: Acrylique
+  range: Warpaints
+  hex: 1A3A8A
+  hex_approximate: true
+  code: null
+  aliases: []
+- brand: Army Painter
+  name: Goblin Green
+  type: Acrylique
+  range: Warpaints
+  hex: 3A8A28
+  hex_approximate: true
+  code: null
+  aliases: []
+- brand: Army Painter
+  name: Skeleton Bone
+  type: Acrylique
+  range: Warpaints
+  hex: D8C8A0
+  hex_approximate: true
+  code: null
+  aliases: []
+- brand: Army Painter
+  name: Fur Brown
+  type: Acrylique
+  range: Warpaints
+  hex: 6A3A20
+  hex_approximate: true
+  code: null
+  aliases: []
+- brand: Army Painter
+  name: Gun Metal
+  type: Metallique
+  range: Warpaints
+  hex: 5A5A5C
+  hex_approximate: true
+  code: null
+  aliases:
+  - gunmetal
+- brand: Army Painter
+  name: Plate Mail Metal
+  type: Metallique
+  range: Warpaints
+  hex: A0A0A4
+  hex_approximate: true
+  code: null
+  aliases: []
+- brand: Army Painter
+  name: Weapon Bronze
+  type: Metallique
+  range: Warpaints
+  hex: A07030
+  hex_approximate: true
+  code: null
+  aliases: []
+- brand: Army Painter
+  name: Pure Red
+  type: Acrylique
+  range: Warpaints
+  hex: C01818
+  hex_approximate: true
+  code: null
+  aliases: []
+- brand: Army Painter
+  name: Grim Black
+  type: Contrast
+  range: Speedpaint
+  hex: 1A1A1A
+  hex_approximate: true
+  code: null
+  aliases: []
+- brand: Army Painter
+  name: Holy White
+  type: Contrast
+  range: Speedpaint
+  hex: E8E8E8
+  hex_approximate: true
+  code: null
+  aliases: []
+- brand: Army Painter
+  name: Blood Red
+  type: Contrast
+  range: Speedpaint
+  hex: A01018
+  hex_approximate: true
+  code: null
+  aliases: []
+- brand: Army Painter
+  name: Magic Blue
+  type: Contrast
+  range: Speedpaint
+  hex: 1A50A0
+  hex_approximate: true
+  code: null
+  aliases: []
+- brand: Army Painter
+  name: Slaughterer's Gold
+  type: Contrast
+  range: Speedpaint
+  hex: C8A030
+  hex_approximate: true
+  code: null
+  aliases: []
+- brand: Scale75
+  name: Gobi Brown
+  type: Acrylique
+  range: null
+  hex: A07840
+  hex_approximate: true
+  code: null
+  aliases: []
+- brand: Scale75
+  name: Petroleum Grey
+  type: Acrylique
+  range: null
+  hex: 4A5050
+  hex_approximate: true
+  code: null
+  aliases:
+  - petroleum gray
+- brand: Scale75
+  name: Black
+  type: Acrylique
+  range: null
+  hex: 0A0A0A
+  hex_approximate: true
+  code: null
+  aliases: []
+- brand: Scale75
+  name: White
+  type: Acrylique
+  range: null
+  hex: F8F8F8
+  hex_approximate: true
+  code: null
+  aliases: []
+- brand: Abteilung 502
+  name: Burnt Umber
+  type: Huile
+  range: Oil
+  hex: 4A2A18
+  hex_approximate: true
+  code: null
+  aliases:
+  - abt-007
+  - abt007
+- brand: Abteilung 502
+  name: Payne's Grey
+  type: Huile
+  range: Oil
+  hex: 2A3040
+  hex_approximate: true
+  code: null
+  aliases:
+  - paynes grey
+  - payne grey
+  - paynes gray
+- brand: Abteilung 502
+  name: Titanium White
+  type: Huile
+  range: Oil
+  hex: F4F2EA
+  hex_approximate: true
+  code: null
+  aliases: []
+- brand: Abteilung 502
+  name: Yellow Ochre
+  type: Huile
+  range: Oil
+  hex: C89630
+  hex_approximate: true
+  code: null
+  aliases:
+  - yellow ocher
+- brand: Abteilung 502
+  name: Olive Green
+  type: Huile
+  range: Oil
+  hex: 4A5A28
+  hex_approximate: true
+  code: null
+  aliases: []
+- brand: Abteilung 502
+  name: Prussian Blue
+  type: Huile
+  range: Oil
+  hex: 1A2A48
+  hex_approximate: true
+  code: null
+  aliases: []
+- brand: Abteilung 502
+  name: Raw Umber
+  type: Huile
+  range: Oil
+  hex: 5A3A20
+  hex_approximate: true
+  code: null
+  aliases: []
+- brand: Abteilung 502
+  name: Lamp Black
+  type: Huile
+  range: Oil
+  hex: '121212'
+  hex_approximate: true
+  code: null
+  aliases: []
+- brand: Abteilung 502
+  name: Faded Grey
+  type: Huile
+  range: Oil
+  hex: 8A8A88
+  hex_approximate: true
+  code: null
+  aliases:
+  - faded gray
+- brand: Abteilung 502
+  name: Dark Mud
+  type: Huile
+  range: Oil
+  hex: 4A3820
+  hex_approximate: true
+  code: null
+  aliases: []
+- brand: Abteilung 502
+  name: Wash Brown
+  type: Huile
+  range: Oil
+  hex: 5A3018
+  hex_approximate: true
+  code: null
+  aliases: []
+- brand: Abteilung 502
+  name: Neutral Grey
+  type: Huile
+  range: Oil
+  hex: 6A6A6A
+  hex_approximate: true
+  code: null
+  aliases:
+  - neutral gray
+- brand: Winsor & Newton
+  name: Burnt Umber
+  type: Huile
+  range: Oil
+  hex: 4A2A18
+  hex_approximate: true
+  code: null
+  aliases: []
+- brand: Winsor & Newton
+  name: Payne's Grey
+  type: Huile
+  range: Oil
+  hex: 2A3040
+  hex_approximate: true
+  code: null
+  aliases:
+  - paynes grey
+  - paynes gray
+- brand: Winsor & Newton
+  name: Titanium White
+  type: Huile
+  range: Oil
+  hex: F4F2EA
+  hex_approximate: true
+  code: null
+  aliases: []
+- brand: Winsor & Newton
+  name: Yellow Ochre
+  type: Huile
+  range: Oil
+  hex: C89630
+  hex_approximate: true
+  code: null
+  aliases: []
+- brand: Winsor & Newton
+  name: Raw Umber
+  type: Huile
+  range: Oil
+  hex: 5A3A20
+  hex_approximate: true
+  code: null
+  aliases: []
+- brand: Winsor & Newton
+  name: Ivory Black
+  type: Huile
+  range: Oil
+  hex: 1A1A1A
+  hex_approximate: true
+  code: null
+  aliases: []
+- brand: Winsor & Newton
+  name: Sap Green
+  type: Huile
+  range: Oil
+  hex: 2A5A28
+  hex_approximate: true
+  code: null
+  aliases: []
+- brand: Winsor & Newton
+  name: Prussian Blue
+  type: Huile
+  range: Oil
+  hex: 1A2A48
+  hex_approximate: true
+  code: null
+  aliases: []
+- brand: Winsor & Newton
+  name: Burnt Sienna
+  type: Huile
+  range: Oil
+  hex: 8A3A18
+  hex_approximate: true
+  code: null
+  aliases: []
+- brand: Pro Acryl
+  name: Black
+  type: Acrylique
+  range: null
+  hex: 0A0A0A
+  hex_approximate: true
+  code: null
+  aliases: []
+- brand: Pro Acryl
+  name: White
+  type: Acrylique
+  range: null
+  hex: F8F8F8
+  hex_approximate: true
+  code: null
+  aliases: []
+- brand: Pro Acryl
+  name: Bold Titanium White
+  type: Acrylique
+  range: null
+  hex: FFFFFF
+  hex_approximate: true
+  code: null
+  aliases: []
+- brand: Pro Acryl
+  name: Orange
+  type: Acrylique
+  range: null
+  hex: E05A10
+  hex_approximate: true
+  code: null
+  aliases: []
+- brand: Citadel
+  name: Chaos Black
+  type: Primer
+  range: Primer
+  hex: 0A0A0A
+  hex_approximate: true
+  code: null
+  aliases:
+  - chaos black spray
+- brand: Citadel
+  name: Wraithbone
+  type: Primer
+  range: Primer
+  hex: D8CDB0
+  hex_approximate: true
+  code: null
+  aliases:
+  - wraith bone
+- brand: Vallejo
+  name: Black Primer
+  type: Primer
+  range: Primer
+  hex: 0A0A0A
+  hex_approximate: true
+  code: null
+  aliases:
+  - vallejo primer black
+- brand: Vallejo
+  name: White Primer
+  type: Primer
+  range: Primer
+  hex: F5F5F5
+  hex_approximate: true
+  code: null
+  aliases: []
+- brand: Army Painter
+  name: Uniform Grey Primer
+  type: Primer
+  range: Primer
+  hex: 6A6A6A
+  hex_approximate: true
+  code: null
+  aliases:
+  - uniform gray primer

@@ -1,0 +1,381 @@
+# Techniques reconnues (FR + EN + alias ASR). Les fiches sont dans Techniques/<slug>.md
+techniques:
+  - slug: dry-brush
+    name: Dry brush
+    name_fr: Brossage à sec
+    aliases:
+      - drybrush
+      - dry-brush
+      - dry brushing
+      - dry-brushing
+      - dry brush
+      - drybrushed
+      - drybrushes
+      - brossage à sec
+      - brossage a sec
+      - brosse à sec
+      - brosse a sec
+    description: >
+      On charge très peu de peinture presque sèche sur une brosse (souvent ronde
+      et souple), on retire l'excédent sur un sopalin, puis on balaie les reliefs
+      pour n'accrocher que les arêtes et textures.
+
+  - slug: glacis
+    name: Glaze
+    name_fr: Glacis
+    aliases:
+      - glaze
+      - glazing
+      - glazed
+      - glazes
+      - glacis
+      - glaçage
+    description: >
+      Peinture très diluée, appliquée en voiles transparents pour teinter, unifier
+      ou fondre une transition sans masquer les couches du dessous.
+
+  - slug: osl
+    name: OSL
+    name_fr: OSL
+    aliases:
+      - osl
+      - object source lighting
+      - object-source lighting
+      - éclairage de source
+      - eclairage de source
+      - lumière de source
+    description: >
+      Object Source Lighting : on peint la lumière comme si elle venait d'une
+      source visible sur la figurine (lanterne, arme énergétique, sort), avec
+      des dégradés colorés sur les surfaces exposées et des ombres ailleurs.
+
+  - slug: wet-blending
+    name: Wet blending
+    name_fr: Wet blending
+    aliases:
+      - wet blending
+      - wet-blending
+      - wet blend
+      - wetblending
+      - fondu humide
+      - fondus humides
+      - blending wet
+    description: >
+      Deux (ou plus) teintes encore humides sont travaillées l'une dans l'autre
+      sur la figurine pour obtenir un dégradé fluide. Demande une peinture qui
+      ne sèche pas trop vite, souvent aidée par une palette humide.
+
+  - slug: feathering
+    name: Feathering
+    name_fr: Feathering
+    aliases:
+      - feathering
+      - feather
+      - feathers
+      - plumage de peinture
+    description: >
+      On dépose une couleur puis on « plume » le bord avec un pinceau légèrement
+      humide pour adoucir la transition, souvent par petits va-et-vient.
+
+  - slug: stippling
+    name: Stippling
+    name_fr: Pointillage
+    aliases:
+      - stippling
+      - stipple
+      - stippled
+      - pointillage
+      - pointillisme
+      - tamponnage
+    description: >
+      Application par petits points ou tamponnages pour texturer (peau, pierre,
+      corrosion) ou pour construire un dégradé grainé.
+
+  - slug: zenithal
+    name: Zenithal
+    name_fr: Zénithal
+    aliases:
+      - zenithal
+      - zénithal
+      - zenithal highlight
+      - zenithal highlighting
+      - zenithal prime
+      - zenithal priming
+      - cenaphil
+      - cenithal
+      - xenithal
+      - circular prime
+      - circle prime
+      - sous-couche zénithale
+      - sous-couche zenithale
+    description: >
+      Sous-couche ou éclairage simulé depuis le « zénith » : souvent un apprêt
+      sombre, puis un passage plus clair depuis le haut, pour pré-mapper volumes
+      et ombres avant la couleur.
+
+  - slug: edge-highlight
+    name: Edge highlight
+    name_fr: Liseré
+    aliases:
+      - edge highlight
+      - edge highlighting
+      - edge-highlight
+      - edge highlights
+      - edgehighlight
+      - liseré
+      - lisere
+      - liserés
+      - liseres
+      - highlight de bord
+      - highlights de bord
+    description: >
+      Ligne claire tracée sur les arêtes pour faire lire les volumes, typique
+      des figurines de jeu (armures, plaques, lames).
+
+  - slug: nmm
+    name: NMM
+    name_fr: NMM
+    aliases:
+      - nmm
+      - non-metallic metal
+      - non metallic metal
+      - nonmetallic metal
+      - métal non métallique
+      - metal non metallique
+    description: >
+      Non-Metallic Metal : on imite un métal poli avec des peintures non
+      métalliques, en sculptant des dégradés, des reflets francs et des arêtes
+      très claires.
+
+  - slug: tmm
+    name: TMM
+    name_fr: TMM
+    aliases:
+      - tmm
+      - true metallic metal
+      - true-metallic metal
+      - natural metal
+      - métal vrai
+      - metallique vrai
+    description: >
+      True Metallic Metal : on utilise des peintures métalliques, puis ombres,
+      glacis et liserés pour donner du volume au pigment brillant.
+
+  - slug: layering
+    name: Layering
+    name_fr: Layering
+    aliases:
+      - layering
+      - layered
+      - layers of paint
+      - couche successive
+      - couches successives
+      - par couches
+    description: >
+      Superposition de couches de plus en plus claires (ou sombres), souvent
+      progressivement plus petites, pour construire un dégradé contrôlé.
+
+  - slug: lavis
+    name: Wash
+    name_fr: Lavis
+    aliases:
+      - wash
+      - washes
+      - washing
+      - pin wash
+      - pin-wash
+      - shade
+      - shades
+      - shading
+      - lavis
+      - lavis d'ombre
+      - encre de creux
+    description: >
+      Peinture très fluide (wash/shade) qui se loge dans les creux pour souligner
+      les détails. Un pin wash cible seulement les recoins, un lavis global teinte
+      toute la surface.
+
+  - slug: airbrush
+    name: Airbrush
+    name_fr: Aérographe
+    aliases:
+      - airbrush
+      - air brushing
+      - air-brush
+      - airbrushed
+      - aérographe
+      - aerographe
+      - aérographie
+      - aerographie
+    description: >
+      Projection de peinture diluée à l'air comprimé, idéale pour dégradés
+      larges, pré-ombrage, vernis et sous-couches uniformes.
+
+  - slug: slapchop
+    name: Slapchop
+    name_fr: Slapchop
+    aliases:
+      - slapchop
+      - slap chop
+      - slap-chop
+    description: >
+      Méthode rapide : sous-couche sombre, brossage à sec (et souvent un passage
+      blanc), puis contrast/speedpaint par-dessus pour que les volumes pré-peints
+      transparaissent.
+
+  - slug: contraste
+    name: Contrast / Speedpaint
+    name_fr: Contraste / Speedpaint
+    aliases:
+      - contrast paint
+      - contrast paints
+      - contrast colour
+      - contrast color
+      - speedpaint
+      - speed paint
+      - speedpaints
+      - xpress color
+      - xpress colour
+      - peinture contrast
+    description: >
+      Peintures auto-ombrantes (Contrast, Speedpaint, Xpress, etc.) : un passage
+      se dépose plus sombre dans les creux et plus léger sur les reliefs.
+
+  - slug: palette-humide
+    name: Wet palette
+    name_fr: Palette humide
+    aliases:
+      - wet palette
+      - wet-palette
+      - stay-wet palette
+      - palette humide
+      - palettes humides
+    description: >
+      Palette avec une éponge humide et un papier semi-perméable qui garde la
+      peinture ouverte pendant des heures et facilite diluation et mélanges.
+
+  - slug: chipping
+    name: Chipping
+    name_fr: Écaillage
+    aliases:
+      - chipping
+      - chips
+      - paint chips
+      - écaillage
+      - ecaillage
+      - éclats de peinture
+    description: >
+      Simulation d'écailles et d'usure (éponge, poil de pinceau, pochoir,
+      hairspray) pour laisser transparaître une couche inférieure.
+
+  - slug: eponge
+    name: Sponge weathering
+    name_fr: Technique de l'éponge
+    aliases:
+      - sponge weathering
+      - sponging
+      - sponge chipping
+      - éponge
+      - eponge
+      - tampon éponge
+    description: >
+      Tamponnage à l'éponge pour texture, écaillage ou mousse/lichens, en
+      contrôlant la charge de peinture pour éviter les gros blobs.
+
+  - slug: recess-shade
+    name: Recess shading
+    name_fr: Ombrage des creux
+    aliases:
+      - recess shading
+      - recess shade
+      - recess-shade
+      - ombrage des creux
+      - ombre des creux
+    description: >
+      On applique l'ombre uniquement dans les recoins (pin wash ou pinceau fin)
+      pour garder les surfaces propres tout en lisant le détail.
+
+  - slug: filtre
+    name: Filter
+    name_fr: Filtre
+    aliases:
+      - filter
+      - filters
+      - oil filter
+      - enamel filter
+      - filtre
+      - filtres
+    description: >
+      Voile très transparent (souvent huile ou émail) pour unifier une surface,
+      décaler une teinte ou tacher légèrement sans détruire le travail en dessous.
+
+  - slug: sketch
+    name: Sketch style
+    name_fr: Style sketch
+    aliases:
+      - sketch style
+      - sketching
+      - sketch
+      - style sketch
+    description: >
+      On bloque d'abord les volumes en valeurs (clair/sombre) de façon assez
+      graphique, puis on raffine couleurs et transitions par-dessus.
+
+  - slug: volumetrique
+    name: Volumetric highlighting
+    name_fr: Éclairage volumétrique
+    aliases:
+      - volumetric highlighting
+      - volumetric light
+      - volumetric lighting
+      - éclairage volumétrique
+      - eclairage volumetrique
+      - volumes
+    description: >
+      Les lumières et ombres suivent la forme 3D de l'objet (où la lumière
+      frapperait vraiment) plutôt qu'un simple liseré systématique sur chaque arête.
+
+  - slug: sous-couche
+    name: Priming
+    name_fr: Sous-couche
+    aliases:
+      - priming
+      - primed
+      - primer
+      - primers
+      - undercoat
+      - undercoating
+      - sous-couche
+      - sous couche
+      - apprêt
+      - appret
+    description: >
+      Première couche d'accroche (bombe, aérographe ou pinceau) qui scelle le
+      support et pose la valeur de départ (noir, blanc, gris, zénithal, couleur).
+
+  - slug: deux-couches-fines
+    name: Two thin coats
+    name_fr: Deux couches fines
+    aliases:
+      - two thin coats
+      - two thin layers
+      - deux couches fines
+      - plusieurs couches fines
+    description: >
+      Plusieurs couches fines plutôt qu'une couche épaisse, pour garder le détail
+      de la sculpture et éviter les amas. (À ne pas confondre avec la marque
+      « Two Thin Coats ».)
+
+  - slug: pre-ombrage
+    name: Pre-shading
+    name_fr: Pré-ombrage
+    aliases:
+      - pre-shading
+      - preshading
+      - pre shading
+      - pré-ombrage
+      - pre-ombrage
+      - préombrage
+    description: >
+      On pose ombres et lumières (souvent à l'aérographe) avant les couleurs
+      locales, qui restent ensuite un peu translucides pour laisser lire ce pré-mapping.

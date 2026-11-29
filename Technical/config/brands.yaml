@@ -1,0 +1,194 @@
+# Marques reconnues par l'extracteur heuristique (noms + alias ASR).
+# L'ordre compte : les formes les plus longues sont testées en premier.
+brands:
+  - id: Citadel
+    aliases:
+      - Citadel Colour
+      - Citadel Color
+      - Citadel
+      - Games Workshop
+      - Game Workshop
+      - GW paints
+      - GW paint
+  - id: Vallejo Model Color
+    aliases:
+      - Vallejo Model Colour
+      - Vallejo Model Color
+      - Vallejo Model
+  - id: Vallejo Game Color
+    aliases:
+      - Vallejo Game Colour
+      - Vallejo Game Color
+      - Vallejo Game
+  - id: Vallejo Model Air
+    aliases:
+      - Vallejo Model Air
+  - id: Vallejo Metal Color
+    aliases:
+      - Vallejo Metal Colour
+      - Vallejo Metal Color
+      - Vallejo Metal
+  - id: Vallejo Xpress
+    aliases:
+      - Vallejo Xpress Color
+      - Vallejo Xpress Colour
+      - Vallejo Xpress
+      - Xpress Color
+      - Xpress Colour
+  - id: Vallejo
+    aliases:
+      - Vallejo
+      - Valejo
+      - Valjeo
+      - Vallejio
+  - id: Army Painter
+    aliases:
+      - The Army Painter
+      - Army Painter
+      - Warpaints Fanatic
+      - Warpaint Fanatic
+      - Warpaints
+      - Warpaint
+      - Speedpaint 2.0
+      - Speedpaint
+      - Speed Paint
+  - id: AK Interactive
+    aliases:
+      - AK Interactive
+      - AK 3rd Generation
+      - AK 3rd Gen
+      - AK Third Generation
+      - AK 3rd
+      - AK Interactive 3G
+      - AK 3G
+  - id: Scale75
+    aliases:
+      - Scale 75
+      - Scale75
+      - Scale75 Instant
+      - Scalecolor
+      - Scale Color
+  - id: Pro Acryl
+    aliases:
+      - Pro Acryl
+      - ProAcryl
+      - Pro-Acryl
+      - Monument Pro Acryl
+  - id: Monument
+    aliases:
+      - Monument Hobbies
+      - Monument 1-Step
+      - Monument
+  - id: Two Thin Coats
+    aliases:
+      - Two Thin Coats
+      - TwoThinCoats
+      - 2 Thin Coats
+  - id: Humbrol
+    aliases:
+      - Humbrol
+  - id: Tamiya
+    aliases:
+      - Tamiya
+      - Tamiya Acrylic
+      - Tamiya Color
+  - id: Revell
+    aliases:
+      - Revell
+      - Revell Aqua
+  - id: Gunze/Mr Hobby
+    aliases:
+      - Mr Hobby
+      - Mr. Hobby
+      - Mr.Hobby
+      - Gunze Sangyo
+      - Gunze
+      - Mr Color
+      - Mr. Color
+      - Mr Colour
+      - Mr Aqueous
+      - Aqueous Hobby Color
+  - id: Kimera
+    aliases:
+      - Kimera Kolors
+      - Kimera Colors
+      - Kimera Colours
+      - Kimera
+  - id: P3
+    aliases:
+      - Formula P3
+      - P3 Pure Metal
+      - P3 Paints
+      - Privateer Press P3
+  - id: Reaper
+    aliases:
+      - Reaper MSP
+      - Reaper Master Series
+      - Reaper Miniatures
+      - Reaper
+  - id: Golden
+    aliases:
+      - Golden Fluid
+      - Golden SoFlat
+      - Golden Heavy Body
+      - Golden Acrylic
+      - Golden
+  - id: Liquitex
+    aliases:
+      - Liquitex
+  - id: Duncan Rhodes
+    aliases:
+      - Duncan Rhodes
+      - Two Thin Coats Duncan
+  - id: Green Stuff World
+    aliases:
+      - Green Stuff World
+      - GSW
+  - id: Turbo Dork
+    aliases:
+      - Turbo Dork
+      - Turbodork
+  - id: Colour Forge
+    aliases:
+      - Colour Forge
+      - Color Forge
+  - id: Badger
+    aliases:
+      - Badger Stynylrez
+      - Stynylrez
+      - Badger
+
+  - id: Abteilung 502
+    aliases:
+      - Abteilung 502
+      - Abteilung502
+      - Abt502
+      - Abt 502
+      - 502 Abteilung
+      - Abteilung
+  - id: Winsor & Newton
+    aliases:
+      - Winsor and Newton
+      - Winsor & Newton
+      - Windsor and Newton
+      - Windsor & Newton
+      - W&N
+      - W and N
+  - id: Villainy Ink
+    aliases:
+      - Villainy Ink
+      - Villain Ink
+      - Villainy
+      - Goons Grime
+      - Goon's Grime
+  - id: MIG
+    aliases:
+      - AMMO by MIG
+      - Ammo MIG
+      - MIG Jimenez
+      - MIG Productions
+      - AK MIG
+      - Oilbrusher
+      - Oil brushers
+  - id: 3050 Paints
+    aliases: []

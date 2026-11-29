@@ -1,0 +1,8 @@
+{
+  "video_id": "thisidisbad",
+  "title": "thisidisbad",
+  "channel": null,
+  "status": "unavailable",
+  "reason": "VideoUnavailable: Could not retrieve a transcript for the video https://www.youtube.com/watch?v=thisidisbad! This is most likely caused by:",
+  "snippets": []
+}

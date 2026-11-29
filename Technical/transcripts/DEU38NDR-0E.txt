@@ -1,0 +1,5 @@
+# video_id: DEU38NDR-0E
+# title: Oil Dot Filtering: The Ultimate Upgrade for Your Warhammer Vehicles
+# channel: Cult of Paint
+# status: unavailable
+# reason: IpBlocked: Could not retrieve a transcript for the video https://www.youtube.com/watch?v=DEU38NDR-0E! This is most likely caused by:

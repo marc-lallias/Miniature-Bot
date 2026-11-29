@@ -1,0 +1,231 @@
+{
+  "video_id": "VlNb85f05yw",
+  "title": "How to Paint BONE, HORNS & TUSKS | Army Painting | Our Technique Toolbox Top Tips",
+  "channel": "Cult of Paint",
+  "url": "https://www.youtube.com/watch?v=VlNb85f05yw",
+  "date_added": "2026-11-29",
+  "status": "ok",
+  "transcript_status": "blocked",
+  "status_reason": "RequestBlocked: Could not retrieve a transcript for the video https://www.youtube.com/watch?v=VlNb85f05yw! This is most likely caused by: YouTube is blocking requests from your IP (datacenter / trop de requêtes). Un fetch avait réussi plus tôt dans la session mais n'avait pas encore été persisté.",
+  "language": null,
+  "is_generated": null,
+  "thumbnail_url": "https://img.youtube.com/vi/VlNb85f05yw/maxresdefault.jpg",
+  "thumbnail_local": "Videos/attachments/VlNb85f05yw.jpg",
+  "transcript_file": "Technical/transcripts/VlNb85f05yw.txt",
+  "extraction_source": "manual+description",
+  "manual_edits": true,
+  "paints": [
+    {
+      "brand": "Citadel",
+      "type": "Contrast",
+      "name": "Plaguebearer Flesh",
+      "code": null,
+      "hex": "#8A9A4A",
+      "mention_context": "Liste officielle « Paints Used » dans la description YouTube (GW)."
+    },
+    {
+      "brand": "Citadel",
+      "type": "Acrylique",
+      "name": "Karak Stone",
+      "code": null,
+      "hex": "#BB9D73",
+      "mention_context": "Liste officielle « Paints Used » (GW, Layer)."
+    },
+    {
+      "brand": "Citadel",
+      "type": "Contrast",
+      "name": "Wyldwood",
+      "code": null,
+      "hex": "#3A2010",
+      "mention_context": "Liste officielle « Paints Used » (GW)."
+    },
+    {
+      "brand": "Citadel",
+      "type": "Contrast",
+      "name": "Thondia Brown",
+      "code": null,
+      "hex": "#5A3018",
+      "mention_context": "Liste officielle « Paints Used » (GW)."
+    },
+    {
+      "brand": "Citadel",
+      "type": "Contrast",
+      "name": "Garaghak's Sewer",
+      "code": null,
+      "hex": "#5A4020",
+      "mention_context": "Liste officielle « Paints Used » (GW — « Garaghaks Sewer » dans la description)."
+    },
+    {
+      "brand": "Citadel",
+      "type": "Contrast",
+      "name": "Skeleton Horde",
+      "code": null,
+      "hex": "#C8B898",
+      "mention_context": "Liste officielle « Paints Used » (GW)."
+    },
+    {
+      "brand": "Vallejo Model Color",
+      "type": "Acrylique",
+      "name": "Deck Tan",
+      "code": "70.986",
+      "hex": "#C8C0A8",
+      "mention_context": "Liste officielle « Paints Used » (VMC)."
+    },
+    {
+      "brand": "Vallejo Model Color",
+      "type": "Acrylique",
+      "name": "Olive Drab",
+      "code": "70.887",
+      "hex": "#4A5A32",
+      "mention_context": "Liste officielle « Paints Used » (VMC)."
+    },
+    {
+      "brand": "Vallejo Model Color",
+      "type": "Acrylique",
+      "name": "Black",
+      "code": "70.950",
+      "hex": "#000000",
+      "mention_context": "Liste officielle « Paints Used » (VMC)."
+    },
+    {
+      "brand": "Scale75",
+      "type": "Acrylique",
+      "name": "Gobi Brown",
+      "code": null,
+      "hex": "#A07840",
+      "mention_context": "Liste officielle « Paints Used » (S75)."
+    }
+  ],
+  "steps": [],
+  "painter_comments": [],
+  "techniques": [
+    {
+      "slug": "contraste",
+      "name": "Contrast / Speedpaint",
+      "name_fr": "Contraste / Speedpaint"
+    }
+  ],
+  "tags": [
+    "os",
+    "cornes",
+    "defenses",
+    "bone",
+    "cult-of-paint",
+    "age-of-sigmar",
+    "skaven",
+    "warcrow",
+    "orks",
+    "citadel",
+    "vallejo-model-color",
+    "scale75",
+    "contrast",
+    "tutoriel"
+  ],
+  "pieces": [
+    {
+      "id": "bone",
+      "name": "Os (chapitre Bone, 00:50–10:06)",
+      "description": "Premier volet technique : peindre l'os. Figurines visibles dans la vidéo : Orc Whitemane (Warcrow) et Vizzik Skour (AoS). Sans transcription, les peintures ne sont pas réparties ici par figurine — voir la liste globale, très typée Contrast + couches ocres.",
+      "paints": [],
+      "tools": [
+        "Palette humide Redgrass (lien en description)",
+        "Pinceaux Artis Opus (lien en description)"
+      ],
+      "steps": [
+        {
+          "order": 1,
+          "title": "Démonstration os",
+          "text": "Chapitre « Bone ». Recette parlée non transcrits : à compléter depuis Technical/transcripts/VlNb85f05yw.txt dès que les sous-titres sont disponibles.",
+          "timestamp": "00:50",
+          "timestamp_end": "10:06",
+          "paints": [],
+          "dilution": null,
+          "tools": [],
+          "duration": "environ 9 min de démonstration",
+          "tips": []
+        }
+      ]
+    },
+    {
+      "id": "tusks",
+      "name": "Défenses (chapitre Tusks, 10:06–13:19)",
+      "description": "Deuxième approche : défenses. Même réserve : pas d'ordre de couches oral capturé.",
+      "paints": [],
+      "tools": [],
+      "steps": [
+        {
+          "order": 1,
+          "title": "Démonstration défenses",
+          "text": "Chapitre « Tusks ». À détailler depuis la transcription.",
+          "timestamp": "10:06",
+          "timestamp_end": "13:19",
+          "paints": [],
+          "dilution": null,
+          "tools": [],
+          "duration": "environ 3 min",
+          "tips": []
+        }
+      ]
+    },
+    {
+      "id": "horns",
+      "name": "Cornes (chapitre Horns, 13:19–20:45)",
+      "description": "Troisième approche : cornes, puis résultats et retours (20:45).",
+      "paints": [],
+      "tools": [],
+      "steps": [
+        {
+          "order": 1,
+          "title": "Démonstration cornes",
+          "text": "Chapitre « Horns ». À détailler depuis la transcription.",
+          "timestamp": "13:19",
+          "timestamp_end": "20:45",
+          "paints": [],
+          "dilution": null,
+          "tools": [],
+          "duration": "environ 7 min",
+          "tips": []
+        },
+        {
+          "order": 2,
+          "title": "Résultats et réflexions",
+          "text": "Chapitre « Final results and reflections ».",
+          "timestamp": "20:45",
+          "paints": [],
+          "dilution": null,
+          "tools": [],
+          "duration": null,
+          "tips": []
+        }
+      ]
+    }
+  ],
+  "overview": "Henry (Cult of Paint) présente plusieurs façons de peindre l'os, les défenses et les cornes sur des figurines de jeu. Il travaille notamment un Orc Whitemane (Warcrow) et le Verminlord skaven Vizzik Skour (Warhammer Age of Sigmar). La description officielle liste les peintures ; les chapitres découpent la vidéo en Os / Défenses / Cornes. Les sous-titres n'ont pas pu être conservés (blocage IP YouTube après un fetch éphémère) : le plan ci-dessous suit les chapitres et la liste de peintures officielle, sans inventer dilutions ni ordre exact par figurine.",
+  "chapters": [
+    {
+      "time": "00:00",
+      "title": "Intro"
+    },
+    {
+      "time": "00:50",
+      "title": "Bone (os)"
+    },
+    {
+      "time": "10:06",
+      "title": "Tusks (défenses)"
+    },
+    {
+      "time": "13:19",
+      "title": "Horns (cornes)"
+    },
+    {
+      "time": "20:45",
+      "title": "Final results and reflections"
+    }
+  ],
+  "tools": [
+    "Palette humide Redgrass Games",
+    "Pinceaux Artis Opus"
+  ],
+  "notes": "Peintures et chapitres repris mot à mot de la description YouTube officielle (hex approximatifs via Technical/config/paints_db.yaml). Les sous-titres ont bien été obtenus une première fois (piste en auto-générée, 659 extraits, ~25 000 caractères ; intro : « hi everyone it's Henry here and in this video I'm going to take you through a few different ways that you can paint up bone tusks and horn on your gaming Miniatures… ») puis un second fetch a été bloqué (RequestBlocked) avant sauvegarde du fichier complet. Relancer l'ingest quand les sous-titres sont accessibles, compléter ce JSON, puis `Technical/scripts/ingest --render-only`."
+}

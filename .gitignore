@@ -424,3 +424,29 @@ FodyWeavers.xsd
 
 # Official VS Code C# Dev Kit Extension exclusion
 #*.lscache
+
+
+# ----- Miniature vault / Python / Obsidian (ajouté en fusionnant avec le dépôt existant) -----
+# Python / pipeline
+Technical/venv/
+**/__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+*~
+*.swp
+
+# Obsidian runtime (keep any app/community settings we may add later)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache/
+.obsidian/plugins/
+
+# Secrets — never commit cookies used as a transcript workaround
+Technical/config/cookies.txt
+*.cookies.txt
+.env

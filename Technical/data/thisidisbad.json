@@ -1,0 +1,27 @@
+{
+  "video_id": "thisidisbad",
+  "title": "thisidisbad (test — vidéo introuvable)",
+  "channel": null,
+  "url": "https://www.youtube.com/watch?v=thisidisbad",
+  "date_added": "2026-11-29",
+  "status": "inaccessible",
+  "transcript_status": "missing",
+  "status_reason": "oEmbed HTTP 400 ; VideoUnavailable: Could not retrieve a transcript for the video https://www.youtube.com/watch?v=thisidisbad! This is most likely caused by:",
+  "language": null,
+  "is_generated": null,
+  "thumbnail_url": "https://img.youtube.com/vi/thisidisbad/hqdefault.jpg",
+  "thumbnail_local": null,
+  "transcript_file": "Technical/transcripts/thisidisbad.txt",
+  "extraction_source": "none",
+  "manual_edits": true,
+  "paints": [],
+  "steps": [],
+  "painter_comments": [],
+  "techniques": [],
+  "tags": [
+    "test",
+    "inaccessible"
+  ],
+  "pieces": [],
+  "notes": "Identifiant 11 caractères inexistant, saisi via youtu.be (test de repli). oEmbed HTTP 400 + VideoUnavailable. Le pipeline ne doit pas planter."
+}

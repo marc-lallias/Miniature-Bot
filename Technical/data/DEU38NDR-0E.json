@@ -1,0 +1,137 @@
+{
+  "video_id": "DEU38NDR-0E",
+  "title": "Oil Dot Filtering: The Ultimate Upgrade for Your Warhammer Vehicles",
+  "channel": "Cult of Paint",
+  "url": "https://www.youtube.com/watch?v=DEU38NDR-0E",
+  "date_added": "2026-11-29",
+  "status": "ok",
+  "transcript_status": "blocked",
+  "status_reason": "IpBlocked: Could not retrieve a transcript for the video https://www.youtube.com/watch?v=DEU38NDR-0E! This is most likely caused by: YouTube is blocking requests from your IP (datacenter / trop de requêtes). Un fetch avait réussi plus tôt dans la session mais n'avait pas encore été persisté.",
+  "language": null,
+  "is_generated": null,
+  "thumbnail_url": "https://img.youtube.com/vi/DEU38NDR-0E/maxresdefault.jpg",
+  "thumbnail_local": "Videos/attachments/DEU38NDR-0E.jpg",
+  "transcript_file": "Technical/transcripts/DEU38NDR-0E.txt",
+  "extraction_source": "manual+description",
+  "manual_edits": true,
+  "paints": [],
+  "steps": [],
+  "painter_comments": [
+    {
+      "text": "Henry présente l'oil dot filtering comme l'une de ses techniques favorites pour ajouter du détail sur ce Fellblade.",
+      "timestamp": "00:00",
+      "piece": "fellblade-death-guard"
+    }
+  ],
+  "techniques": [
+    {
+      "slug": "filtre",
+      "name": "Filter",
+      "name_fr": "Filtre"
+    },
+    {
+      "slug": "lavis",
+      "name": "Wash",
+      "name_fr": "Lavis"
+    },
+    {
+      "slug": "recess-shade",
+      "name": "Recess shading",
+      "name_fr": "Ombrage des creux"
+    }
+  ],
+  "tags": [
+    "huile",
+    "oil-dot-filtering",
+    "pin-wash",
+    "cult-of-paint",
+    "space-marines",
+    "death-guard",
+    "horus-heresy",
+    "fellblade",
+    "vehicule",
+    "tutoriel"
+  ],
+  "pieces": [
+    {
+      "id": "fellblade-death-guard",
+      "name": "Fellblade Space Marine — schéma Death Guard (Heresy)",
+      "description": "Unique véhicule traité dans l'épisode. Préparer les huiles et le matériel (01:06), oil dot filtering (03:12), pin washing (15:17), résultat (22:25).",
+      "paints": [],
+      "tools": [],
+      "steps": [
+        {
+          "order": 1,
+          "title": "Préparer les huiles et le matériel",
+          "text": "Chapitre officiel « Preparing the oil and kit ». Marques, teintes et diluant exacts non confirmés (pas de liste dans la description, transcription non persistée).",
+          "timestamp": "01:06",
+          "timestamp_end": "03:12",
+          "paints": [],
+          "dilution": null,
+          "tools": [],
+          "duration": "environ 2 min",
+          "tips": []
+        },
+        {
+          "order": 2,
+          "title": "Oil dot filtering",
+          "text": "Chapitre officiel « Oil Dot Filtering » — technique favorite de Henry dans cette vidéo, pour commencer à ajouter du détail sur l'armure déjà peinte et ombrée.",
+          "timestamp": "03:12",
+          "timestamp_end": "15:17",
+          "paints": [],
+          "dilution": null,
+          "tools": [],
+          "duration": "environ 12 min de démonstration",
+          "tips": []
+        },
+        {
+          "order": 3,
+          "title": "Pin washing",
+          "text": "Chapitre officiel « Pin Washing » — lavis ciblé dans les creux après le filtre à l'huile.",
+          "timestamp": "15:17",
+          "timestamp_end": "22:25",
+          "paints": [],
+          "dilution": null,
+          "tools": [],
+          "duration": "environ 7 min",
+          "tips": []
+        },
+        {
+          "order": 4,
+          "title": "Résultat",
+          "text": "Chapitre officiel « Final Results ».",
+          "timestamp": "22:25",
+          "paints": [],
+          "dilution": null,
+          "tools": [],
+          "duration": null,
+          "tips": []
+        }
+      ]
+    }
+  ],
+  "overview": "Henry (Cult of Paint) poursuit le « Super Heavy challenge », une série sur la peinture de véhicules. Sujet : un Fellblade Space Marine, schéma Death Guard d'époque Horas Heresy — les techniques restent valables pour n'importe quelle légion. L'épisode précédent couvrait les premières couches et l'ombrage de l'armure ; celui-ci ajoute du détail par oil dot filtering, puis un pin wash. La description officielle ne liste pas les teintes d'huile : elles ne sont pas inventées ici.",
+  "chapters": [
+    {
+      "time": "00:00",
+      "title": "Intro"
+    },
+    {
+      "time": "01:06",
+      "title": "Preparing the oil and kit"
+    },
+    {
+      "time": "03:12",
+      "title": "Oil Dot Filtering"
+    },
+    {
+      "time": "15:17",
+      "title": "Pin Washing"
+    },
+    {
+      "time": "22:25",
+      "title": "Final Results"
+    }
+  ],
+  "notes": "Chapitres et sujet repris de la description YouTube officielle et de l'intro orale brièvement vue lors d'un fetch réussi (713 extraits, ~27 000 caractères) avant blocage IpBlocked. Aucune liste « Paints Used » dans la description : les huiles et le diluant restent à remplir depuis la transcription. Relancer l'ingest dès que les sous-titres sont accessibles."
+}
