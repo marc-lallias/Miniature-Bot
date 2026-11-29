@@ -379,3 +379,72 @@ techniques:
     description: >
       On pose ombres et lumières (souvent à l'aérographe) avant les couleurs
       locales, qui restent ensuite un peu translucides pour laisser lire ce pré-mapping.
+
+  - slug: modeling
+    name: Modeling
+    name_fr: Modeling (taches / mottling)
+    aliases:
+      - modeling
+      - modelling
+      - mottling
+      - mottle
+      - blotches
+      - splotches
+      - taches
+      - mottling
+    description: >
+      Marquer ou diversifier une surface par des taches ou des plages d'une
+      autre couleur ou valeur (définition donnée dans la vidéo Grimdark Compendium).
+      On pose de petites taches, puis on les plume plus ou moins avec un pinceau
+      à poils très souples pour contrôler l'opacité : indications très légères
+      de « distressing » précoce, en plusieurs couches, jusqu'à ce que les taches
+      soient à peine visibles.
+
+  - slug: color-modulation
+    name: Color modulation
+    name_fr: Modulation de couleur
+    aliases:
+      - color modulation
+      - colour modulation
+      - modulation de couleur
+      - modulation
+    description: >
+      On ajoute de la complexité en travaillant l'échelle de clarté (et non la teinte) :
+      ombres plus foncées, lumières plus claires, ombres et lumières « forcées ».
+      Approche stylisée, très lisible si elle est bien dosée. Souvent combinée au filtrage.
+
+  - slug: blending-layer
+    name: Blending layer (Bob Ross / liquid white)
+    name_fr: Couche de fondu (Bob Ross / liquid white)
+    aliases:
+      - blending layer
+      - blending layers
+      - liquid white
+      - liquid-white
+      - bob ross
+      - couche de fondu
+      - couche de blending
+    description: >
+      Technique adaptée de Bob Ross : au début de ses émissions, il « amorce » la toile
+      avec un liquid white (huile très fine) pour la rendre humide et glissante, ce qui
+      facilite les fondus. Sur figurine : on base d'abord en acrylique, puis on pose une
+      couche d'huile très fine, de teinte aussi proche que possible de cette base, sur
+      toute la surface (frottis depuis la palette, sans diluant, ou huile à l'aérographe
+      coupée au white spirit). Les huiles suivantes (ombres, modeling, filtres) se fondent
+      alors beaucoup plus facilement. Travailler presque 100 % translucide.
+
+  - slug: oil-and-air
+    name: Oil and air
+    name_fr: Huile à l'aérographe
+    aliases:
+      - oil and air
+      - oil & air
+      - oils through the airbrush
+      - huile aerographe
+      - huile à l'aérographe
+    description: >
+      On dilue l'huile au white spirit (mineral spirits) assez pour la passer à
+      l'aérographe, on pose une couche bien unie (légèrement brillante, c'est normal),
+      puis on retire une grande partie de l'excédent au white spirit (coton-tige,
+      dauber de laine, chiffon). L'huile reste dans les creux (effet lavis) et une
+      pellicule très fine demeure partout : c'est aussi une couche de fondu.

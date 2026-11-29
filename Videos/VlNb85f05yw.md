@@ -79,9 +79,11 @@ Premier volet technique : peindre l'os. Figurines visibles dans la vidéo : Orc 
 
 ### Plan étape par étape
 
-| # | Temps | Étape | Peintures | Dilution | Outils | Durée / attente | Astuces |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | 00:50–10:06 | **Démonstration os**<br>Chapitre « Bone ». Recette parlée non transcrits : à compléter depuis Technical/transcripts/VlNb85f05yw.txt dès que les sous-titres sont disponibles. | — | — | — | environ 9 min de démonstration | — |
+**1. Démonstration os** — _00:50–10:06_
+
+Chapitre « Bone ». Recette parlée non transcrits : à compléter depuis Technical/transcripts/VlNb85f05yw.txt dès que les sous-titres sont disponibles.
+
+- **Durée / attente :** environ 9 min de démonstration
 
 ## Défenses (chapitre Tusks, 10:06–13:19)
 
@@ -89,9 +91,11 @@ Deuxième approche : défenses. Même réserve : pas d'ordre de couches oral cap
 
 ### Plan étape par étape
 
-| # | Temps | Étape | Peintures | Dilution | Outils | Durée / attente | Astuces |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | 10:06–13:19 | **Démonstration défenses**<br>Chapitre « Tusks ». À détailler depuis la transcription. | — | — | — | environ 3 min | — |
+**1. Démonstration défenses** — _10:06–13:19_
+
+Chapitre « Tusks ». À détailler depuis la transcription.
+
+- **Durée / attente :** environ 3 min
 
 ## Cornes (chapitre Horns, 13:19–20:45)
 
@@ -99,10 +103,20 @@ Troisième approche : cornes, puis résultats et retours (20:45).
 
 ### Plan étape par étape
 
-| # | Temps | Étape | Peintures | Dilution | Outils | Durée / attente | Astuces |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | 13:19–20:45 | **Démonstration cornes**<br>Chapitre « Horns ». À détailler depuis la transcription. | — | — | — | environ 7 min | — |
-| 2 | 20:45 | **Résultats et réflexions**<br>Chapitre « Final results and reflections ». | — | — | — | — | — |
+**1. Démonstration cornes** — _13:19–20:45_
+
+Chapitre « Horns ». À détailler depuis la transcription.
+
+- **Durée / attente :** environ 7 min
+
+**2. Résultats et réflexions** — _20:45_
+
+Chapitre « Final results and reflections ».
+
+## Outils communs
+
+- Palette humide Redgrass Games
+- Pinceaux Artis Opus
 
 ## Tags
 

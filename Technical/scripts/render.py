@@ -170,7 +170,19 @@ def paint_table(paints: list[dict[str, Any]]) -> str:
     return "\n".join(lines) + "\n"
 
 
+def _paint_label(paints) -> str:
+    if not paints:
+        return ""
+    if paints and isinstance(paints[0], dict):
+        return ", ".join(
+            " ".join(filter(None, [p.get("brand"), p.get("name"), f"({p['mix']})" if p.get("mix") else ""]))
+            for p in paints
+        )
+    return ", ".join(str(p) for p in paints)
+
+
 def detailed_steps_table(steps: list[dict[str, Any]]) -> str:
+    """Render steps. Rich steps become readable subsections (not a wide 8-col table)."""
     if not steps:
         return "_Pas d'étapes détaillées._\n"
     rich = any(
@@ -185,42 +197,40 @@ def detailed_steps_table(steps: list[dict[str, Any]]) -> str:
             )
         return "\n".join(lines) + "\n"
 
-    lines = [
-        "| # | Temps | Étape | Peintures | Dilution | Outils | Durée / attente | Astuces |",
-        "| --- | --- | --- | --- | --- | --- | --- | --- |",
-    ]
+    blocks: list[str] = []
     for s in steps:
-        paints = s.get("paints") or []
-        if paints and isinstance(paints[0], dict):
-            paint_txt = ", ".join(
-                " ".join(filter(None, [p.get("brand"), p.get("name"), f"({p['mix']})" if p.get("mix") else ""]))
-                for p in paints
-            )
-        else:
-            paint_txt = ", ".join(str(p) for p in paints)
+        ts = s.get("timestamp") or ""
+        if s.get("timestamp_end"):
+            ts = f"{ts}–{s['timestamp_end']}" if ts else s["timestamp_end"]
+        title = s.get("title") or f"Étape {s.get('order', '')}"
+        head = f"**{s.get('order', '')}. {title}**"
+        if ts:
+            head += f" — _{ts}_"
+        lines = [head, ""]
+        if s.get("text"):
+            lines += [s["text"].rstrip(), ""]
+        paints = _paint_label(s.get("paints") or [])
         tools = s.get("tools") or []
         tools_txt = ", ".join(tools) if isinstance(tools, list) else str(tools)
+        meta = []
+        if paints:
+            meta.append(f"- **Peintures :** {paints}")
+        if s.get("dilution"):
+            meta.append(f"- **Dilution / médium :** {s['dilution']}")
+        if tools_txt:
+            meta.append(f"- **Outils :** {tools_txt}")
+        if s.get("duration"):
+            meta.append(f"- **Durée / attente :** {s['duration']}")
+        if meta:
+            lines += meta + [""]
         tips = s.get("tips") or []
-        tips_txt = "<br>".join(tips) if isinstance(tips, list) else str(tips or "")
-        title = s.get("title") or ""
-        text = s.get("text") or ""
-        etape = f"**{title}**<br>{text}" if title and text else (title or text)
-        ts = s.get("timestamp") or "—"
-        if s.get("timestamp_end"):
-            ts = f"{ts}–{s['timestamp_end']}"
-        lines.append(
-            "| {order} | {ts} | {etape} | {paints} | {dil} | {tools} | {dur} | {tips} |".format(
-                order=s.get("order", ""),
-                ts=ts,
-                etape=etape.replace("|", "\\|"),
-                paints=(paint_txt or "—").replace("|", "\\|"),
-                dil=(s.get("dilution") or "—").replace("|", "\\|"),
-                tools=(tools_txt or "—").replace("|", "\\|"),
-                dur=(s.get("duration") or "—").replace("|", "\\|"),
-                tips=(tips_txt or "—").replace("|", "\\|"),
-            )
-        )
-    return "\n".join(lines) + "\n"
+        if tips:
+            lines.append("- **Astuces / précautions :**")
+            for tip in tips:
+                lines.append(f"  - {tip}")
+            lines.append("")
+        blocks.append("\n".join(lines).rstrip())
+    return "\n\n".join(blocks) + "\n"
 
 
 def render_video_note(doc: dict[str, Any]) -> str:
@@ -263,7 +273,12 @@ def render_video_note(doc: dict[str, Any]) -> str:
     if doc.get("status_reason"):
         parts.append(f"- **Détail :** {doc['status_reason']}")
     if doc.get("language"):
-        kind = "auto-générés" if doc.get("is_generated") else "manuels"
+        if doc.get("is_generated") is True:
+            kind = "auto-générés"
+        elif doc.get("is_generated") is False:
+            kind = "manuels"
+        else:
+            kind = "fournis par l'utilisateur"
         parts.append(f"- **Sous-titres :** {doc['language']} ({kind})")
     if doc.get("transcript_file"):
         parts.append(f"- **Transcription :** `{doc['transcript_file']}`")
@@ -302,6 +317,8 @@ def render_video_note(doc: dict[str, Any]) -> str:
     pieces = doc.get("pieces") or []
     paints = doc.get("paints") or []
     if pieces:
+        if doc.get("steps"):
+            parts += ["## Étapes communes", "", detailed_steps_table(doc["steps"])]
         parts += ["## Peintures (toutes les pièces)", "", paint_table(paints)]
         for piece in pieces:
             name = piece.get("name") or piece.get("id") or "Pièce"
@@ -328,8 +345,8 @@ def render_video_note(doc: dict[str, Any]) -> str:
             parts.append(f"- {ts}{c.get('text', '')}{who}")
         parts.append("")
 
-    if doc.get("tools") and not pieces:
-        parts += ["## Outils", ""]
+    if doc.get("tools"):
+        parts += ["## Outils communs", ""]
         parts += ["- " + "\n- ".join(doc["tools"]), ""]
 
     if tags:

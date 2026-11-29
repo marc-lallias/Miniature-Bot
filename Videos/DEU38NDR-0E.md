@@ -59,12 +59,27 @@ Unique véhicule traité dans l'épisode. Préparer les huiles et le matériel (
 
 ### Plan étape par étape
 
-| # | Temps | Étape | Peintures | Dilution | Outils | Durée / attente | Astuces |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | 01:06–03:12 | **Préparer les huiles et le matériel**<br>Chapitre officiel « Preparing the oil and kit ». Marques, teintes et diluant exacts non confirmés (pas de liste dans la description, transcription non persistée). | — | — | — | environ 2 min | — |
-| 2 | 03:12–15:17 | **Oil dot filtering**<br>Chapitre officiel « Oil Dot Filtering » — technique favorite de Henry dans cette vidéo, pour commencer à ajouter du détail sur l'armure déjà peinte et ombrée. | — | — | — | environ 12 min de démonstration | — |
-| 3 | 15:17–22:25 | **Pin washing**<br>Chapitre officiel « Pin Washing » — lavis ciblé dans les creux après le filtre à l'huile. | — | — | — | environ 7 min | — |
-| 4 | 22:25 | **Résultat**<br>Chapitre officiel « Final Results ». | — | — | — | — | — |
+**1. Préparer les huiles et le matériel** — _01:06–03:12_
+
+Chapitre officiel « Preparing the oil and kit ». Marques, teintes et diluant exacts non confirmés (pas de liste dans la description, transcription non persistée).
+
+- **Durée / attente :** environ 2 min
+
+**2. Oil dot filtering** — _03:12–15:17_
+
+Chapitre officiel « Oil Dot Filtering » — technique favorite de Henry dans cette vidéo, pour commencer à ajouter du détail sur l'armure déjà peinte et ombrée.
+
+- **Durée / attente :** environ 12 min de démonstration
+
+**3. Pin washing** — _15:17–22:25_
+
+Chapitre officiel « Pin Washing » — lavis ciblé dans les creux après le filtre à l'huile.
+
+- **Durée / attente :** environ 7 min
+
+**4. Résultat** — _22:25_
+
+Chapitre officiel « Final Results ».
 
 ## Commentaires du peintre
 

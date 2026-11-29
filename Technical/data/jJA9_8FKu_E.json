@@ -5,50 +5,460 @@
   "url": "https://www.youtube.com/watch?v=jJA9_8FKu_E",
   "date_added": "2026-11-29",
   "status": "ok",
-  "transcript_status": "blocked",
-  "status_reason": "IpBlocked: Could not retrieve a transcript for the video https://www.youtube.com/watch?v=jJA9_8FKu_E! This is most likely caused by: YouTube is blocking requests from your IP (datacenter / trop de requêtes). Un fetch avait réussi plus tôt dans la session mais n'avait pas encore été persisté.",
-  "language": null,
+  "transcript_status": "ok",
+  "status_reason": "Sous-titres YouTube toujours bloqués depuis l'IP du coffre (IpBlocked/RequestBlocked) ; transcription collée par Marc et relue intégralement.",
+  "language": "en",
   "is_generated": null,
   "thumbnail_url": "https://img.youtube.com/vi/jJA9_8FKu_E/maxresdefault.jpg",
   "thumbnail_local": "Videos/attachments/jJA9_8FKu_E.jpg",
   "transcript_file": "Technical/transcripts/jJA9_8FKu_E.txt",
-  "extraction_source": "manual-partial",
+  "extraction_source": "manual",
   "manual_edits": true,
-  "paints": [],
-  "steps": [],
-  "painter_comments": [],
-  "techniques": [],
-  "tags": [
-    "huile",
-    "grimdark-compendium",
-    "zatcaskagoon",
-    "bob-ross",
-    "weathering",
-    "piece-bleue",
-    "piece-verte",
-    "tutoriel",
-    "a-completer"
+  "overview": "Zatcaskagoon (Grimdark Compendium) clôt la portion « huiles » de sa série weathering par une vue d'ensemble : la plupart des gestes ont déjà été détaillés dans des épisodes précédents. Il insiste d'abord sur le choix d'huiles **Abteilung 502** (moins d'huile de lin que les huiles « fine art », donc un séchage plus rapide sur plastique non absorbant). Les techniques présentées sont des **techniques de couleur de base**, très tôt dans le process, pas du détail.\n\nTrois familles de techniques :\n1. **Modeling** — taches / blotches d'une autre couleur ou valeur, puis feathering, pour de légères indications de distressed précoce ;\n2. **Modulation de couleur** (échelle de clarté : ombres plus sombres, lumières plus claires) et **filtrage** (on décale la teinte : bleu, vert, orange…) — souvent combinés ;\n3. **Couche de fondu (blending layer)** — technique reprise de **Bob Ross** et son *liquid white* : une huile très fine, de teinte proche de la base acrylique, rend la surface « wet and slick » pour des fondus faciles. Deux applications : **frottis / scrubbing** (depuis la palette, **sans diluant**) et **huile à l'aérographe** (coupée au mineral spirits, puis on retire l'excédent).\n\nLa démo porte sur **deux pièces d'armure** (plus un exemple blanc pour le même fondu) :\n- **Pièce bleue** : base Citadel Thousand Sons Blue, couche de fondu à l'huile Blue Green 502 au frottis, puis turquoise, filtre rouge, coulures, rouille légère.\n- **Pièce verte** : base rouge + chipping medium + vert acrylique, couche de fondu **huile à l'aérographe**, modulation (vert plus foncé en bas, plus clair en haut) et léger filtre bleu, focus rouille ; des couches secondaires de rouille sont ensuite de l'**émail**, après vernis.\n\nAprès le travail d'huile : **laisser sécher environ 24 h**, puis **deux couches de vernis acrylique ultra-mat**, qui forment une barrière pour d'autres huiles, émaux et le détail.",
+  "chapters": [
+    {
+      "time": "00:07",
+      "title": "Introduction to oil painting (choix des huiles Abteilung 502)"
+    },
+    {
+      "time": "01:47",
+      "title": "Core techniques : modeling, modulation, filtrage, couches de fondu"
+    },
+    {
+      "time": "04:23",
+      "title": "Preparing to paint — couche de fondu inspirée de Bob Ross"
+    },
+    {
+      "time": "06:34",
+      "title": "Démonstration : les deux pièces d'armure (bleue et verte)"
+    },
+    {
+      "time": "10:46",
+      "title": "Affiner l'application : travailler très fin, modeling, feathering"
+    },
+    {
+      "time": "14:28",
+      "title": "Couches supplémentaires, turquoise, rouge, coulures, rouille"
+    },
+    {
+      "time": "17:01",
+      "title": "Séchage 24 h, vernis, et focus rouille sur le vert"
+    }
+  ],
+  "paints": [
+    {
+      "brand": "Citadel",
+      "type": "Acrylique",
+      "name": "Thousand Sons Blue",
+      "code": null,
+      "hex": "#006FA8",
+      "mention_context": "Dit « thousand suns blue from Citadel » (4:58, 6:34). Orthographe officielle : Thousand Sons Blue. Hex approximatif (communautaire)."
+    },
+    {
+      "brand": "Abteilung 502",
+      "type": "Huile",
+      "name": "Blue Green",
+      "code": null,
+      "hex": "#1A6A62",
+      "mention_context": "Dit « the blue green from add flunk 502 » (5:14). ASR pour Abteilung 502 Blue Green. Hex approximatif."
+    },
+    {
+      "brand": "Abteilung 502",
+      "type": "Huile",
+      "name": "Turquoise Light",
+      "code": null,
+      "hex": "#3AA8A8",
+      "mention_context": "Dit « the turquoise lights » (15:00). Marque non repetée à cet instant ; toutes les huiles de la démo sont de l'Abteilung 502 (inféré). Hex approximatif."
+    },
+    {
+      "brand": null,
+      "type": "Huile",
+      "name": "Rouge (non nommé)",
+      "code": null,
+      "hex": "#8A2018",
+      "mention_context": "« this red color » filtré dans l'ombre (15:33). Marque et nom exacts non dits. Hex générique approximatif."
+    },
+    {
+      "brand": "Abteilung 502",
+      "type": "Huile",
+      "name": "Light Rust",
+      "code": null,
+      "hex": "#B85A28",
+      "mention_context": "« a little bit of that light rust from Absalon 502 » (16:29). ASR pour Abteilung 502 Light Rust. Hex approximatif."
+    },
+    {
+      "brand": "Abteilung 502",
+      "type": "Huile",
+      "name": "Mélange sombre et froid (deux teintes non nommées)",
+      "code": null,
+      "hex": null,
+      "mention_context": "« I'm going to just mix these two » pour un « nice and cool dark color » (11:44). Teintes exactes non nommées."
+    },
+    {
+      "brand": "Vallejo Model Color",
+      "type": "Acrylique",
+      "name": "Hull Red",
+      "code": "70.985",
+      "hex": "#4A2018",
+      "mention_context": "Dit « we just based it out in the whole red » (6:47). ASR probable pour « Hull Red » (nom courant, souvent Vallejo Model Color 70.985). Marque non dite explicitement — inféré. Hex approximatif."
+    },
+    {
+      "brand": null,
+      "type": "Medium",
+      "name": "Chipping medium",
+      "code": null,
+      "hex": null,
+      "mention_context": "« did a layer of chipping medium » (6:56). Marque non dite."
+    },
+    {
+      "brand": null,
+      "type": "Acrylique",
+      "name": "Vert (non nommé)",
+      "code": null,
+      "hex": "#3A6A38",
+      "mention_context": "« came back over it with a green » (6:56) par-dessus le chipping medium. Marque et nom exacts non dits."
+    },
+    {
+      "brand": "Abteilung 502",
+      "type": "Huile",
+      "name": "Vert (couche de fondu / modulation)",
+      "code": null,
+      "hex": "#2A5A30",
+      "mention_context": "Huile verte pour couche de fondu et modulation (plus foncée en bas, plus claire au milieu et en haut, 17:49–18:06). Nom de teinte exact non dit. Pour l'aéro : « a glob of oil » (7:05) — la couleur n'est pas nommée ; la consigne générale est de rapprocher l'huile de la base acrylique (inféré : un vert proche). Hex approximatif."
+    },
+    {
+      "brand": "Abteilung 502",
+      "type": "Huile",
+      "name": "Vert éclairci (fort contenu de blanc / gris)",
+      "code": null,
+      "hex": "#8A9A70",
+      "mention_context": "Verts plus clairs au milieu et en haut ; les huiles « that have a lot of white content, a grey content » désaturent et donnent un aspect faded (18:15–18:31). Hex approximatif."
+    },
+    {
+      "brand": "Abteilung 502",
+      "type": "Huile",
+      "name": "Filtre bleu (très léger)",
+      "code": null,
+      "hex": "#2A4A8A",
+      "mention_context": "Sur la pièce verte : « we'll also filter it a very slight blue filter onto that » (4:09). Teinte exacte non nommée. Hex approximatif."
+    },
+    {
+      "brand": "Abteilung 502",
+      "type": "Huile",
+      "name": "Rust (teintes rouille)",
+      "code": null,
+      "hex": "#B85A28",
+      "mention_context": "« rust-colored oils » dans les creux, autour des détails (18:06–18:15) ; « some of those rust » (18:38)."
+    },
+    {
+      "brand": null,
+      "type": "Email",
+      "name": "Rouille / couches secondaires (émail)",
+      "code": null,
+      "hex": "#8A3A18",
+      "mention_context": "« a lot of the secondary layers of oils and rust that I did on that green that was all enamel work » (19:08–19:17). Marque non dite. Après le vernis."
+    },
+    {
+      "brand": null,
+      "type": "Acrylique",
+      "name": "Blanc (sous-couche / base)",
+      "code": null,
+      "hex": "#F5F5F5",
+      "mention_context": "Modèle blanc : « primed and base coated the entire model out in a white color » (10:21). Marque non dite."
+    },
+    {
+      "brand": "Abteilung 502",
+      "type": "Huile",
+      "name": "Blancs, gris clairs et teintes poussiéreuses",
+      "code": null,
+      "hex": "#D8D0C4",
+      "mention_context": "Palette blanche : « lots of light grays and kind of dusty colors » + « white oil » (10:12–10:30). Hex approximatif."
+    },
+    {
+      "brand": "Abteilung 502",
+      "type": "Huile",
+      "name": "Light Brown (dust color)",
+      "code": null,
+      "hex": "#A07840",
+      "mention_context": "« a dust color, a light brown from the ad salon 502 » (12:57). ASR Abteilung 502. Hex approximatif."
+    },
+    {
+      "brand": null,
+      "type": "Vernis",
+      "name": "Acrylic ultra matte varnish",
+      "code": null,
+      "hex": "#E8E8E8",
+      "mention_context": "« just an acrylic ultra matte varnish » (18:54), « a couple layers ». Marque non dite."
+    },
+    {
+      "brand": null,
+      "type": "Medium",
+      "name": "Mineral spirits (white spirit)",
+      "code": null,
+      "hex": null,
+      "mention_context": "Diluant pour l'huile à l'aérographe et pour retirer l'excédent (6:03, 7:05–7:46). Aucun rapport de dilution chiffré."
+    }
+  ],
+  "steps": [
+    {
+      "order": 1,
+      "title": "Choisir des huiles pour figurines, pas des huiles « toile »",
+      "text": "Les huiles d'artiste sont riches en huile de lin : conçues pour une toile absorbante, elles restent humides très longtemps. Sur figurine (plastique, surface dure non absorbante) il faut moins d'huile de lin. L'auteur utilise **Abteilung 502** pour toutes les démos d'huile de la série : peintures pensées pour la miniature, séchage plus rapide.",
+      "timestamp": "00:36",
+      "timestamp_end": "01:38",
+      "paints": [],
+      "dilution": null,
+      "tools": [],
+      "duration": null,
+      "tips": [
+        "Ne pas substituer des huiles fine art sans s'attendre à un séchage beaucoup plus long.",
+        "« Make sure you're using the Abteilung 502 oils » (11:03) — elles sèchent plus vite que les huiles d'artiste."
+      ]
+    },
+    {
+      "order": 2,
+      "title": "Cadre : techniques de couleur de base, tôt dans le process",
+      "text": "Modeling, modulation, filtrage et couches de fondu sont présentés comme du travail de **base color** : « very basic stuff, very early on in the process, nothing too detailed ». On cherche de l'intérêt visuel rapidement, pas le détail (celui-ci vient après vernis).",
+      "timestamp": "01:47",
+      "timestamp_end": "02:28",
+      "paints": [],
+      "dilution": null,
+      "tools": [],
+      "duration": null,
+      "tips": [
+        "Le frottis de couche de fondu se fait **directement depuis la palette, sans aucun diluant** (2:21–2:28).",
+        "La méthode « oil and air » est la seule, à ce stade, qui utilise des mineral spirits."
+      ]
+    },
+    {
+      "order": 3,
+      "title": "Principe Bob Ross : liquid white → couche de fondu sur figurine",
+      "text": "Bob Ross amorce sa toile avec un *liquid white* (huile très fine) pour la rendre humide et glissante, ce qui facilite les fondus. Adaptation miniature : toujours **baser d'abord en acrylique**, puis poser une **couche d'huile très fine** sur toute la surface, d'une teinte **aussi proche que possible** de cette base (on peut mélanger les huiles au tube si besoin ; ça n'a pas à être parfait, mais aussi proche que possible).",
+      "timestamp": "04:23",
+      "timestamp_end": "05:47",
+      "paints": [],
+      "dilution": null,
+      "tools": [],
+      "duration": null,
+      "tips": [
+        "Si la teinte d'huile n'est pas juste « right out the tube », la mélanger.",
+        "Deux façons de poser cette couche : frottis (scrubbing / dry-brush type) ou huile à l'aérographe."
+      ]
+    },
+    {
+      "order": 4,
+      "title": "Séchage 24 h, puis vernis acrylique ultra-mat (2 couches)",
+      "text": "Quand modeling, fondus et modulation sont faits, **laisser sécher environ 24 heures**, puis sceller avec un **vernis acrylique ultra-mat**, « just a couple layers ». Ce film forme une **barrière** sur l'huile : on peut ensuite reprendre avec d'autres huiles, des **émaux**, et le détail. Sur le vert, les couches secondaires de rouille sont d'ailleurs de l'émail, posées après ce vernis.",
+      "timestamp": "17:01",
+      "timestamp_end": "19:32",
+      "paints": [
+        {
+          "brand": null,
+          "type": "Vernis",
+          "name": "Acrylic ultra matte varnish",
+          "code": null,
+          "hex": "#E8E8E8",
+          "mention_context": "« just an acrylic ultra matte varnish » (18:54), « a couple layers ». Marque non dite."
+        }
+      ],
+      "dilution": "Non précisée (vernis acrylique, deux couches).",
+      "tools": [
+        "Vernis (application non détaillée : aéro ou pinceau non spécifié)"
+      ],
+      "duration": "Attendre environ 24 heures avant de vernir.",
+      "tips": [
+        "Le vernis permet de « work on top of this with different types of mediums ».",
+        "Sans cette barrière, de nouvelles couches d'huile/émail risqueraient de remobiliser le travail précédent (formulation de l'auteur : le clear coat « puts a barrier on that oil »)."
+      ]
+    }
   ],
   "pieces": [
     {
       "id": "blue",
       "name": "Pièce bleue",
       "name_en": "Blue piece",
-      "description": "Même technique que la pièce verte (à confirmer et détailler depuis la transcription). Remplir ici le plan complet : préparation, application, fondus, temps d'attente, nettoyage.",
-      "paints": [],
-      "tools": [],
+      "description": "Armure basée en **Thousand Sons Blue** (Citadel, acrylique). La couche de fondu se fait au **frottis** (« the blue recipe », « the dry, the scrubbing method »), avec l'huile **Blue Green** d'Abteilung 502, **sans diluant**. Ensuite : modeling / turquoise, filtre rouge dans les ombres, coulures, légère rouille. Même famille de gestes que le vert, mais application de la couche de fondu et teintes différentes.",
+      "paints": [
+        {
+          "brand": "Citadel",
+          "type": "Acrylique",
+          "name": "Thousand Sons Blue",
+          "code": null,
+          "hex": "#006FA8",
+          "mention_context": "Dit « thousand suns blue from Citadel » (4:58, 6:34). Orthographe officielle : Thousand Sons Blue. Hex approximatif (communautaire)."
+        },
+        {
+          "brand": "Abteilung 502",
+          "type": "Huile",
+          "name": "Blue Green",
+          "code": null,
+          "hex": "#1A6A62",
+          "mention_context": "Dit « the blue green from add flunk 502 » (5:14). ASR pour Abteilung 502 Blue Green. Hex approximatif."
+        },
+        {
+          "brand": "Abteilung 502",
+          "type": "Huile",
+          "name": "Turquoise Light",
+          "code": null,
+          "hex": "#3AA8A8",
+          "mention_context": "Dit « the turquoise lights » (15:00). Marque non repetée à cet instant ; toutes les huiles de la démo sont de l'Abteilung 502 (inféré). Hex approximatif."
+        },
+        {
+          "brand": null,
+          "type": "Huile",
+          "name": "Rouge (non nommé)",
+          "code": null,
+          "hex": "#8A2018",
+          "mention_context": "« this red color » filtré dans l'ombre (15:33). Marque et nom exacts non dits. Hex générique approximatif."
+        },
+        {
+          "brand": "Abteilung 502",
+          "type": "Huile",
+          "name": "Light Rust",
+          "code": null,
+          "hex": "#B85A28",
+          "mention_context": "« a little bit of that light rust from Absalon 502 » (16:29). ASR pour Abteilung 502 Light Rust. Hex approximatif."
+        }
+      ],
+      "tools": [
+        "Palette (toutes les huiles du process sont déjà déposées dessus)",
+        "Pinceau chargé puis essuyé sur la palette (frottis)",
+        "Pinceau à poils très souples (feathering)",
+        "Autre pinceau pour les taches de modeling (14:28)",
+        "Coton-tige (Q-tip) pour retirer de l'huile et révéler la couche inférieure si besoin"
+      ],
       "steps": [
         {
           "order": 1,
-          "title": "À compléter depuis la transcription",
-          "text": "Section volontairement vide : pas de plan inventé. Coller ici chaque étape orale (peintures, dilution, outils, durée, astuces) après récupération de Technical/transcripts/jJA9_8FKu_E.txt.",
-          "timestamp": null,
-          "paints": [],
-          "dilution": null,
-          "tools": [],
+          "title": "Base acrylique Thousand Sons Blue",
+          "text": "La pièce « has been based out in thousand suns blue from Citadel » (4:58, 6:34–6:40). C'est la base acrylique obligatoire avant toute huile.",
+          "timestamp": "04:58",
+          "timestamp_end": "06:40",
+          "paints": [
+            {
+              "brand": "Citadel",
+              "type": "Acrylique",
+              "name": "Thousand Sons Blue",
+              "code": null,
+              "hex": "#006FA8",
+              "mention_context": "Dit « thousand suns blue from Citadel » (4:58, 6:34). Orthographe officielle : Thousand Sons Blue. Hex approximatif (communautaire)."
+            }
+          ],
+          "dilution": "Acrylique (dilution non précisée).",
+          "tools": [
+            "Non précisé (pinceau ou aéro pour la base)."
+          ],
           "duration": null,
           "tips": [
-            "Le peintre traite une pièce bleue et une pièce verte avec la même technique — bien distinguer les deux dans le JSON."
+            "Toujours baser les figurines en acrylique avant la couche de fondu à l'huile."
+          ]
+        },
+        {
+          "order": 2,
+          "title": "Couche de fondu : Blue Green 502 au frottis, sans diluant",
+          "text": "On revient avec le **Blue Green** d'Abteilung 502, en couche d'huile très fine sur toute la surface (5:14–5:23). Recette bleue (8:27) : travailler **sur palette**. Charger le pinceau **généreusement** (toutes les soies saturées), puis **essuyer l'huile sur la palette** jusqu'à voir la palette et obtenir un aspect un peu strié : le pinceau est alors correctement chargé, saturé mais pas trop chargé, « working real thin ». On **frotte** ensuite l'huile sur toute la surface, y compris les creux, va-et-vient et haut-bas, pour bien la « travailler dans » la surface. Cette pellicule fera fondre les huiles suivantes (modeling, modulation, plus clair / plus sombre).",
+          "timestamp": "05:04",
+          "timestamp_end": "10:04",
+          "paints": [
+            {
+              "brand": "Abteilung 502",
+              "type": "Huile",
+              "name": "Blue Green",
+              "code": null,
+              "hex": "#1A6A62",
+              "mention_context": "Dit « the blue green from add flunk 502 » (5:14). ASR pour Abteilung 502 Blue Green. Hex approximatif."
+            }
+          ],
+          "dilution": "Aucun diluant (« at no point are we using any types of thinners » pour cette application sèche).",
+          "tools": [
+            "Pinceau (chargé puis essuyé sur la palette)",
+            "Palette"
+          ],
+          "duration": null,
+          "tips": [
+            "L'huile doit être proche de la teinte de la base acrylique ; ici Blue Green sur Thousand Sons Blue.",
+            "Sur une teinte identique, la couche est difficile à voir : c'est normal (9:24).",
+            "Plus tard (11:03–11:25) il montre à quel point c'est fin : « completely translucent, almost 100% translucent » — viser cette finesse pour un séchage raisonnable."
+          ]
+        },
+        {
+          "order": 3,
+          "title": "Modeling : taches de Turquoise Light, puis feathering",
+          "text": "Avec un **autre pinceau**, poser des petites taches / blotches d'une autre couleur, de façon très aléatoire (« look how random I'm being […] it doesn't matter what it looks like going on »), puis **feathering** plus ou moins poussé, jusqu'à de légères indications. Ici il travaille avec « the turquoise lights ». Plusieurs couches de modeling et de modulation, en adoucissant à chaque fois.",
+          "timestamp": "14:28",
+          "timestamp_end": "15:25",
+          "paints": [
+            {
+              "brand": "Abteilung 502",
+              "type": "Huile",
+              "name": "Turquoise Light",
+              "code": null,
+              "hex": "#3AA8A8",
+              "mention_context": "Dit « the turquoise lights » (15:00). Marque non repetée à cet instant ; toutes les huiles de la démo sont de l'Abteilung 502 (inféré). Hex approximatif."
+            }
+          ],
+          "dilution": "Huile depuis la palette, sans rapport de dilution (application sèche / légère).",
+          "tools": [
+            "Pinceau différent pour les taches",
+            "Pinceau à feathering (poils très souples)"
+          ],
+          "duration": null,
+          "tips": [
+            "On n'est pas encore dans le détail : technique de couleur de base, de l'intérêt visuel rapide.",
+            "On peut à peine voir les taches une fois plumées — c'est le but."
+          ]
+        },
+        {
+          "order": 4,
+          "title": "Filtrer un rouge dans les ombres ; poser des coulures",
+          "text": "Il ajoute « this red color », un **filtre** de rouge dans l'ombre, pour ne pas n'avoir qu'une seule famille de teintes : « the red's gonna look good with this, you can use any colors you want ». Il recommande de **préparer sa palette**. Pour les coulures : tirer des traits vers le bas ; peu importe si ce n'est pas parfaitement droit au premier passage, mais **toujours revenir avec le pinceau de feathering pour redresser** — « streaks will always look the best when they're perfectly straight ».",
+          "timestamp": "15:33",
+          "timestamp_end": "16:14",
+          "paints": [
+            {
+              "brand": null,
+              "type": "Huile",
+              "name": "Rouge (non nommé)",
+              "code": null,
+              "hex": "#8A2018",
+              "mention_context": "« this red color » filtré dans l'ombre (15:33). Marque et nom exacts non dits. Hex générique approximatif."
+            }
+          ],
+          "dilution": "Non précisée.",
+          "tools": [
+            "Pinceau",
+            "Pinceau de feathering"
+          ],
+          "duration": null,
+          "tips": [
+            "Planifier la palette à l'avance.",
+            "Les coulures se jugent après le passage de feathering, pas à l'application brute."
+          ]
+        },
+        {
+          "order": 5,
+          "title": "Indications de rouille légère (Light Rust 502)",
+          "text": "Pour « a little bit of indication of some rust stains », il prend le **Light Rust** d'Abteilung 502, posé **très légèrement** : « I don't want it to be too heavy, we're just kind of sketching out right now ». Plusieurs couches plus tard, la surface gagne en variation de teinte.",
+          "timestamp": "16:29",
+          "timestamp_end": "16:53",
+          "paints": [
+            {
+              "brand": "Abteilung 502",
+              "type": "Huile",
+              "name": "Light Rust",
+              "code": null,
+              "hex": "#B85A28",
+              "mention_context": "« a little bit of that light rust from Absalon 502 » (16:29). ASR pour Abteilung 502 Light Rust. Hex approximatif."
+            }
+          ],
+          "dilution": "Très léger, plutôt un croquis qu'une couche chargée.",
+          "tools": [
+            "Pinceau"
+          ],
+          "duration": null,
+          "tips": [
+            "La rouille est esquissée, pas saturée, à ce stade de couleur de base.",
+            "Attribution : cette passe vient après le turquoise et le rouge sur la démo en cours ; la pièce verte a ensuite son propre focus rouille plus appuyé (17:40)."
           ]
         }
       ]
@@ -57,25 +467,561 @@
       "id": "green",
       "name": "Pièce verte",
       "name_en": "Green piece",
-      "description": "Même technique que la pièce bleue. Tenir un tableau d'étapes séparé même si les gestes sont identiques (teintes, éventuellement dilution ou temps, peuvent différer).",
-      "paints": [],
-      "tools": [],
+      "description": "Seconde pièce d'armure, **même logique de couche de fondu + modeling / modulation / filtrage**, mais préparation et teintes différentes. Préalable (déjà fait, vidéo YouTube dédiée au chipping) : base « the whole red » (ASR probable : **Hull Red**), **chipping medium**, puis une couche de **vert acrylique**. La couche de fondu est montrée en **huile à l'aérographe** (mineral spirits). Sur cette armure verte, il module plus foncé en bas, ajoute un **très léger filtre bleu**, garde le vert assez simple, et met l'accent sur la **rouille** (huiles dans les creux ; couches secondaires en **émail** après vernis).",
+      "paints": [
+        {
+          "brand": "Vallejo Model Color",
+          "type": "Acrylique",
+          "name": "Hull Red",
+          "code": "70.985",
+          "hex": "#4A2018",
+          "mention_context": "Dit « we just based it out in the whole red » (6:47). ASR probable pour « Hull Red » (nom courant, souvent Vallejo Model Color 70.985). Marque non dite explicitement — inféré. Hex approximatif."
+        },
+        {
+          "brand": null,
+          "type": "Medium",
+          "name": "Chipping medium",
+          "code": null,
+          "hex": null,
+          "mention_context": "« did a layer of chipping medium » (6:56). Marque non dite."
+        },
+        {
+          "brand": null,
+          "type": "Acrylique",
+          "name": "Vert (non nommé)",
+          "code": null,
+          "hex": "#3A6A38",
+          "mention_context": "« came back over it with a green » (6:56) par-dessus le chipping medium. Marque et nom exacts non dits."
+        },
+        {
+          "brand": "Abteilung 502",
+          "type": "Huile",
+          "name": "Vert (couche de fondu / modulation)",
+          "code": null,
+          "hex": "#2A5A30",
+          "mention_context": "Huile verte pour couche de fondu et modulation (plus foncée en bas, plus claire au milieu et en haut, 17:49–18:06). Nom de teinte exact non dit. Pour l'aéro : « a glob of oil » (7:05) — la couleur n'est pas nommée ; la consigne générale est de rapprocher l'huile de la base acrylique (inféré : un vert proche). Hex approximatif."
+        },
+        {
+          "brand": "Abteilung 502",
+          "type": "Huile",
+          "name": "Vert éclairci (fort contenu de blanc / gris)",
+          "code": null,
+          "hex": "#8A9A70",
+          "mention_context": "Verts plus clairs au milieu et en haut ; les huiles « that have a lot of white content, a grey content » désaturent et donnent un aspect faded (18:15–18:31). Hex approximatif."
+        },
+        {
+          "brand": "Abteilung 502",
+          "type": "Huile",
+          "name": "Filtre bleu (très léger)",
+          "code": null,
+          "hex": "#2A4A8A",
+          "mention_context": "Sur la pièce verte : « we'll also filter it a very slight blue filter onto that » (4:09). Teinte exacte non nommée. Hex approximatif."
+        },
+        {
+          "brand": "Abteilung 502",
+          "type": "Huile",
+          "name": "Mélange sombre et froid (deux teintes non nommées)",
+          "code": null,
+          "hex": null,
+          "mention_context": "« I'm going to just mix these two » pour un « nice and cool dark color » (11:44). Teintes exactes non nommées."
+        },
+        {
+          "brand": "Abteilung 502",
+          "type": "Huile",
+          "name": "Rust (teintes rouille)",
+          "code": null,
+          "hex": "#B85A28",
+          "mention_context": "« rust-colored oils » dans les creux, autour des détails (18:06–18:15) ; « some of those rust » (18:38)."
+        },
+        {
+          "brand": null,
+          "type": "Email",
+          "name": "Rouille / couches secondaires (émail)",
+          "code": null,
+          "hex": "#8A3A18",
+          "mention_context": "« a lot of the secondary layers of oils and rust that I did on that green that was all enamel work » (19:08–19:17). Marque non dite. Après le vernis."
+        },
+        {
+          "brand": null,
+          "type": "Medium",
+          "name": "Mineral spirits (white spirit)",
+          "code": null,
+          "hex": null,
+          "mention_context": "Diluant pour l'huile à l'aérographe et pour retirer l'excédent (6:03, 7:05–7:46). Aucun rapport de dilution chiffré."
+        }
+      ],
+      "tools": [
+        "Aérographe (couche de fondu « oil and air »)",
+        "Petit récipient pour diluer l'huile (conseillé si on débute ; lui mélange parfois directement dans l'aéro)",
+        "Mineral spirits",
+        "Coton-tiges, daubers de laine (« wool bobbers », ASR probable : wool daubers), ou chiffon sur grand modèle",
+        "Pinceau / palette pour la modulation et le modeling",
+        "Pinceau à feathering"
+      ],
       "steps": [
         {
           "order": 1,
-          "title": "À compléter depuis la transcription",
-          "text": "Section jumelle de la pièce bleue, à remplir après lecture intégrale de la transcription (535 extraits, ~20 000 caractères lors du fetch éphémère).",
-          "timestamp": null,
-          "paints": [],
-          "dilution": null,
-          "tools": [],
+          "title": "Préalable : base rouge, chipping medium, vert acrylique",
+          "text": "Cette pièce a déjà reçu un peu d'écaillage. Enchaînement dit : basée « in the whole red », puis une couche de **chipping medium**, puis un **vert** par-dessus. Il renvoie à une vidéo YouTube déjà en ligne sur le chipping. On arrive ici prêt à poser la couche de fondu.",
+          "timestamp": "06:40",
+          "timestamp_end": "07:05",
+          "paints": [
+            {
+              "brand": "Vallejo Model Color",
+              "type": "Acrylique",
+              "name": "Hull Red",
+              "code": "70.985",
+              "hex": "#4A2018",
+              "mention_context": "Dit « we just based it out in the whole red » (6:47). ASR probable pour « Hull Red » (nom courant, souvent Vallejo Model Color 70.985). Marque non dite explicitement — inféré. Hex approximatif."
+            },
+            {
+              "brand": null,
+              "type": "Medium",
+              "name": "Chipping medium",
+              "code": null,
+              "hex": null,
+              "mention_context": "« did a layer of chipping medium » (6:56). Marque non dite."
+            },
+            {
+              "brand": null,
+              "type": "Acrylique",
+              "name": "Vert (non nommé)",
+              "code": null,
+              "hex": "#3A6A38",
+              "mention_context": "« came back over it with a green » (6:56) par-dessus le chipping medium. Marque et nom exacts non dits."
+            }
+          ],
+          "dilution": "Non précisée (travail déjà fait).",
+          "tools": [
+            "Voir la vidéo chipping mentionnée (non détaillée ici)."
+          ],
           "duration": null,
-          "tips": []
+          "tips": [
+            "« The whole red » : transcription automatique, probablement **Hull Red** (inféré). Marque non dite.",
+            "Le vert acrylique n'est pas nommé (marque / teinte exacte inconnues)."
+          ]
+        },
+        {
+          "order": 2,
+          "title": "Couche de fondu « oil and air » : aérographe + mineral spirits, puis retrait",
+          "text": "Juste après « we're ready to add our blending layer onto this », il montre l'**huile à l'aérographe** : « a glob of oil » dans l'aéro, mélangé aux **mineral spirits**. Viser une **couche bien unie**, qui ne coule pas, « just like an acrylic » ; le film sera **un peu brillant** (normal, c'est de l'huile). Ensuite on **retire une grande partie** de cette huile avec des mineral spirits et l'outil qu'on a : coton-tiges, daubers de laine, ou un chiffon sur un grand modèle. On enlève autant ou aussi peu qu'on veut, mais on **laisse beaucoup d'huile dans les creux** (la technique sert aussi de **lavis**) tout en gardant une **pellicule très fine** partout, prête à recevoir les autres huiles.",
+          "timestamp": "07:05",
+          "timestamp_end": "08:26",
+          "paints": [
+            {
+              "brand": "Abteilung 502",
+              "type": "Huile",
+              "name": "Vert (couche de fondu / modulation)",
+              "code": null,
+              "hex": "#2A5A30",
+              "mention_context": "Huile verte pour couche de fondu et modulation (plus foncée en bas, plus claire au milieu et en haut, 17:49–18:06). Nom de teinte exact non dit. Pour l'aéro : « a glob of oil » (7:05) — la couleur n'est pas nommée ; la consigne générale est de rapprocher l'huile de la base acrylique (inféré : un vert proche). Hex approximatif."
+            },
+            {
+              "brand": null,
+              "type": "Medium",
+              "name": "Mineral spirits (white spirit)",
+              "code": null,
+              "hex": null,
+              "mention_context": "Diluant pour l'huile à l'aérographe et pour retirer l'excédent (6:03, 7:05–7:46). Aucun rapport de dilution chiffré."
+            }
+          ],
+          "dilution": "Mineral spirits « enough to where we can spray them through the airbrush ». Aucun ratio chiffré n'est donné.",
+          "tools": [
+            "Aérographe",
+            "Mineral spirits",
+            "Récipient de mélange (recommandé pour débuter)",
+            "Coton-tiges / daubers de laine / chiffon"
+          ],
+          "duration": "Pas de temps de pause chiffré entre la pulvérisation et le retrait.",
+          "tips": [
+            "Si on n'a pas l'habitude : diluer d'abord dans un petit récipient, pas directement dans l'aéro (lui le fait à l'œil « I've done this so many times »).",
+            "Couleur de l'huile dans l'aéro : non nommée. Consigne générale (5:30) : rapprocher l'huile de la base acrylique — ici un vert proche du vert acrylique (inféré).",
+            "Le film brillant à la pulvérisation est « perfectly natural, perfectly fine »."
+          ]
+        },
+        {
+          "order": 3,
+          "title": "Modulation + très léger filtre bleu",
+          "text": "Sur « this green piece of armor », le bas est **beaucoup plus foncé** (modulation sur l'échelle de clarté) et il y pose aussi un **très léger filtre bleu** (décalage de teinte). Les deux techniques ensemble ajoutent beaucoup de complexité, de façon stylisée mais simple. Plus tard (11:17) il montre cette modulation en huile **presque 100 % translucide** : « more rich green down here at the bottom ». Vers 11:44, un passage un peu trop chaud est refroidi en **mélangeant deux teintes** pour un « cool dark color » ; pinceau saturé puis essuyé très légèrement sur la palette — « a little bit of oil go a long way » grâce à la couche de fondu. Ombres posées de façon très rough (« pinning in some shadows » + modeling) : l'huile pardonne, on corrige ensuite.",
+          "timestamp": "03:53",
+          "timestamp_end": "12:41",
+          "paints": [
+            {
+              "brand": "Abteilung 502",
+              "type": "Huile",
+              "name": "Vert (couche de fondu / modulation)",
+              "code": null,
+              "hex": "#2A5A30",
+              "mention_context": "Huile verte pour couche de fondu et modulation (plus foncée en bas, plus claire au milieu et en haut, 17:49–18:06). Nom de teinte exact non dit. Pour l'aéro : « a glob of oil » (7:05) — la couleur n'est pas nommée ; la consigne générale est de rapprocher l'huile de la base acrylique (inféré : un vert proche). Hex approximatif."
+            },
+            {
+              "brand": "Abteilung 502",
+              "type": "Huile",
+              "name": "Filtre bleu (très léger)",
+              "code": null,
+              "hex": "#2A4A8A",
+              "mention_context": "Sur la pièce verte : « we'll also filter it a very slight blue filter onto that » (4:09). Teinte exacte non nommée. Hex approximatif."
+            },
+            {
+              "brand": "Abteilung 502",
+              "type": "Huile",
+              "name": "Mélange sombre et froid (deux teintes non nommées)",
+              "code": null,
+              "hex": null,
+              "mention_context": "« I'm going to just mix these two » pour un « nice and cool dark color » (11:44). Teintes exactes non nommées."
+            }
+          ],
+          "dilution": "Huile très fine / translucide ; le mélange « cool dark » est chargé puis fortement retiré sur la palette (pas de white spirit mentionné ici).",
+          "tools": [
+            "Pinceau",
+            "Palette",
+            "Pinceau à feathering ensuite"
+          ],
+          "duration": null,
+          "tips": [
+            "Modulation = clarté (plus foncé / plus clair). Filtrage = teinte (ici un bleu très léger).",
+            "Le mélange exact des « two » teintes n'est pas nommé.",
+            "Le timestamp 03:53 est l'exemple déjà montré en introduction ; le geste est repris dans la démo vers 11:17."
+          ]
+        },
+        {
+          "order": 4,
+          "title": "Garder le vert simple : plus foncé en bas, plus clair au milieu et en haut",
+          "text": "Focus annoncé sur la rouille, donc le vert reste simple au début : un peu de **vert plus foncé en bas**, un peu de **vert plus clair au milieu et en haut**, « and that's pretty much I'm gonna do to the green ». Les zones plus claires paraissent **faded** : les huiles riches en **blanc / gris** désaturent et retirent de la richesse — c'est un moyen volontaire d'affaiblir la couleur.",
+          "timestamp": "17:40",
+          "timestamp_end": "18:31",
+          "paints": [
+            {
+              "brand": "Abteilung 502",
+              "type": "Huile",
+              "name": "Vert (couche de fondu / modulation)",
+              "code": null,
+              "hex": "#2A5A30",
+              "mention_context": "Huile verte pour couche de fondu et modulation (plus foncée en bas, plus claire au milieu et en haut, 17:49–18:06). Nom de teinte exact non dit. Pour l'aéro : « a glob of oil » (7:05) — la couleur n'est pas nommée ; la consigne générale est de rapprocher l'huile de la base acrylique (inféré : un vert proche). Hex approximatif."
+            },
+            {
+              "brand": "Abteilung 502",
+              "type": "Huile",
+              "name": "Vert éclairci (fort contenu de blanc / gris)",
+              "code": null,
+              "hex": "#8A9A70",
+              "mention_context": "Verts plus clairs au milieu et en haut ; les huiles « that have a lot of white content, a grey content » désaturent et donnent un aspect faded (18:15–18:31). Hex approximatif."
+            }
+          ],
+          "dilution": "Non précisée ; les clairs sont liés à un fort contenu de blanc/gris dans l'huile.",
+          "tools": [
+            "Pinceau"
+          ],
+          "duration": null,
+          "tips": [
+            "Le vert est volontairement simple pour laisser la place à la rouille.",
+            "Blanc/gris dans l'huile = look désaturé / faded."
+          ]
+        },
+        {
+          "order": 5,
+          "title": "Rouille : huiles dans les creux, puis émaux après vernis",
+          "text": "Il se concentre ensuite sur les teintes rouille : **rust-colored oils**, travaillées **dans les creux**, autour des petits détails. Après « a few layers of those greens and whites and some of those rust », séchage 24 h et vernis (étape commune). Il précise alors que **beaucoup des couches secondaires d'huile et de rouille sur ce vert étaient de l'émail**, rendues possibles par le film de vernis.",
+          "timestamp": "18:06",
+          "timestamp_end": "19:17",
+          "paints": [
+            {
+              "brand": "Abteilung 502",
+              "type": "Huile",
+              "name": "Rust (teintes rouille)",
+              "code": null,
+              "hex": "#B85A28",
+              "mention_context": "« rust-colored oils » dans les creux, autour des détails (18:06–18:15) ; « some of those rust » (18:38)."
+            },
+            {
+              "brand": null,
+              "type": "Email",
+              "name": "Rouille / couches secondaires (émail)",
+              "code": null,
+              "hex": "#8A3A18",
+              "mention_context": "« a lot of the secondary layers of oils and rust that I did on that green that was all enamel work » (19:08–19:17). Marque non dite. Après le vernis."
+            },
+            {
+              "brand": null,
+              "type": "Vernis",
+              "name": "Acrylic ultra matte varnish",
+              "code": null,
+              "hex": "#E8E8E8",
+              "mention_context": "« just an acrylic ultra matte varnish » (18:54), « a couple layers ». Marque non dite."
+            }
+          ],
+          "dilution": "Huiles : non précisée, travail dans les creux. Émaux : après vernis, non détaillés ici.",
+          "tools": [
+            "Pinceau"
+          ],
+          "duration": "Les émaux viennent après le séchage 24 h + vernis.",
+          "tips": [
+            "Sur le vert, la rouille est le sujet principal, pas un simple accent.",
+            "Bien séparer : première rouille en **huile** avant vernis ; couches secondaires en **émail** après le clear coat."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "white-demo",
+      "name": "Exemple supplémentaire : pièce / modèle blanc",
+      "name_en": "White example (same blending-layer technique)",
+      "description": "Troisième démonstration du **même** principe de couche de fondu, sur un modèle entier **apprêté et basé en blanc**. Ce n'est pas l'une des deux armures bleue/verte, mais le transcript s'y attarde : palette de blancs, gris clairs et teintes poussiéreuses, huile blanche frottée partout, puis un **light brown / dust color** 502 dans les creux, feathering, et nettoyage au coton-tige.",
+      "paints": [
+        {
+          "brand": null,
+          "type": "Acrylique",
+          "name": "Blanc (sous-couche / base)",
+          "code": null,
+          "hex": "#F5F5F5",
+          "mention_context": "Modèle blanc : « primed and base coated the entire model out in a white color » (10:21). Marque non dite."
+        },
+        {
+          "brand": "Abteilung 502",
+          "type": "Huile",
+          "name": "Blancs, gris clairs et teintes poussiéreuses",
+          "code": null,
+          "hex": "#D8D0C4",
+          "mention_context": "Palette blanche : « lots of light grays and kind of dusty colors » + « white oil » (10:12–10:30). Hex approximatif."
+        },
+        {
+          "brand": "Abteilung 502",
+          "type": "Huile",
+          "name": "Light Brown (dust color)",
+          "code": null,
+          "hex": "#A07840",
+          "mention_context": "« a dust color, a light brown from the ad salon 502 » (12:57). ASR Abteilung 502. Hex approximatif."
+        }
+      ],
+      "tools": [
+        "Grand pinceau (modèle large) ; plus petit pinceau sur petite figurine",
+        "Palette",
+        "Pinceau à feathering",
+        "Coton-tige (Q-tip)"
+      ],
+      "steps": [
+        {
+          "order": 1,
+          "title": "Base blanche et couche de fondu à l'huile blanche",
+          "text": "Le modèle est « primed and base coated […] in a white color ». Palette : beaucoup de gris clairs et de teintes poussiéreuses. Au **grand pinceau** (ou plus petit sur petite figurine), on travaille l'huile blanche dans toute la surface et les creux, en couche très fine.",
+          "timestamp": "10:12",
+          "timestamp_end": "10:37",
+          "paints": [
+            {
+              "brand": null,
+              "type": "Acrylique",
+              "name": "Blanc (sous-couche / base)",
+              "code": null,
+              "hex": "#F5F5F5",
+              "mention_context": "Modèle blanc : « primed and base coated the entire model out in a white color » (10:21). Marque non dite."
+            },
+            {
+              "brand": "Abteilung 502",
+              "type": "Huile",
+              "name": "Blancs, gris clairs et teintes poussiéreuses",
+              "code": null,
+              "hex": "#D8D0C4",
+              "mention_context": "Palette blanche : « lots of light grays and kind of dusty colors » + « white oil » (10:12–10:30). Hex approximatif."
+            }
+          ],
+          "dilution": "Aucun diluant mentionné (même frottis que la recette bleue).",
+          "tools": [
+            "Grand pinceau (adapter la taille au modèle)",
+            "Palette"
+          ],
+          "duration": null,
+          "tips": [
+            "Adapter la taille du pinceau à l'échelle du modèle."
+          ]
+        },
+        {
+          "order": 2,
+          "title": "Poussière : Light Brown 502 dans les creux, puis feathering et Q-tip",
+          "text": "Pour un effet plus dusty : **light brown** d'Abteilung 502, en commençant typiquement **par les creux** puis en s'en éloignant pour créer le contraste et le modeling. Puis **feathering** : le pinceau reprend de la couche de fondu, la mélange à la teinte plus sombre, et adoucit le tout. On peut ensuite, de façon plus contrôlée, retirer de l'huile au **coton-tige** pour révéler le blanc du dessous.",
+          "timestamp": "12:49",
+          "timestamp_end": "14:20",
+          "paints": [
+            {
+              "brand": "Abteilung 502",
+              "type": "Huile",
+              "name": "Light Brown (dust color)",
+              "code": null,
+              "hex": "#A07840",
+              "mention_context": "« a dust color, a light brown from the ad salon 502 » (12:57). ASR Abteilung 502. Hex approximatif."
+            }
+          ],
+          "dilution": "Léger ; on peut en retirer encore au Q-tip imbibé ou non (le texte dit « use a q-tip and kind of remove some of the excess oil », sans préciser si le coton est mouillé de white spirit).",
+          "tools": [
+            "Pinceau",
+            "Pinceau à feathering",
+            "Coton-tige"
+          ],
+          "duration": null,
+          "tips": [
+            "Creux d'abord, puis on ressort — le contraste se construit ainsi.",
+            "L'huile offre « complete control » : on peut toujours en retirer."
+          ]
         }
       ]
     }
   ],
-  "overview": "Zatcaskagoon (Grimdark Compendium) propose une vue d'ensemble des techniques à l'huile déjà utilisées dans la série « weathering » : la plupart ont été détaillées dans des vidéos précédentes ; celle-ci les rassemble. Le titre annonce trois techniques de base, dont une inspirée de Bob Ross. D'après le brief de Marc, le peintre applique la même technique sur une pièce bleue et une pièce verte : les deux sections sont donc séparées ci-dessous, prêtes à recevoir le plan pas à pas (peintures par étape, ordre, dilution, outils, timings, astuces) dès que la transcription pourra être relue en entier. Ce niveau de détail n'a PAS été inventé.",
-  "chapters": [],
-  "notes": "Transcription : fetch réussi une fois (en auto-généré, 535 extraits) avec l'intro « what's up guys that's [Zatcaskagoon] … back with another video tutorial and this time we're gonna be taking a look at a little overview video it's gonna be talking about all the oil techniques that we've been using so far in the weathering tutorial series so most everything we're gonna talk about in this video we've already covered in greater detail in previous videos… ». Le fichier complet n'a pas été écrit avant le blocage IpBlocked. La description YouTube ne contient ni chapitres ni liste de peintures. Pour obtenir le plan « extreme detail » demandé : fournir la transcription, des cookies YouTube, un relais résidentiel, ou *Route traffic through this computer* puis relancer l'ingest. Ensuite remplir à la main les steps des pièces blue/green et relancer `--render-only`."
+  "painter_comments": [
+    {
+      "text": "Abteilung 502 a moins d'huile de lin que les huiles d'artiste : bien mieux adapté au plastique non absorbant, et ça sèche plus vite.",
+      "timestamp": "00:51",
+      "piece": null
+    },
+    {
+      "text": "La couche de fondu à l'huile est une adaptation directe du liquid white de Bob Ross (toile humide et glissante pour fondre facilement par-dessus).",
+      "timestamp": "04:23",
+      "piece": null
+    },
+    {
+      "text": "Rapprocher autant que possible la teinte d'huile de la base acrylique ; un mélange au tube suffit, ça n'a pas à être parfait.",
+      "timestamp": "05:30",
+      "piece": null
+    },
+    {
+      "text": "Si on débute l'huile à l'aérographe, diluer dans un petit récipient plutôt que dans l'aéro.",
+      "timestamp": "07:13",
+      "piece": "green"
+    },
+    {
+      "text": "Le film un peu brillant juste après l'aéro est normal pour une huile.",
+      "timestamp": "07:29",
+      "piece": "green"
+    },
+    {
+      "text": "Charger le pinceau à fond, puis essuyer sur la palette jusqu'à voir la surface et un aspect strié : alors on est à la bonne charge, très fin.",
+      "timestamp": "08:52",
+      "piece": "blue"
+    },
+    {
+      "text": "Beaucoup de messages de gens qui ont peur de ne pas travailler assez fin, ou que les huiles mettent trop longtemps à sécher : utiliser de l'Abteilung 502 et viser une couche presque 100 % translucide.",
+      "timestamp": "10:55",
+      "piece": null
+    },
+    {
+      "text": "Une petite quantité d'huile va très loin une fois la couche de fondu en place.",
+      "timestamp": "12:10",
+      "piece": null
+    },
+    {
+      "text": "On peut y aller rough : « I don't really care what it looks like going on » — l'huile est très pardonnante, on corrige ensuite.",
+      "timestamp": "12:25",
+      "piece": null
+    },
+    {
+      "text": "On n'est pas encore au détail ; on rend vite des variations de couleur pour l'intérêt visuel, le détail vient après le vernis.",
+      "timestamp": "15:09",
+      "piece": null
+    },
+    {
+      "text": "Toujours planifier sa palette.",
+      "timestamp": "15:50",
+      "piece": "blue"
+    },
+    {
+      "text": "Les coulures sont plus belles quand elles sont parfaitement droites : on les redresse au pinceau de feathering.",
+      "timestamp": "16:08",
+      "piece": "blue"
+    },
+    {
+      "text": "Les huiles riches en blanc ou en gris désaturent la couleur : utile pour un look faded.",
+      "timestamp": "18:15",
+      "piece": "green"
+    },
+    {
+      "text": "Le vernis (clear coat) pose une barrière sur l'huile et permet d'autres couches d'huile, d'émail et de détail.",
+      "timestamp": "19:17",
+      "piece": null
+    }
+  ],
+  "techniques": [
+    {
+      "slug": "blending-layer",
+      "name": "Blending layer (Bob Ross / liquid white)",
+      "name_fr": "Couche de fondu (Bob Ross / liquid white)"
+    },
+    {
+      "slug": "modeling",
+      "name": "Modeling",
+      "name_fr": "Modeling (taches / mottling)"
+    },
+    {
+      "slug": "color-modulation",
+      "name": "Color modulation",
+      "name_fr": "Modulation de couleur"
+    },
+    {
+      "slug": "filtre",
+      "name": "Filter",
+      "name_fr": "Filtre"
+    },
+    {
+      "slug": "oil-and-air",
+      "name": "Oil and air",
+      "name_fr": "Huile à l'aérographe"
+    },
+    {
+      "slug": "dry-brush",
+      "name": "Dry brush / scrubbing",
+      "name_fr": "Frottis / brossage à sec (couche de fondu)"
+    },
+    {
+      "slug": "feathering",
+      "name": "Feathering",
+      "name_fr": "Feathering"
+    },
+    {
+      "slug": "airbrush",
+      "name": "Airbrush",
+      "name_fr": "Aérographe"
+    },
+    {
+      "slug": "lavis",
+      "name": "Wash",
+      "name_fr": "Lavis"
+    },
+    {
+      "slug": "chipping",
+      "name": "Chipping",
+      "name_fr": "Écaillage"
+    }
+  ],
+  "tags": [
+    "huile",
+    "abteilung-502",
+    "grimdark-compendium",
+    "zatcaskagoon",
+    "bob-ross",
+    "liquid-white",
+    "couche-de-fondu",
+    "modeling",
+    "modulation",
+    "filtrage",
+    "aerographe",
+    "feathering",
+    "piece-bleue",
+    "piece-verte",
+    "thousand-sons-blue",
+    "rouille",
+    "email",
+    "vernis",
+    "weathering",
+    "tutoriel"
+  ],
+  "tools": [
+    "Huiles Abteilung 502 (préférées à l'huile d'artiste)",
+    "Palette",
+    "Pinceaux (chargement + essuyage ; un autre pour le modeling ; un à poils très souples pour le feathering)",
+    "Aérographe (méthode oil and air, pièce verte)",
+    "Mineral spirits (dilution aéro + retrait d'excédent uniquement pour cette méthode)",
+    "Petit récipient de mélange (conseillé aux débutants pour l'aéro)",
+    "Coton-tiges (Q-tips)",
+    "Daubers de laine (dit « wool bobbers »)",
+    "Chiffon (grands modèles)",
+    "Vernis acrylique ultra-mat"
+  ],
+  "notes": "Fiche remplie à la main d'après la transcription fournie par Marc (`Technical/transcripts/jJA9_8FKu_E.txt`). Les hex sont des approximations communautaires. Les inférences (ASR « whole red » → Hull Red / Vallejo ; couleur exacte de l'huile dans l'aéro du vert ; marque de Turquoise Light) sont signalées dans les contextes et les astuces. Aucun ratio de dilution chiffré n'apparaît dans le transcript (seulement « enough to spray »). Un troisième exemple blanc figure dans la vidéo et a été isolé pour ne pas le confondre avec les deux armures."
 }
