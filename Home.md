@@ -32,13 +32,6 @@ Choisis une chaîne, puis une vidéo (titre + court résumé) pour ouvrir la fic
 
 - [[Videos/Huiles - 3 techniques de fondu (bleu vs vert)]] — Vue d'ensemble des huiles Abteilung 502 : couche de fondu inspirée du liquid white de Bob Ross, modeling, modulation et filtrage, démontrés sur une pièce bleue (frottis) et une pièce verte (aérographe), avant vernis.
 
-## [[Channels/Inaccessibles - tests|Inaccessibles / tests]]
-
-Fiches de test ou vidéos inaccessibles (privées, introuvables, ou sans métadonnées).
-
-- [[Videos/Vidéo introuvable (aaaaaaaaaaa)]] — Identifiant de test inexistant : fiche minimale pour vérifier que le pipeline ne plante pas.
-- [[Videos/Vidéo introuvable (thisidisbad)]] — Identifiant de test inexistant, saisi via youtu.be : fiche minimale de repli.
-
 ## Autres index
 
 - [[Videos/Index|Toutes les vidéos]]

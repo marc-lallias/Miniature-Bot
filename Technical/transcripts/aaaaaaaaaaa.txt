@@ -1,5 +1,0 @@
-# video_id: aaaaaaaaaaa
-# title: aaaaaaaaaaa
-# channel: 
-# status: unavailable
-# reason: VideoUnavailable: Could not retrieve a transcript for the video https://www.youtube.com/watch?v=aaaaaaaaaaa! This is most likely caused by:
