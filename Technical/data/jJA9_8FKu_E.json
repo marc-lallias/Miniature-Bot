@@ -1023,5 +1023,7 @@
     "Chiffon (grands modèles)",
     "Vernis acrylique ultra-mat"
   ],
-  "notes": "Fiche remplie à la main d'après la transcription fournie par Marc (`Technical/transcripts/jJA9_8FKu_E.txt`). Les hex sont des approximations communautaires. Les inférences (ASR « whole red » → Hull Red / Vallejo ; couleur exacte de l'huile dans l'aéro du vert ; marque de Turquoise Light) sont signalées dans les contextes et les astuces. Aucun ratio de dilution chiffré n'apparaît dans le transcript (seulement « enough to spray »). Un troisième exemple blanc figure dans la vidéo et a été isolé pour ne pas le confondre avec les deux armures."
+  "notes": "Fiche remplie à la main d'après la transcription fournie par Marc (`Technical/transcripts/jJA9_8FKu_E.txt`). Les hex sont des approximations communautaires. Les inférences (ASR « whole red » → Hull Red / Vallejo ; couleur exacte de l'huile dans l'aéro du vert ; marque de Turquoise Light) sont signalées dans les contextes et les astuces. Aucun ratio de dilution chiffré n'apparaît dans le transcript (seulement « enough to spray »). Un troisième exemple blanc figure dans la vidéo et a été isolé pour ne pas le confondre avec les deux armures.",
+  "short_title": "Huiles - 3 techniques de fondu (bleu vs vert)",
+  "summary": "Vue d'ensemble des huiles Abteilung 502 : couche de fondu inspirée du liquid white de Bob Ross, modeling, modulation et filtrage, démontrés sur une pièce bleue (frottis) et une pièce verte (aérographe), avant vernis."
 }

@@ -227,5 +227,7 @@
     "Palette humide Redgrass Games",
     "Pinceaux Artis Opus"
   ],
-  "notes": "Peintures et chapitres repris mot à mot de la description YouTube officielle (hex approximatifs via Technical/config/paints_db.yaml). Les sous-titres ont bien été obtenus une première fois (piste en auto-générée, 659 extraits, ~25 000 caractères ; intro : « hi everyone it's Henry here and in this video I'm going to take you through a few different ways that you can paint up bone tusks and horn on your gaming Miniatures… ») puis un second fetch a été bloqué (RequestBlocked) avant sauvegarde du fichier complet. Relancer l'ingest quand les sous-titres sont accessibles, compléter ce JSON, puis `Technical/scripts/ingest --render-only`."
+  "notes": "Peintures et chapitres repris mot à mot de la description YouTube officielle (hex approximatifs via Technical/config/paints_db.yaml). Les sous-titres ont bien été obtenus une première fois (piste en auto-générée, 659 extraits, ~25 000 caractères ; intro : « hi everyone it's Henry here and in this video I'm going to take you through a few different ways that you can paint up bone tusks and horn on your gaming Miniatures… ») puis un second fetch a été bloqué (RequestBlocked) avant sauvegarde du fichier complet. Relancer l'ingest quand les sous-titres sont accessibles, compléter ce JSON, puis `Technical/scripts/ingest --render-only`.",
+  "short_title": "Os, cornes et défenses - Cult of Paint",
+  "summary": "Henry (Cult of Paint) montre plusieurs façons de peindre l'os, les défenses et les cornes sur des figurines de jeu, avec une liste officielle de peintures Citadel, Vallejo et Scale75."
 }

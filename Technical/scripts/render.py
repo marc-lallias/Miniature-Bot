@@ -11,11 +11,13 @@ from typing import Any
 
 from extract import load_techniques
 from paths import (
+    CHANNELS_DIR,
     DATA_DIR,
     PAINTS_DIR,
     PAINTS_HEX_DIR,
     PAINTS_TYPE_DIR,
     TECHNIQUES_DIR,
+    VAULT_ROOT,
     VIDEOS_DIR,
     ensure_dirs,
 )
@@ -143,14 +145,79 @@ def slugify(text: str) -> str:
     return text or "untitled"
 
 
-def video_note_path(doc: dict[str, Any]) -> Path:
+# Characters that break Obsidian/Git filenames or wikilinks.
+_UNSAFE_FILENAME = re.compile(r'[\\/:*?"<>|#\[\]]+')
+
+
+def clean_youtube_title(title: str) -> str:
+    title = re.sub(r"\s+", " ", (title or "").replace("\u00a0", " ")).strip()
+    # Wikilink aliases cannot contain pipes.
+    return title.replace("|", "—")
+
+
+def display_title(doc: dict[str, Any]) -> str:
+    """French condensed title, or a cleaned YouTube title fallback."""
+    short = (doc.get("short_title") or "").strip()
+    if short:
+        return short.replace("|", "—")
+    return clean_youtube_title(doc.get("title") or doc.get("video_id") or "Sans titre")
+
+
+def safe_filename_stem(name: str, video_id: str, max_len: int = 120) -> str:
+    stem = _UNSAFE_FILENAME.sub(" - ", name or "")
+    stem = re.sub(r"\s+", " ", stem).strip(" .")
+    if not stem:
+        stem = video_id
+    if len(stem) > max_len:
+        stem = stem[:max_len].rstrip(" .")
+    return stem
+
+
+def video_note_stem(doc: dict[str, Any], used: set[str] | None = None) -> str:
     vid = doc["video_id"]
-    return VIDEOS_DIR / f"{vid}.md"
+    stem = safe_filename_stem(display_title(doc), vid)
+    used = used if used is not None else set()
+    if stem.lower() in {u.lower() for u in used}:
+        stem = safe_filename_stem(f"{display_title(doc)} ({vid})", vid)
+    used.add(stem)
+    return stem
 
 
-def video_wikilink(doc: dict[str, Any]) -> str:
-    title = doc.get("title") or doc["video_id"]
-    return f"[[Videos/{doc['video_id']}|{title}]]"
+def assign_note_stems(docs: list[dict[str, Any]]) -> dict[str, str]:
+    """video_id -> unique filename stem (no .md), stable for a given render."""
+    used: set[str] = set()
+    out: dict[str, str] = {}
+    for doc in docs:
+        out[doc["video_id"]] = video_note_stem(doc, used)
+    return out
+
+
+# Filled at the start of each rebuild so wikilinks stay consistent.
+_NOTE_STEMS: dict[str, str] = {}
+
+
+def video_note_path(doc: dict[str, Any]) -> Path:
+    stem = _NOTE_STEMS.get(doc["video_id"]) or video_note_stem(doc)
+    return VIDEOS_DIR / f"{stem}.md"
+
+
+def video_wikilink(doc: dict[str, Any], label: str | None = None) -> str:
+    stem = _NOTE_STEMS.get(doc["video_id"]) or video_note_stem(doc)
+    text = (label or display_title(doc)).replace("|", "—")
+    if text == stem:
+        return f"[[Videos/{stem}]]"
+    return f"[[Videos/{stem}|{text}]]"
+
+
+def channel_stem(name: str) -> str:
+    return safe_filename_stem(name, "chaine")
+
+
+def channel_wikilink(name: str) -> str:
+    stem = channel_stem(name)
+    if stem == name:
+        return f"[[Channels/{stem}]]"
+    return f"[[Channels/{stem}|{name}]]"
 
 
 def paint_table(paints: list[dict[str, Any]]) -> str:
@@ -235,20 +302,29 @@ def detailed_steps_table(steps: list[dict[str, Any]]) -> str:
 
 def render_video_note(doc: dict[str, Any]) -> str:
     vid = doc["video_id"]
-    title = doc.get("title") or vid
+    title = display_title(doc)
+    youtube_title = doc.get("title") or vid
     status = doc.get("status") or "ok"
     tags = doc.get("tags") or []
-    fm = frontmatter({
+    aliases = [vid]
+    if youtube_title and youtube_title != title and youtube_title not in aliases:
+        aliases.append(clean_youtube_title(youtube_title))
+    fm_fields = {
         "title": title,
+        "short_title": title,
+        "youtube_title": youtube_title,
+        "summary": (doc.get("summary") or "").strip() or None,
         "channel": doc.get("channel"),
         "url": doc.get("url") or f"https://www.youtube.com/watch?v={vid}",
         "video_id": vid,
+        "aliases": aliases,
         "date_added": doc.get("date_added") or str(date.today()),
         "status": status,
         "transcript_status": doc.get("transcript_status") or ("ok" if status == "ok" else "missing"),
         "status_reason": doc.get("status_reason"),
         "tags": tags,
-    })
+    }
+    fm = frontmatter(fm_fields)
 
     thumb_remote = doc.get("thumbnail_url") or f"https://img.youtube.com/vi/{vid}/hqdefault.jpg"
     parts = [
@@ -264,9 +340,10 @@ def render_video_note(doc: dict[str, Any]) -> str:
         local_name = Path(doc["thumbnail_local"]).name
         parts += [f"Copie locale hors-ligne : [[attachments/{local_name}]]", ""]
 
-    channel = doc.get("channel") or "—"
+    channel = doc.get("channel")
+    channel_disp = channel_wikilink(channel) if channel else "—"
     parts += [
-        f"- **Chaîne :** {channel}",
+        f"- **Chaîne :** {channel_disp}",
         f"- **Lien :** [{doc.get('url') or f'https://www.youtube.com/watch?v={vid}'}]({doc.get('url') or f'https://www.youtube.com/watch?v={vid}'})",
         f"- **Statut :** `{status}`",
     ]
@@ -365,12 +442,11 @@ def write_video_notes(docs: list[dict[str, Any]]) -> None:
         path = video_note_path(doc)
         path.write_text(render_video_note(doc), encoding="utf-8")
         wanted.add(path)
-    # Idempotent cleanup: remove leftover generated video notes whose JSON disappeared.
-    # We only delete files that look like 11-char id notes.
+    # Idempotent cleanup: drop leftover video notes (old video_id filenames, renamed titles).
     for path in VIDEOS_DIR.glob("*.md"):
         if path.name == "Index.md":
             continue
-        if re.fullmatch(r"[A-Za-z0-9_-]{11}\.md", path.name) and path not in wanted:
+        if path not in wanted:
             path.unlink()
 
 
@@ -380,12 +456,16 @@ def render_videos_index(docs: list[dict[str, Any]]) -> str:
         "",
         "# Index des vidéos",
         "",
+        "← [[Home|Accueil]]",
+        "",
         "Fiche régénérée automatiquement à partir de `Technical/data/*.json`.",
         "",
-        "| Vidéo | Chaîne | Statut | Peintures | Techniques |",
-        "| --- | --- | --- | --- | --- |",
+        "| Vidéo | Chaîne | Résumé | Statut |",
+        "| --- | --- | --- | --- |",
     ]
-    for doc in sorted(docs, key=lambda d: (d.get("date_added") or "", d.get("title") or ""), reverse=True):
+    def _sort_key(d: dict[str, Any]):
+        return (d.get("channel") or "zzz", display_title(d).lower())
+    for doc in sorted(docs, key=_sort_key):
         paints = ", ".join(
             f"{p.get('brand') or ''} {p.get('name') or ''}".strip()
             for p in (doc.get("paints") or [])[:8]
@@ -394,8 +474,11 @@ def render_videos_index(docs: list[dict[str, Any]]) -> str:
             (t.get("name_fr") or t.get("name") or t.get("slug") if isinstance(t, dict) else str(t))
             for t in (doc.get("techniques") or [])
         ) or "—"
+        summary = (doc.get("summary") or "").replace("|", "—").strip() or "—"
+        chan = doc.get("channel")
+        chan_cell = channel_wikilink(chan) if chan else "—"
         lines.append(
-            f"| {video_wikilink(doc)} | {doc.get('channel') or '—'} | `{doc.get('status') or '?'}` | {paints} | {techs} |"
+            f"| {video_wikilink(doc)} | {chan_cell} | {summary} | `{doc.get('status') or '?'}` |"
         )
     lines.append("")
     return "\n".join(lines)
@@ -496,6 +579,8 @@ def render_paints_index(by_hex: dict, by_type: dict) -> str:
         frontmatter({"title": "Index des peintures", "tags": ["index", "paints"]}),
         "",
         "# Index des peintures",
+        "",
+        "← [[Home|Accueil]] · [[Videos/Index|Vidéos]]",
         "",
         "Régénéré automatiquement depuis `Technical/data/*.json`.",
         "",
@@ -608,11 +693,133 @@ def write_technique_notes(docs: list[dict[str, Any]]) -> None:
         upsert_generated_section(TECHNIQUES_DIR / f"{slug}.md", f"# {title}", "\n".join(gen_lines), stub=stub)
 
 
+
+TEST_CHANNEL = "Inaccessibles / tests"
+
+
+def _is_test_or_inaccessible(doc: dict[str, Any]) -> bool:
+    channel = (doc.get("channel") or "").strip()
+    if not channel:
+        return True
+    if doc.get("status") == "inaccessible" and "test" in (doc.get("tags") or []):
+        return True
+    return False
+
+
+def write_home_and_channels(docs: list[dict[str, Any]]) -> None:
+    CHANNELS_DIR.mkdir(parents=True, exist_ok=True)
+    groups: dict[str, list[dict[str, Any]]] = {}
+    for doc in docs:
+        if _is_test_or_inaccessible(doc):
+            key = TEST_CHANNEL
+        else:
+            key = doc.get("channel") or TEST_CHANNEL
+        groups.setdefault(key, []).append(doc)
+
+    wanted = set()
+    for name, videos in groups.items():
+        stem = channel_stem(name)
+        path = CHANNELS_DIR / f"{stem}.md"
+        path.write_text(render_channel_page(name, videos), encoding="utf-8")
+        wanted.add(path)
+    for path in CHANNELS_DIR.glob("*.md"):
+        if path not in wanted:
+            path.unlink()
+
+    home = VAULT_ROOT / "Home.md"
+    stub = "\n".join([
+        frontmatter({"title": "Accueil", "tags": ["home"]}),
+        "",
+        "# Accueil",
+        "",
+        "Coffre de tutoriels de peinture de figurines, classé par chaîne YouTube.",
+        "Choisis une chaîne, puis une vidéo (titre + court résumé) pour ouvrir la fiche.",
+        "",
+    ])
+    body = render_home_generated(groups)
+    upsert_generated_section(home, "# Accueil", body, stub=stub)
+
+
+def render_channel_page(name: str, videos: list[dict[str, Any]]) -> str:
+    videos = sorted(videos, key=lambda d: display_title(d).lower())
+    lines = [
+        frontmatter({
+            "title": name,
+            "channel": name if name != TEST_CHANNEL else None,
+            "generated": True,
+            "tags": ["channel"],
+        }),
+        "",
+        f"# {name}",
+        "",
+        f"← [[Home|Accueil]] · [[Videos/Index|Toutes les vidéos]]",
+        "",
+        (f"{len(videos)} vidéo dans le coffre." if len(videos) == 1 else f"{len(videos)} vidéos dans le coffre."),
+        "",
+        "## Vidéos",
+        "",
+    ]
+    for doc in videos:
+        summary = (doc.get("summary") or "").strip() or "_Pas encore de résumé._"
+        lines += [f"### {video_wikilink(doc)}", "", summary, ""]
+        if doc.get("status") and doc["status"] != "ok":
+            lines.append(f"Statut : `{doc['status']}`")
+            lines.append("")
+    return "\n".join(lines).rstrip() + "\n"
+
+
+def render_home_generated(groups: dict[str, list[dict[str, Any]]]) -> str:
+    real = {k: v for k, v in groups.items() if k != TEST_CHANNEL}
+    tests = groups.get(TEST_CHANNEL) or []
+    lines = ["## Chaînes YouTube", ""]
+    if not real:
+        lines.append("_Aucune chaîne indexée pour le moment._")
+        lines.append("")
+    for name in sorted(real, key=lambda s: s.lower()):
+        vids = sorted(real[name], key=lambda d: display_title(d).lower())
+        lines += [
+            f"### {channel_wikilink(name)}",
+            "",
+            (f"{len(vids)} tutoriel indexé." if len(vids) == 1 else f"{len(vids)} tutoriels indexés."),
+            "",
+        ]
+        for doc in vids:
+            summary = (doc.get("summary") or "").strip()
+            if summary:
+                lines.append(f"- {video_wikilink(doc)} — {summary}")
+            else:
+                lines.append(f"- {video_wikilink(doc)}")
+        lines.append("")
+    if tests:
+        lines += [
+            f"## {channel_wikilink(TEST_CHANNEL)}",
+            "",
+            "Fiches de test ou vidéos inaccessibles (privées, introuvables, ou sans métadonnées).",
+            "",
+        ]
+        for doc in sorted(tests, key=lambda d: display_title(d).lower()):
+            summary = (doc.get("summary") or "").strip()
+            extra = f" — {summary}" if summary else ""
+            lines.append(f"- {video_wikilink(doc)}{extra}")
+        lines.append("")
+    lines += [
+        "## Autres index",
+        "",
+        "- [[Videos/Index|Toutes les vidéos]]",
+        "- [[Paints/Index|Peintures]]",
+        "- [[Technical/README|Mode d'emploi du pipeline]]",
+        "",
+    ]
+    return "\n".join(lines)
+
 def rebuild_all() -> int:
+    global _NOTE_STEMS
     ensure_dirs()
     docs = load_all_json()
+    _NOTE_STEMS = assign_note_stems(docs)
     write_video_notes(docs)
     (VIDEOS_DIR / "Index.md").write_text(render_videos_index(docs), encoding="utf-8")
     write_paint_indexes(docs)
     write_technique_notes(docs)
+    write_home_and_channels(docs)
     return len(docs)

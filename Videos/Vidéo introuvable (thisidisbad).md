@@ -1,8 +1,14 @@
 ---
-title: thisidisbad (test — vidéo introuvable)
+title: Vidéo introuvable (thisidisbad)
+short_title: Vidéo introuvable (thisidisbad)
+youtube_title: thisidisbad (test — vidéo introuvable)
+summary: "Identifiant de test inexistant, saisi via youtu.be : fiche minimale de repli."
 channel: null
 url: "https://www.youtube.com/watch?v=thisidisbad"
 video_id: thisidisbad
+aliases:
+  - thisidisbad
+  - thisidisbad (test — vidéo introuvable)
 date_added: "2026-11-29"
 status: inaccessible
 transcript_status: missing
@@ -12,9 +18,9 @@ tags:
   - inaccessible
 ---
 
-# thisidisbad (test — vidéo introuvable)
+# Vidéo introuvable (thisidisbad)
 
-![thisidisbad (test — vidéo introuvable)](https://img.youtube.com/vi/thisidisbad/hqdefault.jpg)
+![Vidéo introuvable (thisidisbad)](https://img.youtube.com/vi/thisidisbad/hqdefault.jpg)
 
 - **Chaîne :** —
 - **Lien :** [https://www.youtube.com/watch?v=thisidisbad](https://www.youtube.com/watch?v=thisidisbad)

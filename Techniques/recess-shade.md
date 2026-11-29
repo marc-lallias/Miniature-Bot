@@ -18,5 +18,5 @@ On applique l'ombre uniquement dans les recoins (pin wash ou pinceau fin) pour g
 <!-- BEGIN GENERATED -->
 ## Vidéos qui utilisent cette technique
 
-- [[Videos/DEU38NDR-0E|Oil Dot Filtering: The Ultimate Upgrade for Your Warhammer Vehicles]]
+- [[Videos/Filtre à points d'huile et pin wash - Cult of Paint]]
 <!-- END GENERATED -->

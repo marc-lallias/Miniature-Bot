@@ -1,8 +1,14 @@
 ---
-title: "How to Paint BONE, HORNS & TUSKS | Army Painting | Our Technique Toolbox Top Tips"
+title: "Os, cornes et défenses - Cult of Paint"
+short_title: "Os, cornes et défenses - Cult of Paint"
+youtube_title: "How to Paint BONE, HORNS & TUSKS | Army Painting | Our Technique Toolbox Top Tips"
+summary: "Henry (Cult of Paint) montre plusieurs façons de peindre l'os, les défenses et les cornes sur des figurines de jeu, avec une liste officielle de peintures Citadel, Vallejo et Scale75."
 channel: Cult of Paint
 url: "https://www.youtube.com/watch?v=VlNb85f05yw"
 video_id: VlNb85f05yw
+aliases:
+  - VlNb85f05yw
+  - "How to Paint BONE, HORNS & TUSKS — Army Painting — Our Technique Toolbox Top Tips"
 date_added: "2026-11-29"
 status: ok
 transcript_status: blocked
@@ -24,13 +30,13 @@ tags:
   - tutoriel
 ---
 
-# How to Paint BONE, HORNS & TUSKS | Army Painting | Our Technique Toolbox Top Tips
+# Os, cornes et défenses - Cult of Paint
 
-![How to Paint BONE, HORNS & TUSKS | Army Painting | Our Technique Toolbox Top Tips](https://img.youtube.com/vi/VlNb85f05yw/maxresdefault.jpg)
+![Os, cornes et défenses - Cult of Paint](https://img.youtube.com/vi/VlNb85f05yw/maxresdefault.jpg)
 
 Copie locale hors-ligne : [[attachments/VlNb85f05yw.jpg]]
 
-- **Chaîne :** Cult of Paint
+- **Chaîne :** [[Channels/Cult of Paint]]
 - **Lien :** [https://www.youtube.com/watch?v=VlNb85f05yw](https://www.youtube.com/watch?v=VlNb85f05yw)
 - **Statut :** `ok`
 - **Détail :** RequestBlocked: Could not retrieve a transcript for the video https://www.youtube.com/watch?v=VlNb85f05yw! This is most likely caused by: YouTube is blocking requests from your IP (datacenter / trop de requêtes). Un fetch avait réussi plus tôt dans la session mais n'avait pas encore été persisté.

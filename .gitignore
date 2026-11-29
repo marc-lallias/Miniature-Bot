@@ -440,11 +440,14 @@ Thumbs.db
 *~
 *.swp
 
-# Obsidian runtime (keep any app/community settings we may add later)
+# Obsidian runtime
 .obsidian/workspace.json
 .obsidian/workspace-mobile.json
 .obsidian/cache/
-.obsidian/plugins/
+# Ignore other community plugins, but keep the vendored Homepage plugin.
+.obsidian/plugins/*
+!.obsidian/plugins/homepage/
+!.obsidian/plugins/homepage/**
 
 # Secrets — never commit cookies used as a transcript workaround
 Technical/config/cookies.txt

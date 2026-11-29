@@ -21,6 +21,6 @@ D'après la même vidéo : le **filtrage** se distingue de la modulation. La mod
 <!-- BEGIN GENERATED -->
 ## Vidéos qui utilisent cette technique
 
-- [[Videos/DEU38NDR-0E|Oil Dot Filtering: The Ultimate Upgrade for Your Warhammer Vehicles]]
-- [[Videos/jJA9_8FKu_E|Miniature Painting with Oils -  Three Basic Techniques, One I learned from Bob Ross!]]
+- [[Videos/Filtre à points d'huile et pin wash - Cult of Paint]]
+- [[Videos/Huiles - 3 techniques de fondu (bleu vs vert)]]
 <!-- END GENERATED -->

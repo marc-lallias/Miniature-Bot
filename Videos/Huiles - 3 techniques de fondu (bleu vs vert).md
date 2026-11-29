@@ -1,8 +1,14 @@
 ---
-title: "Miniature Painting with Oils -  Three Basic Techniques, One I learned from Bob Ross!"
+title: "Huiles - 3 techniques de fondu (bleu vs vert)"
+short_title: "Huiles - 3 techniques de fondu (bleu vs vert)"
+youtube_title: "Miniature Painting with Oils -  Three Basic Techniques, One I learned from Bob Ross!"
+summary: "Vue d'ensemble des huiles Abteilung 502 : couche de fondu inspirée du liquid white de Bob Ross, modeling, modulation et filtrage, démontrés sur une pièce bleue (frottis) et une pièce verte (aérographe), avant vernis."
 channel: Grimdark Compendium
 url: "https://www.youtube.com/watch?v=jJA9_8FKu_E"
 video_id: jJA9_8FKu_E
+aliases:
+  - jJA9_8FKu_E
+  - "Miniature Painting with Oils - Three Basic Techniques, One I learned from Bob Ross!"
 date_added: "2026-11-29"
 status: ok
 transcript_status: ok
@@ -30,13 +36,13 @@ tags:
   - tutoriel
 ---
 
-# Miniature Painting with Oils -  Three Basic Techniques, One I learned from Bob Ross!
+# Huiles - 3 techniques de fondu (bleu vs vert)
 
-![Miniature Painting with Oils -  Three Basic Techniques, One I learned from Bob Ross!](https://img.youtube.com/vi/jJA9_8FKu_E/maxresdefault.jpg)
+![Huiles - 3 techniques de fondu (bleu vs vert)](https://img.youtube.com/vi/jJA9_8FKu_E/maxresdefault.jpg)
 
 Copie locale hors-ligne : [[attachments/jJA9_8FKu_E.jpg]]
 
-- **Chaîne :** Grimdark Compendium
+- **Chaîne :** [[Channels/Grimdark Compendium]]
 - **Lien :** [https://www.youtube.com/watch?v=jJA9_8FKu_E](https://www.youtube.com/watch?v=jJA9_8FKu_E)
 - **Statut :** `ok`
 - **Détail :** Sous-titres YouTube toujours bloqués depuis l'IP du coffre (IpBlocked/RequestBlocked) ; transcription collée par Marc et relue intégralement.

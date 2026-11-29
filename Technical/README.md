@@ -141,3 +141,32 @@ Pistes de contournement (à activer toi-même, rien n'est câblé ici de risqué
 - Coller ou déposer une transcription dans `Technical/transcripts/<id>.txt` + `.segments.json`, puis `ingest --reextract <id>` ou, mieux, remplir le JSON à la main et `--render-only`.
 
 Ne commite jamais de cookies ou de jetons.
+
+## Titres de fiches et page d'accueil
+
+Chaque JSON peut (et devrait) porter :
+
+- `short_title` — titre français condensé (titre de la vidéo + ce qui est enseigné), utilisé comme **nom de fichier** et titre affiché. Ex. `Os, cornes et défenses - Cult of Paint` ou `Huiles - 3 techniques de fondu (bleu vs vert)`.
+- `summary` — un ou deux phrases en français sur le contenu enseigné, affiché sur [[Home]] et les pages `Channels/`.
+
+Sans `short_title`, le rendu se rabat sur le titre YouTube nettoyé. L'identifiant reste dans le frontmatter (`video_id`) et en `aliases`, pour que les anciens `[[jJA9_8FKu_E]]` continuent de fonctionner. Les caractères `/ : * ? " < > | # [ ]` sont retirés du nom de fichier (sûreté Obsidian/Git).
+
+Le rendu régénère aussi :
+
+- `Home.md` — liste des chaînes YouTube
+- `Channels/<Chaîne>.md` — toutes les vidéos de la chaîne, avec titre et résumé
+
+Après une édition de `short_title` / `summary`, relancer `Technical/scripts/ingest --render-only`.
+
+## Ouvrir l'accueil au démarrage d'Obsidian
+
+Le coffre inclut le plugin communautaire [Homepage](https://github.com/mirnovov/obsidian-homepage) (licence MIT, fichiers vendored dans `.obsidian/plugins/homepage/`, version 4.6.0, Obsidian ≥ 1.13) configuré pour ouvrir `Home.md` au lancement.
+
+À la **première ouverture** du dossier dans Obsidian :
+
+1. Faire confiance au coffre si Obsidian le demande.
+2. Réglages → **Plugins communautaires** : désactiver le mode restreint / autoriser les plugins communautaires.
+3. Vérifier que **Homepage** est activé (déjà listé dans `.obsidian/community-plugins.json`).
+4. Au prochain démarrage, `Home.md` doit s'afficher. On peut aussi lancer la commande « Open homepage ».
+
+Sans le plugin, `Home.md` reste la page à ouvrir ; son nom la place près du haut de la liste de fichiers.

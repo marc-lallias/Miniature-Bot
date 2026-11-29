@@ -1,8 +1,14 @@
 ---
-title: "Oil Dot Filtering: The Ultimate Upgrade for Your Warhammer Vehicles"
+title: "Filtre à points d'huile et pin wash - Cult of Paint"
+short_title: "Filtre à points d'huile et pin wash - Cult of Paint"
+youtube_title: "Oil Dot Filtering: The Ultimate Upgrade for Your Warhammer Vehicles"
+summary: "Henry applique un oil dot filtering puis un pin wash sur un Fellblade Space Marine en schéma Death Guard de l'Hérésie, dans le cadre du Super Heavy challenge."
 channel: Cult of Paint
 url: "https://www.youtube.com/watch?v=DEU38NDR-0E"
 video_id: "DEU38NDR-0E"
+aliases:
+  - "DEU38NDR-0E"
+  - "Oil Dot Filtering: The Ultimate Upgrade for Your Warhammer Vehicles"
 date_added: "2026-11-29"
 status: ok
 transcript_status: blocked
@@ -20,13 +26,13 @@ tags:
   - tutoriel
 ---
 
-# Oil Dot Filtering: The Ultimate Upgrade for Your Warhammer Vehicles
+# Filtre à points d'huile et pin wash - Cult of Paint
 
-![Oil Dot Filtering: The Ultimate Upgrade for Your Warhammer Vehicles](https://img.youtube.com/vi/DEU38NDR-0E/maxresdefault.jpg)
+![Filtre à points d'huile et pin wash - Cult of Paint](https://img.youtube.com/vi/DEU38NDR-0E/maxresdefault.jpg)
 
 Copie locale hors-ligne : [[attachments/DEU38NDR-0E.jpg]]
 
-- **Chaîne :** Cult of Paint
+- **Chaîne :** [[Channels/Cult of Paint]]
 - **Lien :** [https://www.youtube.com/watch?v=DEU38NDR-0E](https://www.youtube.com/watch?v=DEU38NDR-0E)
 - **Statut :** `ok`
 - **Détail :** IpBlocked: Could not retrieve a transcript for the video https://www.youtube.com/watch?v=DEU38NDR-0E! This is most likely caused by: YouTube is blocking requests from your IP (datacenter / trop de requêtes). Un fetch avait réussi plus tôt dans la session mais n'avait pas encore été persisté.

@@ -23,5 +23,5 @@ D'après la même vidéo, variante **huile à l'aérographe** (« oil and air »
 <!-- BEGIN GENERATED -->
 ## Vidéos qui utilisent cette technique
 
-- [[Videos/jJA9_8FKu_E|Miniature Painting with Oils -  Three Basic Techniques, One I learned from Bob Ross!]]
+- [[Videos/Huiles - 3 techniques de fondu (bleu vs vert)]]
 <!-- END GENERATED -->

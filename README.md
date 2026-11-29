@@ -2,9 +2,11 @@
 
 Coffre [Obsidian](https://obsidian.md) en **Markdown pur**, synchronisable hors-ligne, destiné à un dépôt Git.
 
-- Une note par vidéo dans `Videos/`
+- Page d'accueil [[Home|Accueil]] (ouverte au démarrage d'Obsidian via le plugin Homepage)
+- Une note par vidéo dans `Videos/` (titre français condensé, pas l'identifiant YouTube)
+- Une page par chaîne dans `Channels/`
 - Peintures indexées par couleur (`Paints/By-Hex/`) et par type (`Paints/By-Type/`)
-- Techniques liées en `[[wikilinks]]`
+- Techniques liées en wikilinks Obsidian
 - Un pipeline Python qui part d'URL YouTube, sauve la transcription, écrit un JSON intermédiaire, puis rend les fiches
 
 ## Une commande

@@ -23,6 +23,7 @@ PAINTS_DIR = VAULT_ROOT / "Paints"
 PAINTS_HEX_DIR = PAINTS_DIR / "By-Hex"
 PAINTS_TYPE_DIR = PAINTS_DIR / "By-Type"
 TECHNIQUES_DIR = VAULT_ROOT / "Techniques"
+CHANNELS_DIR = VAULT_ROOT / "Channels"
 
 
 def ensure_dirs() -> None:
@@ -37,5 +38,6 @@ def ensure_dirs() -> None:
         PAINTS_HEX_DIR,
         PAINTS_TYPE_DIR,
         TECHNIQUES_DIR,
+        CHANNELS_DIR,
     ):
         d.mkdir(parents=True, exist_ok=True)

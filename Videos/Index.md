@@ -7,12 +7,14 @@ tags:
 
 # Index des vidéos
 
+← [[Home|Accueil]]
+
 Fiche régénérée automatiquement à partir de `Technical/data/*.json`.
 
-| Vidéo | Chaîne | Statut | Peintures | Techniques |
-| --- | --- | --- | --- | --- |
-| [[Videos/thisidisbad|thisidisbad (test — vidéo introuvable)]] | — | `inaccessible` | — | — |
-| [[Videos/aaaaaaaaaaa|aaaaaaaaaaa (test — vidéo introuvable)]] | — | `inaccessible` | — | — |
-| [[Videos/DEU38NDR-0E|Oil Dot Filtering: The Ultimate Upgrade for Your Warhammer Vehicles]] | Cult of Paint | `ok` | — | Filtre, Lavis, Ombrage des creux |
-| [[Videos/jJA9_8FKu_E|Miniature Painting with Oils -  Three Basic Techniques, One I learned from Bob Ross!]] | Grimdark Compendium | `ok` | Citadel Thousand Sons Blue, Abteilung 502 Blue Green, Abteilung 502 Turquoise Light, Rouge (non nommé), Abteilung 502 Light Rust, Abteilung 502 Mélange sombre et froid (deux teintes non nommées), Vallejo Model Color Hull Red, Chipping medium | Couche de fondu (Bob Ross / liquid white), Modeling (taches / mottling), Modulation de couleur, Filtre, Huile à l'aérographe, Frottis / brossage à sec (couche de fondu), Feathering, Aérographe, Lavis, Écaillage |
-| [[Videos/VlNb85f05yw|How to Paint BONE, HORNS & TUSKS | Army Painting | Our Technique Toolbox Top Tips]] | Cult of Paint | `ok` | Citadel Plaguebearer Flesh, Citadel Karak Stone, Citadel Wyldwood, Citadel Thondia Brown, Citadel Garaghak's Sewer, Citadel Skeleton Horde, Vallejo Model Color Deck Tan, Vallejo Model Color Olive Drab | Contraste / Speedpaint |
+| Vidéo | Chaîne | Résumé | Statut |
+| --- | --- | --- | --- |
+| [[Videos/Filtre à points d'huile et pin wash - Cult of Paint]] | [[Channels/Cult of Paint]] | Henry applique un oil dot filtering puis un pin wash sur un Fellblade Space Marine en schéma Death Guard de l'Hérésie, dans le cadre du Super Heavy challenge. | `ok` |
+| [[Videos/Os, cornes et défenses - Cult of Paint]] | [[Channels/Cult of Paint]] | Henry (Cult of Paint) montre plusieurs façons de peindre l'os, les défenses et les cornes sur des figurines de jeu, avec une liste officielle de peintures Citadel, Vallejo et Scale75. | `ok` |
+| [[Videos/Huiles - 3 techniques de fondu (bleu vs vert)]] | [[Channels/Grimdark Compendium]] | Vue d'ensemble des huiles Abteilung 502 : couche de fondu inspirée du liquid white de Bob Ross, modeling, modulation et filtrage, démontrés sur une pièce bleue (frottis) et une pièce verte (aérographe), avant vernis. | `ok` |
+| [[Videos/Vidéo introuvable (aaaaaaaaaaa)]] | — | Identifiant de test inexistant : fiche minimale pour vérifier que le pipeline ne plante pas. | `inaccessible` |
+| [[Videos/Vidéo introuvable (thisidisbad)]] | — | Identifiant de test inexistant, saisi via youtu.be : fiche minimale de repli. | `inaccessible` |

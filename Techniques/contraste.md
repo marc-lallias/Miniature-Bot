@@ -23,5 +23,5 @@ Peintures auto-ombrantes (Contrast, Speedpaint, Xpress, etc.) : un passage se d�
 <!-- BEGIN GENERATED -->
 ## Vidéos qui utilisent cette technique
 
-- [[Videos/VlNb85f05yw|How to Paint BONE, HORNS & TUSKS | Army Painting | Our Technique Toolbox Top Tips]]
+- [[Videos/Os, cornes et défenses - Cult of Paint]]
 <!-- END GENERATED -->

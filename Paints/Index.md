@@ -7,6 +7,8 @@ tags:
 
 # Index des peintures
 
+← [[Home|Accueil]] · [[Videos/Index|Vidéos]]
+
 Régénéré automatiquement depuis `Technical/data/*.json`.
 
 ## Par type

@@ -23,5 +23,7 @@
     "inaccessible"
   ],
   "pieces": [],
-  "notes": "Identifiant 11 caractères inexistant, saisi via youtu.be (test de repli). oEmbed HTTP 400 + VideoUnavailable. Le pipeline ne doit pas planter."
+  "notes": "Identifiant 11 caractères inexistant, saisi via youtu.be (test de repli). oEmbed HTTP 400 + VideoUnavailable. Le pipeline ne doit pas planter.",
+  "short_title": "Vidéo introuvable (thisidisbad)",
+  "summary": "Identifiant de test inexistant, saisi via youtu.be : fiche minimale de repli."
 }

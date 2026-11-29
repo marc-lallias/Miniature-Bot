@@ -87,6 +87,8 @@ def merge_metadata(existing: dict | None, incoming: dict, force_extract: bool) -
         "status",
         "status_reason",
         "transcript_status",
+        "short_title",
+        "summary",
     ):
         if incoming.get(key) not in (None, "", []):
             doc[key] = incoming[key]
@@ -202,6 +204,8 @@ def ingest_one(
         "transcript_file": transcript_file,
         "extraction_source": extraction_source,
         "manual_edits": (existing or {}).get("manual_edits", False),
+        "short_title": (existing or {}).get("short_title") or None,
+        "summary": (existing or {}).get("summary") or None,
         **extracted,
     }
     doc = merge_metadata(existing, incoming, force_extract=force_extract)

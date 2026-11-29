@@ -17,5 +17,5 @@ On ajoute de la complexité en travaillant l'échelle de clarté (et non la tein
 <!-- BEGIN GENERATED -->
 ## Vidéos qui utilisent cette technique
 
-- [[Videos/jJA9_8FKu_E|Miniature Painting with Oils -  Three Basic Techniques, One I learned from Bob Ross!]]
+- [[Videos/Huiles - 3 techniques de fondu (bleu vs vert)]]
 <!-- END GENERATED -->
