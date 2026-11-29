@@ -453,3 +453,4 @@ Thumbs.db
 Technical/config/cookies.txt
 *.cookies.txt
 .env
+.obsidian/app.json
