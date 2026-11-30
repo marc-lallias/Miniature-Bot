@@ -1,0 +1,10 @@
+#!/usr/bin/env bash
+# Ajoute une peinture possédée (+ photos) puis régénère le coffre. Voir add_owned.py --help.
+set -euo pipefail
+ROOT="$(cd "$(dirname "$0")/../.." && pwd)"
+PY="$ROOT/Technical/venv/bin/python"
+if [[ ! -x "$PY" ]]; then
+  echo "Environnement Python absent. Voir Technical/README.md (Première installation)." >&2
+  exit 1
+fi
+exec "$PY" "$ROOT/Technical/scripts/add_owned.py" "$@"

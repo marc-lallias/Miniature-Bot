@@ -1,0 +1,13 @@
+# Réglages du nuancier circulaire (Paints/Nuancier.md + Paints/Nuancier.html).
+
+# Nom du coffre tel qu'il apparaît dans Obsidian (sélecteur de coffres).
+# Sert aux liens obsidian://open?vault=…&file=… du fichier HTML.
+vault_name: Miniature-Bot
+
+# Mettre false pour ne pas afficher les liens « Ouvrir dans Obsidian » dans le HTML.
+obsidian_links: true
+
+# Types exclus du nuancier (pas des couleurs).
+exclude_types:
+  - Medium
+  - Vernis

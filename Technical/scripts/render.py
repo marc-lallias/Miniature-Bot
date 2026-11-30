@@ -224,20 +224,33 @@ def channel_wikilink(name: str) -> str:
     return f"[[Channels/{stem}|{name}]]"
 
 
+# Paint context (owned list, catalogue) filled at the start of each rebuild.
+_CTX = None
+
+
+def owned_mark(brand: str | None, name: str | None) -> str:
+    if _CTX is None:
+        return ""
+    return _CTX.owned_link(brand, name)
+
+
 def paint_table(paints: list[dict[str, Any]]) -> str:
+    from palette import table_row
+
     if not paints:
         return "_Aucune peinture identifiée._\n"
     lines = [
-        "| Swatch | Marque | Nom | Type | Hex | Fiche |",
+        "| Swatch | Marque | Nom | Type | Hex | Possédée |",
         "| --- | --- | --- | --- | --- | --- |",
     ]
     for p in paints:
         name = p.get("name") or "—"
         brand = p.get("brand") or "—"
         typ = type_link(p.get("type"))
-        lines.append(
-            f"| {swatch(p.get('hex'))} | {brand} | {name} | {typ} | {hex_link(p.get('hex'))} | {hex_link(p.get('hex'))} |"
-        )
+        lines.append(table_row([
+            swatch(p.get("hex")), brand, name, typ, hex_link(p.get("hex")),
+            owned_mark(p.get("brand"), p.get("name")),
+        ]))
     return "\n".join(lines) + "\n"
 
 
@@ -548,7 +561,7 @@ def render_videos_index(docs: list[dict[str, Any]]) -> str:
         "",
         "# Index des vidéos",
         "",
-        "← [[Home|Accueil]] · [[Videos/Galerie|Galerie]]",
+        "← [[Home|Accueil]] · [[Videos/Galerie.base|Galerie]]",
         "",
         "Fiche régénérée automatiquement à partir de `Technical/data/*.json`.",
         "",
@@ -569,9 +582,9 @@ def render_videos_index(docs: list[dict[str, Any]]) -> str:
         summary = (doc.get("summary") or "").replace("|", "—").strip() or "—"
         chan = doc.get("channel")
         chan_cell = channel_wikilink(chan) if chan else "—"
-        lines.append(
-            f"| {video_wikilink(doc)} | {chan_cell} | {summary} | `{doc.get('status') or '?'}` |"
-        )
+        from palette import table_row
+
+        lines.append(table_row([video_wikilink(doc), chan_cell, summary, f"`{doc.get('status') or '?'}`"]))
     lines.append("")
     return "\n".join(lines)
 
@@ -609,14 +622,23 @@ def normalize_key(value: str | None) -> str:
     return re.sub(r"\s+", " ", (value or "").strip().lower())
 
 
-def render_hex_note(hexv: str, usages: list[dict[str, Any]]) -> str:
+def _group_usages(usages: list[dict[str, Any]]) -> dict[tuple[str, str], dict]:
     paints: dict[tuple[str, str], dict] = {}
     for u in usages:
         key = (u.get("brand") or "?", u.get("name") or "?")
         paints.setdefault(key, {**u, "videos": []})
+        if u.get("video") is None:
+            continue
         link = video_wikilink(u["video"])
         if link not in paints[key]["videos"]:
             paints[key]["videos"].append(link)
+    return paints
+
+
+def render_hex_note(hexv: str, usages: list[dict[str, Any]]) -> str:
+    from palette import table_row
+
+    paints = _group_usages(usages)
     lines = [
         frontmatter({"title": f"#{hexv}", "hex": hexv, "generated": True, "tags": ["paint", "hex"]}),
         "",
@@ -626,28 +648,27 @@ def render_hex_note(hexv: str, usages: list[dict[str, Any]]) -> str:
         "",
         "Valeur **approximative** (référence communautaire, pas une mesure officielle).",
         "",
+        "← [[Paints/Index|Peintures]] · [[Paints/Nuancier|Nuancier]] · [[Paints/Owned/Index|Possédées]]",
+        "",
         "## Peintures de cette teinte",
         "",
-        "| Marque | Nom | Type | Vidéos |",
-        "| --- | --- | --- | --- |",
+        "| Marque | Nom | Type | Possédée | Vidéos |",
+        "| --- | --- | --- | --- | --- |",
     ]
     for (_b, _n), p in sorted(paints.items()):
-        lines.append(
-            f"| {p.get('brand') or '—'} | {p.get('name') or '—'} | {type_link(p.get('type'))} | {', '.join(p['videos'])} |"
-        )
+        lines.append(table_row([
+            p.get("brand") or "—", p.get("name") or "—", type_link(p.get("type")),
+            owned_mark(p.get("brand"), p.get("name")), ", ".join(p["videos"]) or "—",
+        ]))
     lines.append("")
     return "\n".join(lines)
 
 
 def render_type_note(typ: str, usages: list[dict[str, Any]]) -> str:
+    from palette import table_row
+
     title = TYPE_TITLES.get(typ, typ)
-    paints: dict[tuple[str, str], dict] = {}
-    for u in usages:
-        key = (u.get("brand") or "?", u.get("name") or "?")
-        paints.setdefault(key, {**u, "videos": []})
-        link = video_wikilink(u["video"])
-        if link not in paints[key]["videos"]:
-            paints[key]["videos"].append(link)
+    paints = _group_usages(usages)
     lines = [
         frontmatter({"title": title, "type": typ, "generated": True, "tags": ["paint", "type"]}),
         "",
@@ -655,13 +676,14 @@ def render_type_note(typ: str, usages: list[dict[str, Any]]) -> str:
         "",
         "Index régénéré automatiquement à partir des JSON des vidéos.",
         "",
-        "| Swatch | Marque | Nom | Hex | Vidéos |",
-        "| --- | --- | --- | --- | --- |",
+        "| Swatch | Marque | Nom | Hex | Possédée | Vidéos |",
+        "| --- | --- | --- | --- | --- | --- |",
     ]
     for (_b, _n), p in sorted(paints.items()):
-        lines.append(
-            f"| {swatch(p.get('hex'))} | {p.get('brand') or '—'} | {p.get('name') or '—'} | {hex_link(p.get('hex'))} | {', '.join(p['videos'])} |"
-        )
+        lines.append(table_row([
+            swatch(p.get("hex")), p.get("brand") or "—", p.get("name") or "—", hex_link(p.get("hex")),
+            owned_mark(p.get("brand"), p.get("name")), ", ".join(p["videos"]) or "—",
+        ]))
     lines.append("")
     return "\n".join(lines)
 
@@ -674,7 +696,10 @@ def render_paints_index(by_hex: dict, by_type: dict) -> str:
         "",
         "← [[Home|Accueil]] · [[Videos/Index|Vidéos]]",
         "",
-        "Régénéré automatiquement depuis `Technical/data/*.json`.",
+        "Régénéré automatiquement depuis `Technical/data/*.json` et `Technical/config/owned_paints.yaml`.",
+        "",
+        "- 🎨 [[Paints/Nuancier|Nuancier circulaire]] (filtres Toutes / Possédées / Vues en vidéo)",
+        f"- ✅ [[Paints/Owned/Index|Peintures possédées]] ({len(_CTX.owned_items()) if _CTX else 0})",
         "",
         "## Par type",
         "",
@@ -683,8 +708,9 @@ def render_paints_index(by_hex: dict, by_type: dict) -> str:
         lines.append(f"- {type_link(typ)} — {len(by_type[typ])} mention(s)")
     lines += ["", "## Par hex", ""]
     for hexv in sorted(by_hex):
-        n = len({(u.get("brand"), u.get("name")) for u in by_hex[hexv]})
-        lines.append(f"- {hex_link(hexv)} {swatch(hexv)} — {n} peinture(s)")
+        names = {(u.get("brand"), u.get("name")) for u in by_hex[hexv]}
+        owned = any(owned_mark(b, n) for b, n in names)
+        lines.append(f"- {hex_link(hexv)} {swatch(hexv)} — {len(names)} peinture(s){' · ✅ possédée' if owned else ''}")
     lines.append("")
     return "\n".join(lines)
 
@@ -693,6 +719,11 @@ def write_paint_indexes(docs: list[dict[str, Any]]) -> None:
     PAINTS_HEX_DIR.mkdir(parents=True, exist_ok=True)
     PAINTS_TYPE_DIR.mkdir(parents=True, exist_ok=True)
     by_hex, by_type = collect_paint_usage(docs)
+    if _CTX is not None:
+        for u in _CTX.owned_usages():
+            if u["hex"]:
+                by_hex[u["hex"]].append(u)
+            by_type[u["type"]].append(u)
 
     wanted_hex = set()
     for hexv, usages in by_hex.items():
@@ -713,6 +744,7 @@ def write_paint_indexes(docs: list[dict[str, Any]]) -> None:
             path.unlink()
 
     (PAINTS_DIR / "Index.md").write_text(render_paints_index(by_hex, by_type), encoding="utf-8")
+    return set(by_hex), set(by_type)
 
 
 def upsert_generated_section(path: Path, header: str, generated_body: str, stub: str | None = None) -> None:
@@ -870,7 +902,13 @@ def render_channel_page(name: str, videos: list[dict[str, Any]]) -> str:
 def render_home_generated(groups: dict[str, list[dict[str, Any]]]) -> str:
     real = {k: v for k, v in groups.items() if k != TEST_CHANNEL}
     tests = groups.get(TEST_CHANNEL) or []
-    lines = ["## Chaînes YouTube", ""]
+    lines = [
+        "🎨 [[Paints/Nuancier|Nuancier]] · ✅ [[Paints/Owned/Index|Peintures possédées]] · "
+        "[[Paints/Index|Peintures]] · [[Videos/Galerie.base|Galerie]]",
+        "",
+        "## Chaînes YouTube",
+        "",
+    ]
     if not real:
         lines.append("_Aucune chaîne indexée pour le moment._")
         lines.append("")
@@ -915,8 +953,10 @@ def render_home_generated(groups: dict[str, list[dict[str, Any]]]) -> str:
         "## Autres index",
         "",
         "- [[Videos/Index|Toutes les vidéos]]",
-        "- [[Videos/Galerie|Galerie]]",
+        "- [[Videos/Galerie.base|Galerie]]",
         "- [[Paints/Index|Peintures]]",
+        "- [[Paints/Nuancier|Nuancier circulaire]]",
+        "- [[Paints/Owned/Index|Peintures possédées]]",
         "- [[Technical/README|Mode d'emploi du pipeline]]",
         "",
     ]
@@ -954,14 +994,18 @@ views:
 
 
 def rebuild_all() -> int:
-    global _NOTE_STEMS
+    global _NOTE_STEMS, _CTX
+    import palette
+
     ensure_dirs()
     docs = load_all_json()
     _NOTE_STEMS = assign_note_stems(docs)
+    _CTX = palette.Context(docs)
     write_video_notes(docs)
     (VIDEOS_DIR / "Index.md").write_text(render_videos_index(docs), encoding="utf-8")
     write_videos_galerie()
-    write_paint_indexes(docs)
+    hex_notes, type_notes = write_paint_indexes(docs)
     write_technique_notes(docs)
     write_home_and_channels(docs)
+    palette.write_outputs(_CTX, hex_notes, type_notes)
     return len(docs)

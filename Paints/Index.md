@@ -9,7 +9,10 @@ tags:
 
 ← [[Home|Accueil]] · [[Videos/Index|Vidéos]]
 
-Régénéré automatiquement depuis `Technical/data/*.json`.
+Régénéré automatiquement depuis `Technical/data/*.json` et `Technical/config/owned_paints.yaml`.
+
+- 🎨 [[Paints/Nuancier|Nuancier circulaire]] (filtres Toutes / Possédées / Vues en vidéo)
+- ✅ [[Paints/Owned/Index|Peintures possédées]] (0)
 
 ## Par type
 

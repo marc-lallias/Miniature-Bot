@@ -7,7 +7,7 @@ tags:
 
 # Index des vidéos
 
-← [[Home|Accueil]] · [[Videos/Galerie|Galerie]]
+← [[Home|Accueil]] · [[Videos/Galerie.base|Galerie]]
 
 Fiche régénérée automatiquement à partir de `Technical/data/*.json`.
 

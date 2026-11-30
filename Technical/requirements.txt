@@ -6,3 +6,5 @@ PyYAML==6.0.4
 requests==2.34.2
 urllib3==2.8.0
 youtube-transcript-api==1.2.5
+Pillow==13.0.0
+pillow-heif==1.9.0

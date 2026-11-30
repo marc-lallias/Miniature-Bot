@@ -1,0 +1,24 @@
+# Peintures possédées — source de vérité (éditable à la main).
+#
+# Le plus simple : passer par le script, qui remplit ce fichier, copie la photo
+# et régénère les notes + le nuancier :
+#   Technical/scripts/add_owned --brand Citadel --name "Abaddon Black" photo.jpg
+#
+# Format d'une entrée :
+#   - brand: Citadel            # marque (comme dans paints_db.yaml)
+#     name: Abaddon Black       # nom exact du pot
+#     type: Acrylique           # Acrylique, Contrast, Huile, Wash, Metallique, Email…
+#     code: null                # référence fabricant si utile (ex. 70.950)
+#     hex: "030403"             # facultatif : repris de paints_db si vide
+#     hex_source: db            # db | manuel | photo (photo = approximatif)
+#     photos:                   # chemins depuis la racine du coffre
+#       - Paints/Owned/attachments/citadel-abaddon-black.jpg
+#     notes: ""                 # texte libre
+#     added: 2026-11-30
+#
+# Après une édition manuelle : Technical/scripts/ingest --render-only
+paints: []
+
+# Photos importées mais pas encore rattachées à une peinture précise
+# (ex. photo de toute une étagère). Chemins depuis la racine du coffre.
+unsorted_photos: []

@@ -71,6 +71,10 @@ Le JSON accepte un plan très détaillé via `pieces[]` (plusieurs figurines ou 
 | `Technical/scripts/youtube_io.py` | oEmbed, sous-titres, miniatures |
 | `Technical/scripts/extract.py` | Extracteur heuristique déterministe |
 | `Technical/scripts/render.py` | Notes + index idempotents |
+| `Technical/scripts/palette.py` | Peintures possédées + nuancier (SVG + HTML) |
+| `Technical/scripts/add_owned` | Ajoute une peinture possédée + photos |
+| `Technical/config/owned_paints.yaml` | Peintures possédées (source de vérité) |
+| `Technical/config/nuancier.yaml` | Réglages du nuancier |
 | `Technical/config/paints_db.yaml` | Marque + nom → type + hex *approximatif* |
 | `Technical/config/brands.yaml` | Marques et alias (y compris erreurs ASR) |
 | `Technical/config/techniques.yaml` | Techniques FR/EN + alias |
@@ -178,3 +182,49 @@ Le rendu embarque la copie locale `Videos/attachments/<id>.jpg` juste sous le ti
 Les propriétés `cover` et `thumbnail` du frontmatter pointent vers `[[Videos/attachments/<id>.jpg]]`, pour les vues en cartes d'Obsidian Bases. `Videos/Galerie.base` est une galerie cartes (16:9, `contain`) filtrée sur les fiches de `Videos/`.
 
 [[Home]] montre une miniature à ~320 px (image HTML, chemin depuis la racine du coffre, visible aussi sur GitHub) au-dessus du titre et du résumé. Les pages `Channels/` utilisent un embed Obsidian `![[Videos/attachments/<id>.jpg|320]]`, plus fiable depuis un sous-dossier.
+
+## Peintures possédées (`Paints/Owned/`)
+
+Le dossier s'appelle `Owned` (comme `By-Hex` / `By-Type`, sans accent dans les noms de dossiers pour éviter tout souci Git entre macOS, iOS et Windows). Les titres et le contenu restent en français.
+
+- **Source de vérité :** `Technical/config/owned_paints.yaml` (marque, nom, type, code, hex, `hex_source`, photos, notes). Éditable à la main, puis `Technical/scripts/ingest --render-only`.
+- **Une fiche par peinture :** `Paints/Owned/<Marque> - <Nom>.md` (frontmatter `brand`, `name`, `type`, `hex`, `owned: true`, `photo`), photo embarquée, lien vers `Paints/By-Hex/<HEX>` et vers les vidéos où la peinture apparaît. Les remarques écrites **sous** « Mes notes » sont conservées à chaque régénération.
+- **Liste :** [[Paints/Owned/Index|Peintures possédées]], avec une section « Photos à identifier » pour les photos pas encore rattachées.
+- **Photos :** `Paints/Owned/attachments/<marque>-<nom>.jpg` (noms ASCII). Le script redresse l'image (EXIF), la réduit à 1600 px max, la ré-encode en JPEG (qualité 82) et **supprime les métadonnées** (GPS compris). Les originaux ne vont pas dans le dépôt.
+- **Hex :** pris dans `paints_db.yaml` (`db`) si la peinture y est, sinon dans la fiche vidéo (`video`), sinon `--hex` (`manuel`), sinon `--hex-from-photo` (`photo`, médiane du centre de l'image : **peu fiable**, lumière et étiquette faussent la couleur). Sans hex, la peinture est listée mais pas placée sur la roue.
+- Les tableaux de peintures des fiches vidéo, `Paints/By-Hex/`, `Paints/By-Type/` et `Paints/Index` affichent ✅ (lien vers la fiche) pour les peintures possédées.
+
+```bash
+# Une peinture + sa photo (plusieurs photos possibles)
+Technical/scripts/add_owned --brand Citadel --name "Abaddon Black" ~/Downloads/IMG_1234.jpg
+# Peinture absente de paints_db : préciser type et hex si connus
+Technical/scripts/add_owned --brand Kimera --name "The Red" --type Acrylique --hex D02020 photo.jpg
+# Photo d'étagère, sans peinture précise → « Photos à identifier »
+Technical/scripts/add_owned etagere.jpg
+# Retirer (les photos restent dans attachments/)
+Technical/scripts/add_owned --remove --brand Citadel --name "Abaddon Black"
+Technical/scripts/add_owned --list
+```
+
+Le nom est cherché dans `paints_db.yaml` (alias compris, ex. « abandon black ») ; s'il n'y est pas, le script propose des noms proches. Formats acceptés : JPEG, PNG, WebP, HEIC (avec `pillow-heif`). Chaque appel régénère tout le coffre.
+
+## Nuancier circulaire
+
+Généré à chaque `ingest`, `ingest --render-only` et `add_owned` :
+
+| Fichier | Rôle |
+| --- | --- |
+| `Paints/Nuancier.md` | Note Obsidian : trois roues (Vues en vidéo, Possédées, Toutes) + tableaux. Aucun plugin. |
+| `Paints/attachments/nuancier-{vues,possedees,toutes}.svg` | Roues statiques embarquées par `![[…svg]]` (format image natif d'Obsidian, desktop et mobile). |
+| `Paints/Nuancier.html` | Version interactive autonome : HTML + CSS, sans CDN, hors ligne. |
+| `Technical/config/nuancier.yaml` | Nom du coffre pour les liens `obsidian://`, types exclus (Medium, Vernis). |
+
+Lecture de la roue : les couleurs sont rangées par teinte autour du cercle, dans le sens horaire à partir du rouge en haut (rouge → orange → jaune → vert → bleu → violet). Quand un anneau est plein, les cases sont réparties régulièrement dans cet ordre, l'angle n'est donc plus exact (beaucoup de bruns prennent de la place), les anneaux vont des neutres (gris, noirs, blancs, métaux, au centre) au foncé, au moyen, puis au clair (extérieur). Chaque case affiche son hex ; ● = possédée. Les anneaux se dédoublent automatiquement quand il y a trop de couleurs pour garder les hex lisibles.
+
+« Toutes » = `paints_db.yaml` + peintures citées dans les vidéos + peintures possédées. « Vues » = citée dans au moins une fiche vidéo. « Possédées » = dans `owned_paints.yaml`. Une peinture peut être les deux.
+
+Pourquoi deux formats : Obsidian **n'ouvre pas** les `.html` et retire `<script>` du HTML des notes ([doc HTML](https://help.obsidian.md/html), [formats acceptés](https://help.obsidian.md/file-formats)). Le `.svg` est un format d'image natif, donc la note marche partout sans plugin. Le `.html` reste invisible dans Obsidian (sauf si « Détecter toutes les extensions » est activé) et ne gêne rien.
+
+Le HTML : boutons Toutes / Possédées / Vues (en vidéo) en CSS pur (marche même JavaScript coupé), clic ou toucher sur une couleur → fiche (nom, marque, type, hex, photo, vidéos avec liens YouTube et `obsidian://open?vault=…`). Un petit script optionnel ajoute la recherche (nom, marque, hex) et Échap pour fermer. Si ton coffre ne s'appelle pas `Miniature-Bot` dans Obsidian, change `vault_name` dans `Technical/config/nuancier.yaml` puis `--render-only`.
+
+Note : dans les tableaux, les `|` des liens `[[cible|alias]]` sont échappés en `\|`, comme l'exige Obsidian.
