@@ -46,7 +46,7 @@ Technical/venv/bin/python Technical/scripts/ingest_youtube.py URL [URL...]
 
 1. **Identifiant** — URL `watch`, `youtu.be`, `shorts`, `embed`, ou l'id à 11 caractères. Les `?is=` et autres paramètres sont ignorés.
 2. **Métadonnées** — titre et chaîne via oEmbed public : `https://www.youtube.com/oembed?url=...&format=json` (pas de clé API).
-3. **Miniature** — `https://img.youtube.com/vi/<id>/maxresdefault.jpg`, repli sur `hqdefault` si YouTube renvoie le placeholder. L'image distante est toujours intégrée dans la note ; une copie optionnelle va dans `Videos/attachments/<id>.jpg` (`--no-download-thumbs` pour skip).
+3. **Miniature** — `https://img.youtube.com/vi/<id>/maxresdefault.jpg`, repli sur `hqdefault` si YouTube renvoie le placeholder. Une copie locale va dans `Videos/attachments/<id>.jpg` (`--no-download-thumbs` pour skip). Le rendu embarque cette copie dans la fiche (voir plus bas) ; l'URL distante n'est utilisée que s'il n'y a pas de fichier local.
 4. **Sous-titres** — `youtube-transcript-api` 1.x (`YouTubeTranscriptApi().list` / `.fetch`). Langue : **fr** d'abord (y compris `fr-FR`), puis **en**, puis n'importe laquelle ; une piste manuelle est préférée à l'auto-générée à priorité égale. La transcription brute est écrite dans `Technical/transcripts/<id>.txt` et `.segments.json`.
 5. **Extraction** — heuristique déterministe (marques, base `paints_db`, techniques, étapes, commentaires) → `Technical/data/<id>.json`.
 6. **Rendu** — les notes Obsidian (`Videos/`, `Paints/`, `Techniques/`) sont **toujours** générées depuis les JSON, jamais directement depuis la transcription. C'est voulu : on peut corriger le JSON à la main et relancer `--render-only`.
@@ -170,3 +170,11 @@ Le coffre inclut le plugin communautaire [Homepage](https://github.com/mirnovov/
 4. Au prochain démarrage, `Home.md` doit s'afficher. On peut aussi lancer la commande « Open homepage ».
 
 Sans le plugin, `Home.md` reste la page à ouvrir ; son nom la place près du haut de la liste de fichiers.
+
+## Miniatures de vidéos
+
+Le rendu embarque la copie locale `Videos/attachments/<id>.jpg` juste sous le titre de chaque fiche, en image cliquable vers YouTube (`<img width="640">` + lien). Le chemin est relatif au fichier, pour qu'il s'affiche en vue lecture Obsidian, en aperçu au survol, hors-ligne, et sur GitHub. S'il n'y a pas de fichier local, l'image YouTube distante sert de repli.
+
+Les propriétés `cover` et `thumbnail` du frontmatter pointent vers `[[Videos/attachments/<id>.jpg]]`, pour les vues en cartes d'Obsidian Bases. `Videos/Galerie.base` est une galerie cartes (16:9, `contain`) filtrée sur les fiches de `Videos/`.
+
+[[Home]] montre une miniature à ~320 px (image HTML, chemin depuis la racine du coffre, visible aussi sur GitHub) au-dessus du titre et du résumé. Les pages `Channels/` utilisent un embed Obsidian `![[Videos/attachments/<id>.jpg|320]]`, plus fiable depuis un sous-dossier.

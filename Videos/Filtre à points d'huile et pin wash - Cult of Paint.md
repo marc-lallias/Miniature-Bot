@@ -24,13 +24,13 @@ tags:
   - fellblade
   - vehicule
   - tutoriel
+cover: "[[Videos/attachments/DEU38NDR-0E.jpg]]"
+thumbnail: "[[Videos/attachments/DEU38NDR-0E.jpg]]"
 ---
 
 # Filtre à points d'huile et pin wash - Cult of Paint
 
-![Filtre à points d'huile et pin wash - Cult of Paint](https://img.youtube.com/vi/DEU38NDR-0E/maxresdefault.jpg)
-
-Copie locale hors-ligne : [[attachments/DEU38NDR-0E.jpg]]
+<a href="https://www.youtube.com/watch?v=DEU38NDR-0E"><img src="attachments/DEU38NDR-0E.jpg" alt="Filtre à points d&#x27;huile et pin wash - Cult of Paint" width="640"></a>
 
 - **Chaîne :** [[Channels/Cult of Paint]]
 - **Lien :** [https://www.youtube.com/watch?v=DEU38NDR-0E](https://www.youtube.com/watch?v=DEU38NDR-0E)

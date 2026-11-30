@@ -34,13 +34,13 @@ tags:
   - vernis
   - weathering
   - tutoriel
+cover: "[[Videos/attachments/jJA9_8FKu_E.jpg]]"
+thumbnail: "[[Videos/attachments/jJA9_8FKu_E.jpg]]"
 ---
 
 # Huiles - 3 techniques de fondu (bleu vs vert)
 
-![Huiles - 3 techniques de fondu (bleu vs vert)](https://img.youtube.com/vi/jJA9_8FKu_E/maxresdefault.jpg)
-
-Copie locale hors-ligne : [[attachments/jJA9_8FKu_E.jpg]]
+<a href="https://www.youtube.com/watch?v=jJA9_8FKu_E"><img src="attachments/jJA9_8FKu_E.jpg" alt="Huiles - 3 techniques de fondu (bleu vs vert)" width="640"></a>
 
 - **Chaîne :** [[Channels/Grimdark Compendium]]
 - **Lien :** [https://www.youtube.com/watch?v=jJA9_8FKu_E](https://www.youtube.com/watch?v=jJA9_8FKu_E)

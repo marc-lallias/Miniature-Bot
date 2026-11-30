@@ -2,15 +2,19 @@
 
 from __future__ import annotations
 
+import html
 import json
+import os
 import re
 from collections import defaultdict
 from datetime import date
 from pathlib import Path
 from typing import Any
+from urllib.parse import quote
 
 from extract import load_techniques
 from paths import (
+    ATTACHMENTS_DIR,
     CHANNELS_DIR,
     DATA_DIR,
     PAINTS_DIR,
@@ -300,6 +304,93 @@ def detailed_steps_table(steps: list[dict[str, Any]]) -> str:
     return "\n\n".join(blocks) + "\n"
 
 
+
+def local_thumbnail_path(doc: dict[str, Any]) -> Path | None:
+    """Return the vault path of a downloaded thumbnail if the file exists."""
+    candidates: list[Path] = []
+    vid = (doc.get("video_id") or "").strip()
+    if vid:
+        for ext in (".jpg", ".jpeg", ".png", ".webp"):
+            candidates.append(ATTACHMENTS_DIR / f"{vid}{ext}")
+    local = doc.get("thumbnail_local")
+    if local:
+        raw = Path(str(local))
+        candidates.append(raw if raw.is_absolute() else VAULT_ROOT / raw)
+    seen: set[Path] = set()
+    for path in candidates:
+        try:
+            path = path.resolve()
+        except OSError:
+            continue
+        if path in seen:
+            continue
+        seen.add(path)
+        if path.is_file():
+            return path
+    return None
+
+
+def thumbnail_wiki_target(path: Path) -> str:
+    return path.resolve().relative_to(VAULT_ROOT.resolve()).as_posix()
+
+
+def markdown_rel_src(path: Path, from_dir: Path) -> str:
+    """File-relative POSIX path, percent-encoded per segment (GitHub + Obsidian)."""
+    rel = Path(os.path.relpath(path.resolve(), start=from_dir.resolve())).as_posix()
+    parts = []
+    for seg in rel.split("/"):
+        if seg in (".", ".."):
+            parts.append(seg)
+        else:
+            parts.append(quote(seg, safe="-_.()"))
+    return "/".join(parts)
+
+
+def remote_thumbnail_url(doc: dict[str, Any]) -> str:
+    vid = doc.get("video_id") or ""
+    return doc.get("thumbnail_url") or f"https://img.youtube.com/vi/{vid}/hqdefault.jpg"
+
+
+def cover_property(doc: dict[str, Any]) -> str | None:
+    """Frontmatter value for Obsidian Bases card covers (wikilink or remote URL)."""
+    local = local_thumbnail_path(doc)
+    if local:
+        return f"[[{thumbnail_wiki_target(local)}]]"
+    url = remote_thumbnail_url(doc) if doc.get("video_id") else None
+    return url or None
+
+
+def render_thumbnail_embed(
+    doc: dict[str, Any],
+    from_dir: Path,
+    width: int,
+    click_url: str | None = None,
+    prefer_wiki: bool = False,
+) -> str:
+    """Visible thumbnail for reading view, hover preview, and GitHub.
+
+    Local files are preferred (offline). Clickable HTML <img> with a
+    file-relative src works in Obsidian reading view and on GitHub.
+    Wiki embeds (![[file|320]]) are used when prefer_wiki is set (e.g.
+    Channel pages, whose file-relative path starts with ../ which HTML
+    img tags may not resolve in Obsidian).
+    """
+    title = display_title(doc)
+    alt = html.escape(title, quote=True)
+    local = local_thumbnail_path(doc)
+    if local and prefer_wiki:
+        return f"![[{thumbnail_wiki_target(local)}|{width}]]"
+    if local:
+        src = markdown_rel_src(local, from_dir)
+    else:
+        src = html.escape(remote_thumbnail_url(doc), quote=True)
+    img = f'<img src="{src}" alt="{alt}" width="{width}">'
+    if click_url:
+        href = html.escape(click_url, quote=True)
+        return f'<a href="{href}">{img}</a>'
+    return img
+
+
 def render_video_note(doc: dict[str, Any]) -> str:
     vid = doc["video_id"]
     title = display_title(doc)
@@ -324,21 +415,22 @@ def render_video_note(doc: dict[str, Any]) -> str:
         "status_reason": doc.get("status_reason"),
         "tags": tags,
     }
+    cover = cover_property(doc)
+    if cover:
+        # Bases cards use `cover`; `thumbnail` is a synonymous property some views look for.
+        fm_fields["cover"] = cover
+        fm_fields["thumbnail"] = cover
     fm = frontmatter(fm_fields)
 
-    thumb_remote = doc.get("thumbnail_url") or f"https://img.youtube.com/vi/{vid}/hqdefault.jpg"
+    youtube_url = doc.get("url") or f"https://www.youtube.com/watch?v={vid}"
     parts = [
         fm,
         "",
         f"# {title}",
         "",
-        f"![{title}]({thumb_remote})",
+        render_thumbnail_embed(doc, VIDEOS_DIR, width=640, click_url=youtube_url),
         "",
     ]
-    if doc.get("thumbnail_local"):
-        # relative from Videos/ to Videos/attachments/
-        local_name = Path(doc["thumbnail_local"]).name
-        parts += [f"Copie locale hors-ligne : [[attachments/{local_name}]]", ""]
 
     channel = doc.get("channel")
     channel_disp = channel_wikilink(channel) if channel else "—"
@@ -456,7 +548,7 @@ def render_videos_index(docs: list[dict[str, Any]]) -> str:
         "",
         "# Index des vidéos",
         "",
-        "← [[Home|Accueil]]",
+        "← [[Home|Accueil]] · [[Videos/Galerie|Galerie]]",
         "",
         "Fiche régénérée automatiquement à partir de `Technical/data/*.json`.",
         "",
@@ -761,7 +853,14 @@ def render_channel_page(name: str, videos: list[dict[str, Any]]) -> str:
     ]
     for doc in videos:
         summary = (doc.get("summary") or "").strip() or "_Pas encore de résumé._"
-        lines += [f"### {video_wikilink(doc)}", "", summary, ""]
+        lines += [
+            f"### {video_wikilink(doc)}",
+            "",
+            render_thumbnail_embed(doc, CHANNELS_DIR, width=320, prefer_wiki=True),
+            "",
+            summary,
+            "",
+        ]
         if doc.get("status") and doc["status"] != "ok":
             lines.append(f"Statut : `{doc['status']}`")
             lines.append("")
@@ -785,10 +884,14 @@ def render_home_generated(groups: dict[str, list[dict[str, Any]]]) -> str:
         ]
         for doc in vids:
             summary = (doc.get("summary") or "").strip()
+            lines += [
+                f"#### {video_wikilink(doc)}",
+                "",
+                render_thumbnail_embed(doc, VAULT_ROOT, width=320),
+                "",
+            ]
             if summary:
-                lines.append(f"- {video_wikilink(doc)} — {summary}")
-            else:
-                lines.append(f"- {video_wikilink(doc)}")
+                lines += [summary, ""]
         lines.append("")
     if tests:
         lines += [
@@ -799,18 +902,56 @@ def render_home_generated(groups: dict[str, list[dict[str, Any]]]) -> str:
         ]
         for doc in sorted(tests, key=lambda d: display_title(d).lower()):
             summary = (doc.get("summary") or "").strip()
-            extra = f" — {summary}" if summary else ""
-            lines.append(f"- {video_wikilink(doc)}{extra}")
+            lines += [
+                f"#### {video_wikilink(doc)}",
+                "",
+                render_thumbnail_embed(doc, VAULT_ROOT, width=320),
+                "",
+            ]
+            if summary:
+                lines += [summary, ""]
         lines.append("")
     lines += [
         "## Autres index",
         "",
         "- [[Videos/Index|Toutes les vidéos]]",
+        "- [[Videos/Galerie|Galerie]]",
         "- [[Paints/Index|Peintures]]",
         "- [[Technical/README|Mode d'emploi du pipeline]]",
         "",
     ]
     return "\n".join(lines)
+
+
+def write_videos_galerie() -> None:
+    """Obsidian Bases cards gallery (cover from each video note's `cover` property)."""
+    content = """filters:
+  and:
+    - file.inFolder("Videos")
+    - 'file.ext == "md"'
+    - 'file.name != "Index"'
+views:
+  - type: cards
+    name: Galerie
+    order:
+      - file.name
+      - note.channel
+      - note.summary
+    image: note.cover
+    imageFit: contain
+    imageAspectRatio: 0.56
+    cardSize: 280
+  - type: table
+    name: Liste
+    order:
+      - file.name
+      - note.channel
+      - note.short_title
+      - note.summary
+      - note.url
+"""
+    (VIDEOS_DIR / "Galerie.base").write_text(content, encoding="utf-8")
+
 
 def rebuild_all() -> int:
     global _NOTE_STEMS
@@ -819,6 +960,7 @@ def rebuild_all() -> int:
     _NOTE_STEMS = assign_note_stems(docs)
     write_video_notes(docs)
     (VIDEOS_DIR / "Index.md").write_text(render_videos_index(docs), encoding="utf-8")
+    write_videos_galerie()
     write_paint_indexes(docs)
     write_technique_notes(docs)
     write_home_and_channels(docs)

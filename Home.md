@@ -23,18 +23,34 @@ Choisis une chaîne, puis une vidéo (titre + court résumé) pour ouvrir la fic
 
 2 tutoriels indexés.
 
-- [[Videos/Filtre à points d'huile et pin wash - Cult of Paint]] — Henry applique un oil dot filtering puis un pin wash sur un Fellblade Space Marine en schéma Death Guard de l'Hérésie, dans le cadre du Super Heavy challenge.
-- [[Videos/Os, cornes et défenses - Cult of Paint]] — Henry (Cult of Paint) montre plusieurs façons de peindre l'os, les défenses et les cornes sur des figurines de jeu, avec une liste officielle de peintures Citadel, Vallejo et Scale75.
+#### [[Videos/Filtre à points d'huile et pin wash - Cult of Paint]]
+
+<img src="Videos/attachments/DEU38NDR-0E.jpg" alt="Filtre à points d&#x27;huile et pin wash - Cult of Paint" width="320">
+
+Henry applique un oil dot filtering puis un pin wash sur un Fellblade Space Marine en schéma Death Guard de l'Hérésie, dans le cadre du Super Heavy challenge.
+
+#### [[Videos/Os, cornes et défenses - Cult of Paint]]
+
+<img src="Videos/attachments/VlNb85f05yw.jpg" alt="Os, cornes et défenses - Cult of Paint" width="320">
+
+Henry (Cult of Paint) montre plusieurs façons de peindre l'os, les défenses et les cornes sur des figurines de jeu, avec une liste officielle de peintures Citadel, Vallejo et Scale75.
+
 
 ### [[Channels/Grimdark Compendium]]
 
 1 tutoriel indexé.
 
-- [[Videos/Huiles - 3 techniques de fondu (bleu vs vert)]] — Vue d'ensemble des huiles Abteilung 502 : couche de fondu inspirée du liquid white de Bob Ross, modeling, modulation et filtrage, démontrés sur une pièce bleue (frottis) et une pièce verte (aérographe), avant vernis.
+#### [[Videos/Huiles - 3 techniques de fondu (bleu vs vert)]]
+
+<img src="Videos/attachments/jJA9_8FKu_E.jpg" alt="Huiles - 3 techniques de fondu (bleu vs vert)" width="320">
+
+Vue d'ensemble des huiles Abteilung 502 : couche de fondu inspirée du liquid white de Bob Ross, modeling, modulation et filtrage, démontrés sur une pièce bleue (frottis) et une pièce verte (aérographe), avant vernis.
+
 
 ## Autres index
 
 - [[Videos/Index|Toutes les vidéos]]
+- [[Videos/Galerie|Galerie]]
 - [[Paints/Index|Peintures]]
 - [[Technical/README|Mode d'emploi du pipeline]]
 <!-- END GENERATED -->

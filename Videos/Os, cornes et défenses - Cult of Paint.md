@@ -28,13 +28,13 @@ tags:
   - scale75
   - contrast
   - tutoriel
+cover: "[[Videos/attachments/VlNb85f05yw.jpg]]"
+thumbnail: "[[Videos/attachments/VlNb85f05yw.jpg]]"
 ---
 
 # Os, cornes et défenses - Cult of Paint
 
-![Os, cornes et défenses - Cult of Paint](https://img.youtube.com/vi/VlNb85f05yw/maxresdefault.jpg)
-
-Copie locale hors-ligne : [[attachments/VlNb85f05yw.jpg]]
+<a href="https://www.youtube.com/watch?v=VlNb85f05yw"><img src="attachments/VlNb85f05yw.jpg" alt="Os, cornes et défenses - Cult of Paint" width="640"></a>
 
 - **Chaîne :** [[Channels/Cult of Paint]]
 - **Lien :** [https://www.youtube.com/watch?v=VlNb85f05yw](https://www.youtube.com/watch?v=VlNb85f05yw)

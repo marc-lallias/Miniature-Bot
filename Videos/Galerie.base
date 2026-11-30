@@ -1,0 +1,24 @@
+filters:
+  and:
+    - file.inFolder("Videos")
+    - 'file.ext == "md"'
+    - 'file.name != "Index"'
+views:
+  - type: cards
+    name: Galerie
+    order:
+      - file.name
+      - note.channel
+      - note.summary
+    image: note.cover
+    imageFit: contain
+    imageAspectRatio: 0.56
+    cardSize: 280
+  - type: table
+    name: Liste
+    order:
+      - file.name
+      - note.channel
+      - note.short_title
+      - note.summary
+      - note.url
