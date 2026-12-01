@@ -1,12 +1,13 @@
-"""Peintures possédées + nuancier circulaire (SVG statiques pour Obsidian, HTML interactif).
+"""Peintures possédées, à acheter, et nuancier circulaire (SVG statiques pour Obsidian, HTML interactif).
 
-Tout est régénéré par ``rebuild_all()`` (ingest, ingest --render-only, add_owned).
+Tout est régénéré par ``rebuild_all()`` (ingest, ingest --render-only, add_owned, add_wishlist).
 
 Sources :
-- ``Technical/config/paints_db.yaml``   catalogue (marque, nom, type, hex approximatif)
-- ``Technical/data/*.json``              peintures citées dans les vidéos (« vues »)
-- ``Technical/config/owned_paints.yaml`` peintures possédées (source de vérité)
-- ``Technical/config/nuancier.yaml``     réglages (nom du coffre pour obsidian://)
+- ``Technical/config/paints_db.yaml``      catalogue (marque, nom, type, hex approximatif)
+- ``Technical/data/*.json``                 peintures citées dans les vidéos (« vues »)
+- ``Technical/config/owned_paints.yaml``    peintures possédées (source de vérité)
+- ``Technical/config/wishlist_paints.yaml`` peintures à acheter (source de vérité)
+- ``Technical/config/nuancier.yaml``        réglages (nom du coffre pour obsidian://)
 """
 
 from __future__ import annotations
@@ -30,12 +31,16 @@ from paths import (
     PAINTS_ATTACHMENTS_DIR,
     PAINTS_DIR,
     VAULT_ROOT,
+    WISHLIST_ATTACHMENTS_DIR,
+    WISHLIST_DIR,
+    WISHLIST_PAINTS_PATH,
 )
 
 NUANCIER_CFG_PATH = CONFIG_DIR / "nuancier.yaml"
 NUANCIER_MD = PAINTS_DIR / "Nuancier.md"
 NUANCIER_HTML = PAINTS_DIR / "Nuancier.html"
 OWNED_INDEX = OWNED_DIR / "Index.md"
+WISHLIST_INDEX = WISHLIST_DIR / "Index.md"
 
 GENERATED_START = "<!-- BEGIN GENERATED -->"
 GENERATED_END = "<!-- END GENERATED -->"
@@ -53,6 +58,7 @@ FILTERS = [
     ("toutes", "Toutes"),
     ("possedees", "Possédées"),
     ("vues", "Vues en vidéo"),
+    ("a-acheter", "À acheter"),
 ]
 
 # --------------------------------------------------------------------------- config
@@ -93,6 +99,47 @@ def save_owned(data: dict[str, Any]) -> None:
     )
     text = header + body + "\n# Photos importées mais pas encore rattachées à une peinture précise.\n" + tail
     OWNED_PAINTS_PATH.write_text(text, encoding="utf-8")
+
+
+def _normalize_wishlist_entry(p: dict[str, Any]) -> dict[str, Any]:
+    """Accept aliases used in docs or manual edits (note, added_at, source_url)."""
+    if p.get("note") and not p.get("notes"):
+        p["notes"] = p["note"]
+    if p.get("added_at") and not p.get("added"):
+        p["added"] = p["added_at"]
+    if p.get("source_url") and not p.get("video_url"):
+        p["video_url"] = p["source_url"]
+    return p
+
+
+def load_wishlist() -> dict[str, Any]:
+    if not WISHLIST_PAINTS_PATH.exists():
+        return {"paints": [], "unsorted_photos": []}
+    data = yaml.safe_load(WISHLIST_PAINTS_PATH.read_text(encoding="utf-8")) or {}
+    data.setdefault("paints", [])
+    data.setdefault("unsorted_photos", [])
+    data["paints"] = [_normalize_wishlist_entry(p) for p in (data["paints"] or []) if p and p.get("name")]
+    data["unsorted_photos"] = list(data["unsorted_photos"] or [])
+    return data
+
+
+WISHLIST_HEADER_RE = re.compile(r"\A((?:#[^\n]*\n|\s*\n)*)")
+
+
+def save_wishlist(data: dict[str, Any]) -> None:
+    """Rewrite wishlist_paints.yaml, keeping the leading comment block."""
+    header = ""
+    if WISHLIST_PAINTS_PATH.exists():
+        m = WISHLIST_HEADER_RE.match(WISHLIST_PAINTS_PATH.read_text(encoding="utf-8"))
+        header = m.group(1) if m else ""
+    body = yaml.safe_dump(
+        {"paints": data.get("paints") or []}, allow_unicode=True, sort_keys=False, width=1000
+    )
+    tail = yaml.safe_dump(
+        {"unsorted_photos": data.get("unsorted_photos") or []}, allow_unicode=True, sort_keys=False, width=1000
+    )
+    text = header + body + "\n# Photos importées mais pas encore rattachées à une peinture précise.\n" + tail
+    WISHLIST_PAINTS_PATH.write_text(text, encoding="utf-8")
 
 
 # --------------------------------------------------------------------------- helpers
@@ -226,6 +273,7 @@ class Context:
     def __init__(self, docs: list[dict[str, Any]]):
         self.cfg = load_nuancier_cfg()
         self.owned_data = load_owned()
+        self.wishlist_data = load_wishlist()
         self.items: dict[str, dict[str, Any]] = {}
         excluded = set(self.cfg.get("exclude_types") or [])
 
@@ -234,7 +282,7 @@ class Context:
             self.items[key] = {
                 "key": key, "brand": e.brand, "name": e.name, "type": e.type, "code": e.code,
                 "range": e.range, "hex": norm_hex(e.hex), "hex_source": "db" if e.hex else None,
-                "in_db": True, "owned": None, "videos": [],
+                "in_db": True, "owned": None, "wishlist": None, "videos": [],
             }
 
         for doc in docs:
@@ -248,7 +296,7 @@ class Context:
                         "key": key, "brand": p.get("brand"), "name": p.get("name"),
                         "type": p.get("type") or "Acrylique", "code": p.get("code"), "range": None,
                         "hex": norm_hex(p.get("hex")), "hex_source": "video" if norm_hex(p.get("hex")) else None,
-                        "in_db": False, "owned": None, "videos": [],
+                        "in_db": False, "owned": None, "wishlist": None, "videos": [],
                     }
                 if not it["hex"] and norm_hex(p.get("hex")):
                     it["hex"], it["hex_source"] = norm_hex(p.get("hex")), "video"
@@ -264,7 +312,7 @@ class Context:
                     "key": key, "brand": o.get("brand"), "name": o.get("name"),
                     "type": o.get("type") or "Acrylique", "code": o.get("code"), "range": None,
                     "hex": ohex, "hex_source": (o.get("hex_source") or "manuel") if ohex else None,
-                    "in_db": False, "owned": None, "videos": [],
+                    "in_db": False, "owned": None, "wishlist": None, "videos": [],
                 }
             elif ohex and (o.get("hex_source") == "manuel" or not it["hex"]):
                 it["hex"], it["hex_source"] = ohex, o.get("hex_source") or "manuel"
@@ -274,8 +322,28 @@ class Context:
                 it["code"] = o["code"]
             it["owned"] = o
 
+        for w in self.wishlist_data["paints"]:
+            key = paint_key(w.get("brand"), w.get("name"))
+            it = self.items.get(key)
+            whex = norm_hex(w.get("hex"))
+            if it is None:
+                it = self.items[key] = {
+                    "key": key, "brand": w.get("brand"), "name": w.get("name"),
+                    "type": w.get("type") or "Acrylique", "code": w.get("code"), "range": None,
+                    "hex": whex, "hex_source": (w.get("hex_source") or "manuel") if whex else None,
+                    "in_db": False, "owned": None, "wishlist": None, "videos": [],
+                }
+            elif whex and (w.get("hex_source") == "manuel" or not it["hex"]):
+                it["hex"], it["hex_source"] = whex, w.get("hex_source") or "manuel"
+            if w.get("type") and not it.get("in_db"):
+                it["type"] = w["type"]
+            if w.get("code") and not it.get("code"):
+                it["code"] = w["code"]
+            it["wishlist"] = w
+
         used_ids: set[str] = set()
         used_stems: set[str] = set()
+        used_wish_stems: set[str] = set()
         for it in sorted(self.items.values(), key=lambda i: i["key"]):
             base = slug_ascii(f"{it.get('brand') or ''} {it['name']}")
             sid, n = base, 2
@@ -290,6 +358,12 @@ class Context:
                     stem, n = f"{owned_stem(it.get('brand'), it['name'])} ({n})", n + 1
                 used_stems.add(stem.lower())
                 it["owned_stem"] = stem
+            if it["wishlist"] is not None:
+                stem, n = owned_stem(it.get("brand"), it["name"]), 2
+                while stem.lower() in used_wish_stems:
+                    stem, n = f"{owned_stem(it.get('brand'), it['name'])} ({n})", n + 1
+                used_wish_stems.add(stem.lower())
+                it["wishlist_stem"] = stem
 
     # -- views
     def wheel_items(self, flt: str) -> list[dict[str, Any]]:
@@ -300,6 +374,8 @@ class Context:
             if flt == "possedees" and it["owned"] is None:
                 continue
             if flt == "vues" and not it["videos"]:
+                continue
+            if flt == "a-acheter" and it["wishlist"] is None:
                 continue
             out.append(it)
         return sorted(out, key=lambda i: (normalize(i.get("brand") or "~"), normalize(i["name"])))
@@ -324,6 +400,28 @@ class Context:
             {"brand": i.get("brand"), "name": i["name"], "type": i.get("type") or "Acrylique",
              "hex": i.get("hex"), "code": i.get("code"), "video": None}
             for i in self.owned_items()
+        ]
+
+    def wishlist_items(self) -> list[dict[str, Any]]:
+        return sorted(
+            (i for i in self.items.values() if i["wishlist"] is not None),
+            key=lambda i: (normalize(i.get("brand") or "~"), normalize(i["name"])),
+        )
+
+    def wishlist_link(self, brand: str | None, name: str | None, label: str = "🛒") -> str:
+        if not name:
+            return ""
+        it = self.items.get(paint_key(brand, name))
+        if it and it["wishlist"] is not None:
+            return f"[[Paints/Wishlist/{it['wishlist_stem']}|{label}]]"
+        return ""
+
+    def wishlist_usages(self) -> list[dict[str, Any]]:
+        """Pseudo-usages so By-Hex / By-Type notes also list wishlist paints."""
+        return [
+            {"brand": i.get("brand"), "name": i["name"], "type": i.get("type") or "Acrylique",
+             "hex": i.get("hex"), "code": i.get("code"), "video": None}
+            for i in self.wishlist_items()
         ]
 
 
@@ -711,11 +809,151 @@ def write_owned_notes(ctx: Context, hex_notes: set[str], type_notes: set[str]) -
     _write_with_user_tail(OWNED_INDEX, head, "\n".join(g))
 
 
+def _wishlist_video_md(w: dict[str, Any]) -> list[str]:
+    url = (w.get("video_url") or w.get("source_url") or "").strip()
+    if not url:
+        return []
+    thumb = w.get("video_thumbnail")
+    has_thumb = bool(thumb and (VAULT_ROOT / thumb).is_file())
+    label = f"[Vidéo YouTube]({url})"
+    if not has_thumb:
+        label += " (vidéo privée)"
+    lines = [f"- **Vidéo :** {label}", ""]
+    if has_thumb:
+        lines += [f"![[{thumb}|320]]", ""]
+    return lines
+
+
+def write_wishlist_notes(ctx: Context, hex_notes: set[str], type_notes: set[str]) -> None:
+    from render import frontmatter
+
+    WISHLIST_DIR.mkdir(parents=True, exist_ok=True)
+    WISHLIST_ATTACHMENTS_DIR.mkdir(parents=True, exist_ok=True)
+    wanted = {WISHLIST_INDEX}
+    for it in ctx.wishlist_items():
+        w = it["wishlist"]
+        path = WISHLIST_DIR / f"{it['wishlist_stem']}.md"
+        wanted.add(path)
+        photos = _photo_paths(w)
+        fm = {
+            "title": paint_label(it),
+            "brand": it.get("brand"),
+            "name": it["name"],
+            "type": it.get("type"),
+            "code": it.get("code"),
+            "hex": f"#{it['hex']}" if it.get("hex") else None,
+            "hex_source": it.get("hex_source"),
+            "wishlist": True,
+            "photo": f"[[{photos[0]}]]" if photos else None,
+            "cover": f"[[{photos[0]}]]" if photos else (f"[[{w['video_thumbnail']}]]" if w.get("video_thumbnail") and (VAULT_ROOT / w["video_thumbnail"]).is_file() else None),
+            "video_url": w.get("video_url") or w.get("source_url") or None,
+            "videos": len(it["videos"]),
+            "added": str(w.get("added") or w.get("added_at") or ""),
+            "generated": True,
+            "tags": ["paint", "wishlist"],
+        }
+        head = "\n".join([
+            frontmatter(fm), "", f"# {it['name']}" + (f" — {it['brand']}" if it.get("brand") else ""), "",
+            "← [[Paints/Wishlist/Index|Peintures à acheter]] · [[Paints/Nuancier|Nuancier]] · [[Paints/Index|Peintures]]",
+        ])
+        g = []
+        for ph in photos:
+            g += [f"![[{ph}|360]]", ""]
+        if not photos:
+            g += ["_Pas encore de photo du pot._", ""]
+        g += [f"- **Marque :** {it.get('brand') or '—'}", f"- **Nom :** {it['name']}",
+              f"- **Type :** {_type_cell(it, type_notes)}"]
+        if it.get("code"):
+            g.append(f"- **Référence :** `{it['code']}`")
+        if it.get("hex"):
+            g.append(f"- **Hex :** {swatch_html(it['hex'])} {_hex_cell(it, hex_notes)} "
+                     f"_(source : {HEX_SOURCE_LABELS.get(it.get('hex_source'), it.get('hex_source'))})_")
+        else:
+            g.append("- **Hex :** inconnu (ajoute `hex:` dans `Technical/config/wishlist_paints.yaml`)")
+        if w.get("source"):
+            g.append(f"- **Source :** {w['source']}")
+        notes = w.get("notes") or w.get("note")
+        if notes:
+            g.append(f"- **Notes :** {notes}")
+        g += [""] + _wishlist_video_md(w)
+        g += ["## Vue dans les vidéos du coffre", ""]
+        if it["videos"]:
+            g += [f"- {_video_link(d)}" for d in it["videos"]]
+        else:
+            g.append("_Pas encore vue dans une vidéo indexée du coffre._")
+        _write_with_user_tail(path, head, "\n".join(g))
+    for path in WISHLIST_DIR.glob("*.md"):
+        if path not in wanted:
+            if _has_user_text(path):
+                print(f"⚠ {path.name} n'est plus dans wishlist_paints.yaml mais contient des notes perso : conservé.")
+            else:
+                path.unlink()
+
+    items = ctx.wishlist_items()
+    head = "\n".join([
+        frontmatter({"title": "Peintures à acheter", "tags": ["index", "paints", "wishlist"]}), "",
+        "# Peintures à acheter", "",
+        "← [[Home|Accueil]] · [[Paints/Index|Peintures]] · [[Paints/Nuancier|Nuancier]] · [[Paints/Owned/Index|Possédées]]",
+    ])
+    g = [
+        f"**{len(items)}** peinture(s) à acheter. Chaque peinture a sa fiche dans ce dossier, "
+        "avec sa photo (dossier `attachments/`), son hex, tes notes et le lien vidéo le cas échéant.",
+        "",
+        "[[Paints/Nuancier#À acheter|Nuancier — À acheter]]",
+        "",
+        "![[Paints/attachments/nuancier-a-acheter.svg]]",
+        "",
+    ]
+    if items:
+        g += [table_row(["Photo", "Swatch", "Marque", "Nom", "Type", "Hex", "Notes", "Vidéo"]),
+              "| --- | --- | --- | --- | --- | --- | --- | --- |"]
+        for it in items:
+            w = it["wishlist"]
+            photos = _photo_paths(w)
+            img = f"![[{photos[0]}|80]]" if photos else "—"
+            notes = (w.get("notes") or w.get("note") or "").replace("|", "—").strip() or "—"
+            url = (w.get("video_url") or w.get("source_url") or "").strip()
+            thumb = w.get("video_thumbnail")
+            has_thumb = bool(thumb and (VAULT_ROOT / thumb).is_file())
+            if url and has_thumb:
+                video_cell = f"[YouTube]({url})"
+            elif url:
+                video_cell = f"[YouTube]({url}) (vidéo privée)"
+            else:
+                video_cell = "—"
+            g.append(table_row([
+                img, swatch_html(it.get("hex")), it.get("brand") or "—",
+                f"[[Paints/Wishlist/{it['wishlist_stem']}|{it['name']}]]", _type_cell(it, type_notes),
+                _hex_cell(it, hex_notes), notes, video_cell,
+            ]))
+        g.append("")
+    else:
+        g += ["_Aucune peinture à acheter pour l'instant._", ""]
+    unsorted = [ph for ph in ctx.wishlist_data["unsorted_photos"] if (VAULT_ROOT / ph).is_file()]
+    if unsorted:
+        g += ["## Photos à identifier", "", "Photos importées, pas encore rattachées à une peinture.", ""]
+        g += [f"![[{ph}|240]]" for ph in unsorted]
+        g.append("")
+    g += [
+        "## Comment ça marche", "",
+        "- La liste fait foi dans `Technical/config/wishlist_paints.yaml` (éditable à la main).",
+        "- Les photos sont redimensionnées (1600 px max, JPEG) et copiées dans `Paints/Wishlist/attachments/`.",
+        "- Les fiches de ce dossier sont régénérées automatiquement : écris tes remarques "
+        "**sous** « Mes notes » dans une fiche, elles sont conservées.",
+        "- Un lien YouTube (`video_url`) s'affiche sur la fiche. Si une vraie miniature peut être "
+        "téléchargée, elle est embarquée ; le placeholder gris 120×90 de YouTube (vidéo privée) est ignoré.",
+        "- Le hex vient de la base `paints_db.yaml` quand la peinture y est (approximatif).",
+        "- La roue ci-dessus et le filtre « À acheter » du [[Paints/Nuancier|nuancier]] sont régénérés "
+        "à chaque `ingest --render-only` ou `add_wishlist`.",
+    ]
+    _write_with_user_tail(WISHLIST_INDEX, head, "\n".join(g))
+
+
 def _paint_table(ctx: Context, items: list[dict[str, Any]], hex_notes, type_notes) -> list[str]:
     if not items:
         return ["_Aucune peinture._", ""]
-    rows = [table_row(["Swatch", "Hex", "Marque", "Nom", "Type", "Possédée", "Vidéos"]),
-            "| --- | --- | --- | --- | --- | --- | --- |"]
+    rows = [table_row(["Swatch", "Hex", "Marque", "Nom", "Type", "Possédée", "À acheter", "Vidéos"]),
+            "| --- | --- | --- | --- | --- | --- | --- | --- |"]
 
     def sort_key(i):
         if not i.get("hex"):
@@ -725,9 +963,10 @@ def _paint_table(ctx: Context, items: list[dict[str, Any]], hex_notes, type_note
 
     for it in sorted(items, key=sort_key):
         owned = f"[[Paints/Owned/{it['owned_stem']}|✅]]" if it["owned"] is not None else ""
+        wish = f"[[Paints/Wishlist/{it['wishlist_stem']}|🛒]]" if it["wishlist"] is not None else ""
         vids = ", ".join(_video_link(d) for d in it["videos"]) or "—"
         rows.append(table_row([swatch_html(it.get("hex")), _hex_cell(it, hex_notes), it.get("brand") or "—",
-                               it["name"], _type_cell(it, type_notes), owned, vids]))
+                               it["name"], _type_cell(it, type_notes), owned, wish, vids]))
     rows.append("")
     return rows
 
@@ -741,20 +980,22 @@ def write_nuancier(ctx: Context, hex_notes: set[str], type_notes: set[str]) -> N
         "toutes": "Aucune peinture",
         "possedees": "Aucune peinture possédée pour l'instant",
         "vues": "Aucune peinture vue en vidéo",
+        "a-acheter": "Aucune peinture à acheter pour l'instant",
     }
     for f, label in FILTERS:
-        svg = wheel_svg(views[f], f"Nuancier — {label} ({len(views[f])})", empty[f], mark_owned=f != "possedees")
+        svg = wheel_svg(views[f], f"Nuancier — {label} ({len(views[f])})", empty[f], mark_owned=f not in ("possedees", "a-acheter"))
         (PAINTS_ATTACHMENTS_DIR / f"nuancier-{f}.svg").write_text(svg + "\n", encoding="utf-8")
 
     lines = [
         frontmatter({"title": "Nuancier", "generated": True, "tags": ["paints", "nuancier"]}), "",
         "# Nuancier", "",
-        "← [[Home|Accueil]] · [[Paints/Index|Peintures]] · [[Paints/Owned/Index|Peintures possédées]]", "",
+        "← [[Home|Accueil]] · [[Paints/Index|Peintures]] · [[Paints/Owned/Index|Peintures possédées]] · "
+        "[[Paints/Wishlist/Index|Peintures à acheter]]", "",
         "Roue des couleurs rangées par teinte (sens horaire depuis le rouge, en haut). Les anneaux vont "
         "des neutres (centre) au foncé, au moyen, puis au clair (extérieur). Chaque case affiche son hex ; "
         "● = peinture possédée. Les tableaux sous chaque roue donnent le détail (pratique sur téléphone).",
         "",
-        "Filtres : [[#Vues en vidéo]] · [[#Possédées]] · [[#Toutes]]",
+        "Filtres : [[#Vues en vidéo]] · [[#Possédées]] · [[#À acheter]] · [[#Toutes]]",
         "",
         "> [!tip] Version interactive (clic sur une couleur → nom, marque, vidéos)",
         "> Ouvre le fichier `Paints/Nuancier.html` du coffre dans un navigateur : "
@@ -762,7 +1003,7 @@ def write_nuancier(ctx: Context, hex_notes: set[str], type_notes: set[str]) -> N
         "Il marche hors ligne, sans rien installer.",
         "",
     ]
-    for f, label in [("vues", "Vues en vidéo"), ("possedees", "Possédées"), ("toutes", "Toutes")]:
+    for f, label in [("vues", "Vues en vidéo"), ("possedees", "Possédées"), ("a-acheter", "À acheter"), ("toutes", "Toutes")]:
         items = views[f]
         lines += [f"## {label}", "", f"![[Paints/attachments/nuancier-{f}.svg]]", ""]
         table = _paint_table(ctx, items, hex_notes, type_notes)
@@ -774,7 +1015,7 @@ def write_nuancier(ctx: Context, hex_notes: set[str], type_notes: set[str]) -> N
             lines += table
     lines += [
         "---", "",
-        "_Régénéré automatiquement (`ingest --render-only`, `add_owned`). Les hex sont des approximations._", "",
+        "_Régénéré automatiquement (`ingest --render-only`, `add_owned`, `add_wishlist`). Les hex sont des approximations._", "",
     ]
     NUANCIER_MD.write_text("\n".join(lines), encoding="utf-8")
     NUANCIER_HTML.write_text(render_html(ctx, views), encoding="utf-8")
@@ -815,9 +1056,16 @@ def render_html(ctx: Context, views: dict[str, list[dict[str, Any]]]) -> str:
                 "thumb": _rel_from_paints(f"Videos/attachments/{d['video_id']}.jpg")
                 if (VAULT_ROOT / "Videos/attachments" / f"{d['video_id']}.jpg").is_file() else None,
             })
-        photos = _photo_paths(it["owned"]) if it["owned"] is not None else []
+        photos = []
+        if it["owned"] is not None:
+            photos.extend(_photo_paths(it["owned"]))
+        if it["wishlist"] is not None:
+            for ph in _photo_paths(it["wishlist"]):
+                if ph not in photos:
+                    photos.append(ph)
         data.append({"id": it["id"], "brand": it.get("brand"), "name": it["name"], "hex": it.get("hex"),
-                     "type": it.get("type"), "owned": it["owned"] is not None, "seen": bool(it["videos"])})
+                     "type": it.get("type"), "owned": it["owned"] is not None,
+                     "wishlist": it["wishlist"] is not None, "seen": bool(it["videos"])})
         h = it.get("hex")
         c = [f'<section class="card" id="p-{it["id"]}" aria-label="{_esc(paint_label(it))}">',
              '<a class="close" href="#_" aria-label="Fermer">×</a>',
@@ -830,17 +1078,41 @@ def render_html(ctx: Context, views: dict[str, list[dict[str, Any]]]) -> str:
              f'{(" · réf. " + _esc(it.get("code"))) if it.get("code") else ""}</p>',
              '<p class="badges">'
              + ('<span class="b own">✔ Possédée</span>' if it["owned"] is not None else '<span class="b">Non possédée</span>')
+             + ('<span class="b wish">🛒 À acheter</span>' if it["wishlist"] is not None else "")
              + (f'<span class="b seen">▶ Vue dans {len(it["videos"])} vidéo(s)</span>' if it["videos"] else "")
              + "</p>"]
         if h:
             c.append(f'<p class="src">Hex : {HEX_SOURCE_LABELS.get(it.get("hex_source"), "")}</p>')
         for p in photos:
             c.append(f'<img class="photo" src="{_rel_from_paints(p)}" alt="Photo {_esc(it["name"])}" loading="lazy">')
+        if it["wishlist"] is not None:
+            w = it["wishlist"]
+            note = (w.get("notes") or w.get("note") or "").strip()
+            if note:
+                c.append(f'<p class="src">Note : {_esc(note)}</p>')
+            if w.get("source"):
+                c.append(f'<p class="src">Source : {_esc(w["source"])}</p>')
+            url = (w.get("video_url") or w.get("source_url") or "").strip()
+            thumb = w.get("video_thumbnail")
+            has_thumb = bool(thumb and (VAULT_ROOT / thumb).is_file())
+            if has_thumb:
+                img = f'<img class="photo" src="{_rel_from_paints(thumb)}" alt="Miniature YouTube" loading="lazy">'
+                if url:
+                    c.append(f'<a href="{_esc(url)}" target="_blank" rel="noopener">{img}</a>')
+                else:
+                    c.append(img)
+            if url:
+                priv = "" if has_thumb else " (vidéo privée)"
+                c.append(f'<p class="links"><a href="{_esc(url)}" target="_blank" rel="noopener">Vidéo YouTube</a>{priv}</p>')
         links = []
         if it["owned"] is not None:
             u = _obsidian_url(ctx, f"Paints/Owned/{it['owned_stem']}")
             if u:
                 links.append(f'<a href="{_esc(u)}">Fiche dans Obsidian</a>')
+        if it["wishlist"] is not None:
+            u = _obsidian_url(ctx, f"Paints/Wishlist/{it['wishlist_stem']}")
+            if u:
+                links.append(f'<a href="{_esc(u)}">Fiche à acheter dans Obsidian</a>')
         if h and h in ctx._hex_notes:
             u = _obsidian_url(ctx, f"Paints/By-Hex/{h}")
             if u:
@@ -876,10 +1148,10 @@ def render_html(ctx: Context, views: dict[str, list[dict[str, Any]]]) -> str:
     sections = []
     labels = dict(FILTERS)
     empty = {"toutes": "Aucune peinture", "possedees": "Aucune peinture possédée pour l'instant",
-             "vues": "Aucune peinture vue en vidéo"}
+             "vues": "Aucune peinture vue en vidéo", "a-acheter": "Aucune peinture à acheter pour l'instant"}
     for f, label in FILTERS:
         items = views[f]
-        svg = wheel_svg(items, f"{label} ({len(items)})", empty[f], interactive=True, mark_owned=f != "possedees")
+        svg = wheel_svg(items, f"{label} ({len(items)})", empty[f], interactive=True, mark_owned=f not in ("possedees", "a-acheter"))
         sections.append(
             f'<section class="view v-{f}"><div class="wheel">{svg}</div>'
             f'<h2>{_esc(label)} — {len(items)} peinture(s)</h2>'
@@ -894,10 +1166,10 @@ header p{margin:0;color:#a8a8b3;font-size:13px}
 .f{position:absolute;opacity:0;pointer-events:none}
 nav{position:sticky;top:0;z-index:5;background:#0f0f13ee;padding:10px 16px;display:flex;gap:8px;flex-wrap:wrap;justify-content:center;border-bottom:1px solid #26262e}
 nav label{cursor:pointer;padding:8px 14px;border-radius:999px;border:1px solid #3a3a44;color:#ddd;user-select:none}
-#f-toutes:checked~nav [for=f-toutes],#f-possedees:checked~nav [for=f-possedees],#f-vues:checked~nav [for=f-vues]{background:#e8e8ef;color:#111;border-color:#e8e8ef;font-weight:600}
+#f-toutes:checked~nav [for=f-toutes],#f-possedees:checked~nav [for=f-possedees],#f-vues:checked~nav [for=f-vues],#f-a-acheter:checked~nav [for=f-a-acheter]{background:#e8e8ef;color:#111;border-color:#e8e8ef;font-weight:600}
 nav input[type=search]{flex:1 1 180px;max-width:260px;padding:8px 12px;border-radius:999px;border:1px solid #3a3a44;background:#17171c;color:#eee}
 .view{display:none;max-width:1100px;margin:auto;padding:12px}
-#f-toutes:checked~main .v-toutes,#f-possedees:checked~main .v-possedees,#f-vues:checked~main .v-vues{display:block}
+#f-toutes:checked~main .v-toutes,#f-possedees:checked~main .v-possedees,#f-vues:checked~main .v-vues,#f-a-acheter:checked~main .v-a-acheter{display:block}
 .wheel svg{display:block;width:100%;height:auto;max-width:900px;margin:auto}
 .seg{cursor:pointer}.seg:hover path,.seg:focus path{stroke:#fff;stroke-width:3}
 .seg.dim{opacity:.12}
@@ -914,7 +1186,7 @@ h2{font-size:17px;margin:18px 4px 8px}
 .big{height:90px;border-radius:10px;display:flex;align-items:center;justify-content:center;font:700 22px ui-monospace,Menlo,monospace;margin-right:26px}
 .card h3{margin:12px 0 2px;font-size:19px}.meta,.src{margin:0;color:#a8a8b3;font-size:13px}
 .badges{margin:8px 0}.b{display:inline-block;padding:2px 8px;border-radius:999px;background:#2a2a33;font-size:12px;margin:0 6px 4px 0}
-.b.own{background:#1f4d2a;color:#b9f5c4}.b.seen{background:#1f3550;color:#bcd9ff}
+.b.own{background:#1f4d2a;color:#b9f5c4}.b.wish{background:#4d3a1f;color:#f5d9a8}.b.seen{background:#1f3550;color:#bcd9ff}
 .photo{width:100%;border-radius:10px;margin-top:8px}
 .links a,.vids a{color:#9cc8ff}.card h4{margin:14px 0 6px}
 .vids{list-style:none;padding:0;margin:0}.vids li{display:flex;gap:8px;margin-bottom:8px}
@@ -933,7 +1205,7 @@ document.querySelectorAll('.seg').forEach(function(s){s.classList.toggle('dim',!
 document.addEventListener('keydown',function(e){if(e.key==='Escape'&&location.hash.indexOf('#p-')===0){location.hash='_';}});
 })();
 """
-    n_owned, n_seen = len(views["possedees"]), len(views["vues"])
+    n_owned, n_seen, n_wish = len(views["possedees"]), len(views["vues"]), len(views["a-acheter"])
     return "\n".join([
         "<!DOCTYPE html>", '<html lang="fr"><head><meta charset="utf-8">',
         '<meta name="viewport" content="width=device-width,initial-scale=1">',
@@ -941,12 +1213,13 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape'&&location.ha
         '<input class="f" type="radio" name="f" id="f-toutes" checked>',
         '<input class="f" type="radio" name="f" id="f-possedees">',
         '<input class="f" type="radio" name="f" id="f-vues">',
+        '<input class="f" type="radio" name="f" id="f-a-acheter">',
         '<header><h1>Nuancier circulaire</h1>'
-        f"<p>{len(all_items)} peintures · {n_owned} possédée(s) · {n_seen} vue(s) en vidéo · "
+        f"<p>{len(all_items)} peintures · {n_owned} possédée(s) · {n_wish} à acheter · {n_seen} vue(s) en vidéo · "
         f"touche ou clique une couleur pour le détail. "
         "Hex approximatifs.</p></header>",
         '<nav><label for="f-toutes">Toutes</label><label for="f-possedees">Possédées</label>'
-        '<label for="f-vues">Vues (en vidéo)</label>'
+        '<label for="f-vues">Vues (en vidéo)</label><label for="f-a-acheter">À acheter</label>'
         '<input id="q" type="search" placeholder="Chercher nom, marque, hex…" aria-label="Chercher"></nav>',
         "<main>", *sections, "</main>", *cards,
         f'<script type="application/json" id="nuancier-data">{json.dumps(data, ensure_ascii=False).replace("</", "<\\/")}</script>',
@@ -961,3 +1234,4 @@ def write_outputs(ctx: Context, hex_notes: set[str], type_notes: set[str]) -> No
     ctx._hex_notes = hex_notes
     write_owned_notes(ctx, hex_notes, type_notes)
     write_nuancier(ctx, hex_notes, type_notes)
+    write_wishlist_notes(ctx, hex_notes, type_notes)

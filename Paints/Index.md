@@ -9,17 +9,20 @@ tags:
 
 ← [[Home|Accueil]] · [[Videos/Index|Vidéos]]
 
-Régénéré automatiquement depuis `Technical/data/*.json` et `Technical/config/owned_paints.yaml`.
+Régénéré automatiquement depuis `Technical/data/*.json`, `Technical/config/owned_paints.yaml` et `Technical/config/wishlist_paints.yaml`.
 
-- 🎨 [[Paints/Nuancier|Nuancier circulaire]] (filtres Toutes / Possédées / Vues en vidéo)
+- 🎨 [[Paints/Nuancier|Nuancier circulaire]] (filtres Toutes / Possédées / Vues en vidéo / À acheter)
 - ✅ [[Paints/Owned/Index|Peintures possédées]] (0)
+- 🛒 [[Paints/Wishlist/Index|Peintures à acheter]] (3)
 
 ## Par type
 
-- [[Paints/By-Type/Acrylique|Acrylique]] — 9 mention(s)
+- [[Paints/By-Type/Acrylique|Acrylique]] — 10 mention(s)
 - [[Paints/By-Type/Contrast|Contrast / Speedpaint]] — 5 mention(s)
 - [[Paints/By-Type/Huile|Huile]] — 11 mention(s)
 - [[Paints/By-Type/Medium|Medium / Diluant]] — 2 mention(s)
+- [[Paints/By-Type/Metallique|Métallique]] — 1 mention(s)
+- [[Paints/By-Type/Primer|Primer / Sous-couche]] — 1 mention(s)
 - [[Paints/By-Type/Vernis|Vernis]] — 1 mention(s)
 - [[Paints/By-Type/Email|Émail / Enamel]] — 1 mention(s)
 
@@ -27,6 +30,8 @@ Régénéré automatiquement depuis `Technical/data/*.json` et `Technical/config
 
 - [[Paints/By-Hex/000000|#000000]] <span style="display:inline-block;width:1em;height:1em;background:#000000;border:1px solid #555;vertical-align:middle;border-radius:2px;margin-right:.3em;" title="#000000"></span>`#000000` — 1 peinture(s)
 - [[Paints/By-Hex/006FA8|#006FA8]] <span style="display:inline-block;width:1em;height:1em;background:#006FA8;border:1px solid #555;vertical-align:middle;border-radius:2px;margin-right:.3em;" title="#006FA8"></span>`#006FA8` — 1 peinture(s)
+- [[Paints/By-Hex/141414|#141414]] <span style="display:inline-block;width:1em;height:1em;background:#141414;border:1px solid #555;vertical-align:middle;border-radius:2px;margin-right:.3em;" title="#141414"></span>`#141414` — 1 peinture(s) · 🛒 à acheter
+- [[Paints/By-Hex/1A1C20|#1A1C20]] <span style="display:inline-block;width:1em;height:1em;background:#1A1C20;border:1px solid #555;vertical-align:middle;border-radius:2px;margin-right:.3em;" title="#1A1C20"></span>`#1A1C20` — 1 peinture(s) · 🛒 à acheter
 - [[Paints/By-Hex/1A6A62|#1A6A62]] <span style="display:inline-block;width:1em;height:1em;background:#1A6A62;border:1px solid #555;vertical-align:middle;border-radius:2px;margin-right:.3em;" title="#1A6A62"></span>`#1A6A62` — 1 peinture(s)
 - [[Paints/By-Hex/2A4A8A|#2A4A8A]] <span style="display:inline-block;width:1em;height:1em;background:#2A4A8A;border:1px solid #555;vertical-align:middle;border-radius:2px;margin-right:.3em;" title="#2A4A8A"></span>`#2A4A8A` — 1 peinture(s)
 - [[Paints/By-Hex/2A5A30|#2A5A30]] <span style="display:inline-block;width:1em;height:1em;background:#2A5A30;border:1px solid #555;vertical-align:middle;border-radius:2px;margin-right:.3em;" title="#2A5A30"></span>`#2A5A30` — 1 peinture(s)
@@ -49,3 +54,4 @@ Régénéré automatiquement depuis `Technical/data/*.json` et `Technical/config
 - [[Paints/By-Hex/D8D0C4|#D8D0C4]] <span style="display:inline-block;width:1em;height:1em;background:#D8D0C4;border:1px solid #555;vertical-align:middle;border-radius:2px;margin-right:.3em;" title="#D8D0C4"></span>`#D8D0C4` — 1 peinture(s)
 - [[Paints/By-Hex/E8E8E8|#E8E8E8]] <span style="display:inline-block;width:1em;height:1em;background:#E8E8E8;border:1px solid #555;vertical-align:middle;border-radius:2px;margin-right:.3em;" title="#E8E8E8"></span>`#E8E8E8` — 1 peinture(s)
 - [[Paints/By-Hex/F5F5F5|#F5F5F5]] <span style="display:inline-block;width:1em;height:1em;background:#F5F5F5;border:1px solid #555;vertical-align:middle;border-radius:2px;margin-right:.3em;" title="#F5F5F5"></span>`#F5F5F5` — 1 peinture(s)
+- [[Paints/By-Hex/FEB254|#FEB254]] <span style="display:inline-block;width:1em;height:1em;background:#FEB254;border:1px solid #555;vertical-align:middle;border-radius:2px;margin-right:.3em;" title="#FEB254"></span>`#FEB254` — 1 peinture(s) · 🛒 à acheter

@@ -1856,3 +1856,38 @@ paints:
   code: null
   aliases:
   - uniform gray primer
+- brand: Kaleido Colorworks
+  name: Zirconium Black
+  type: Metallique
+  range: Metal Colors
+  hex: 1A1C20
+  hex_approximate: true
+  code: KM001
+  aliases:
+  - km001
+  - zirconium
+  - zirconium black km001
+- brand: AK Interactive
+  name: Radiant Flesh
+  type: Acrylique
+  range: 3rd Generation
+  hex: FEB254
+  hex_approximate: true
+  code: AK11053
+  aliases:
+  - radiant flesh tone
+  - ak11053
+  - ak 11053
+  - ak-11053
+- brand: Kaleido Colorworks
+  name: Primer Black
+  type: Primer
+  range: Primer
+  hex: '141414'
+  hex_approximate: true
+  code: KP103
+  aliases:
+  - black primer
+  - kp103
+  - primer black matt
+  - kp203

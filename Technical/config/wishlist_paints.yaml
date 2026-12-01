@@ -1,0 +1,65 @@
+# Peintures à acheter — source de vérité (éditable à la main).
+#
+# Le plus simple : passer par le script, qui remplit ce fichier, copie la photo
+# (et éventuellement la miniature YouTube) puis régénère les notes + le nuancier :
+#   Technical/scripts/add_wishlist --brand Citadel --name "Abaddon Black" photo.jpg
+#   Technical/scripts/add_wishlist --brand "AK Interactive" --name "Radiant Flesh" \
+#       --video-url 'https://youtu.be/VIDEO_ID' --notes "Pourquoi l'acheter"
+#
+# Format d'une entrée :
+#   - brand: Citadel
+#     name: Abaddon Black
+#     type: Acrylique           # Acrylique, Contrast, Huile, Wash, Metallique, Primer, Email…
+#     code: null                # référence fabricant (ex. KM001, AK11053, KP103)
+#     hex: "030403"             # facultatif : repris de paints_db si vide
+#     hex_source: db            # db | manuel | photo | video (photo = approximatif)
+#     photos:                   # chemins depuis la racine du coffre
+#       - Paints/Wishlist/attachments/citadel-abaddon-black.jpg
+#     notes: ""                 # pourquoi l'acheter, usage prévu…
+#     source: ""                # texte libre (ex. « Capture vidéo Grimdark Compendium »)
+#     video_url: null           # lien YouTube optionnel (alias accepté : source_url)
+#     video_thumbnail: null     # miniature locale, si une vraie image a pu être téléchargée
+#     added: 2026-12-01         # alias accepté à la lecture : added_at, note
+#
+# Après une édition manuelle : Technical/scripts/ingest --render-only
+paints:
+- brand: Kaleido Colorworks
+  name: Zirconium Black
+  type: Metallique
+  code: KM001
+  hex: 1A1C20
+  hex_source: db
+  photos:
+  - Paints/Wishlist/attachments/kaleido-colorworks-zirconium-black.jpg
+  notes: Parfait pour première couche métal sur noir à l'aérographe
+  source: Capture vidéo Grimdark Compendium
+  video_url: null
+  video_thumbnail: null
+  added: '2026-12-01'
+- brand: AK Interactive
+  name: Radiant Flesh
+  type: Acrylique
+  code: AK11053
+  hex: FEB254
+  hex_source: db
+  photos: []
+  notes: Parfait à l'aérographe pour une première couche peau sur base noire
+  source: ''
+  video_url: https://youtu.be/SXlQ-lDwdm0
+  video_thumbnail: Paints/Wishlist/attachments/yt-SXlQ-lDwdm0.jpg
+  added: '2026-12-01'
+- brand: Kaleido Colorworks
+  name: Primer Black
+  type: Primer
+  code: KP103
+  hex: '141414'
+  hex_source: db
+  photos: []
+  notes: Sous-couche à l'aérographe (à faire en deux passages)
+  source: ''
+  video_url: null
+  video_thumbnail: null
+  added: '2026-12-01'
+
+# Photos importées mais pas encore rattachées à une peinture précise.
+unsorted_photos: []

@@ -17,6 +17,7 @@ PAINTS_DB_PATH = CONFIG_DIR / "paints_db.yaml"
 TECHNIQUES_PATH = CONFIG_DIR / "techniques.yaml"
 BRANDS_PATH = CONFIG_DIR / "brands.yaml"
 OWNED_PAINTS_PATH = CONFIG_DIR / "owned_paints.yaml"
+WISHLIST_PAINTS_PATH = CONFIG_DIR / "wishlist_paints.yaml"
 
 VIDEOS_DIR = VAULT_ROOT / "Videos"
 ATTACHMENTS_DIR = VIDEOS_DIR / "attachments"
@@ -26,6 +27,8 @@ PAINTS_TYPE_DIR = PAINTS_DIR / "By-Type"
 PAINTS_ATTACHMENTS_DIR = PAINTS_DIR / "attachments"
 OWNED_DIR = PAINTS_DIR / "Owned"
 OWNED_ATTACHMENTS_DIR = OWNED_DIR / "attachments"
+WISHLIST_DIR = PAINTS_DIR / "Wishlist"
+WISHLIST_ATTACHMENTS_DIR = WISHLIST_DIR / "attachments"
 TECHNIQUES_DIR = VAULT_ROOT / "Techniques"
 CHANNELS_DIR = VAULT_ROOT / "Channels"
 
@@ -44,6 +47,8 @@ def ensure_dirs() -> None:
         PAINTS_ATTACHMENTS_DIR,
         OWNED_DIR,
         OWNED_ATTACHMENTS_DIR,
+        WISHLIST_DIR,
+        WISHLIST_ATTACHMENTS_DIR,
         TECHNIQUES_DIR,
         CHANNELS_DIR,
     ):

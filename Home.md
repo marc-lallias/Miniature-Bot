@@ -17,7 +17,7 @@ Choisis une chaîne, puis une vidéo (titre + court résumé) pour ouvrir la fic
 > 5. Le plugin vendored demande Obsidian **1.13 ou plus**. Sinon, mets Obsidian à jour, ou installe Homepage depuis le catalogue communautaire.
 
 <!-- BEGIN GENERATED -->
-🎨 [[Paints/Nuancier|Nuancier]] · ✅ [[Paints/Owned/Index|Peintures possédées]] · [[Paints/Index|Peintures]] · [[Videos/Galerie.base|Galerie]]
+🎨 [[Paints/Nuancier|Nuancier]] · ✅ [[Paints/Owned/Index|Peintures possédées]] · 🛒 [[Paints/Wishlist/Index|Peintures à acheter]] · [[Paints/Index|Peintures]] · [[Videos/Galerie.base|Galerie]]
 
 ## Chaînes YouTube
 
@@ -56,5 +56,6 @@ Vue d'ensemble des huiles Abteilung 502 : couche de fondu inspirée du liquid wh
 - [[Paints/Index|Peintures]]
 - [[Paints/Nuancier|Nuancier circulaire]]
 - [[Paints/Owned/Index|Peintures possédées]]
+- [[Paints/Wishlist/Index|Peintures à acheter]]
 - [[Technical/README|Mode d'emploi du pipeline]]
 <!-- END GENERATED -->

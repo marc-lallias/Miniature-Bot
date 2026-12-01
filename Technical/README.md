@@ -208,23 +208,51 @@ Technical/scripts/add_owned --list
 
 Le nom est cherché dans `paints_db.yaml` (alias compris, ex. « abandon black ») ; s'il n'y est pas, le script propose des noms proches. Formats acceptés : JPEG, PNG, WebP, HEIC (avec `pillow-heif`). Chaque appel régénère tout le coffre.
 
+## Peintures à acheter (`Paints/Wishlist/`)
+
+Le dossier s'appelle `Wishlist` (sans accent, comme `Owned` / `By-Hex`). Les titres et le contenu restent en français.
+
+- **Source de vérité :** `Technical/config/wishlist_paints.yaml` (marque, nom, type, code, hex, `hex_source`, photos, notes, `source`, `video_url`, `video_thumbnail`). Éditable à la main, puis `Technical/scripts/ingest --render-only`. Les alias `note`, `added_at` et `source_url` sont acceptés à la lecture.
+- **Une fiche par peinture :** `Paints/Wishlist/<Marque> - <Nom>.md`, photo embarquée, swatch / lien `Paints/By-Hex/<HEX>`, notes, et lien YouTube cliquable. Les remarques écrites **sous** « Mes notes » sont conservées à chaque régénération.
+- **Liste :** [[Paints/Wishlist/Index|Peintures à acheter]], avec la roue « À acheter » en tête de page.
+- **Photos :** `Paints/Wishlist/attachments/<marque>-<nom>.jpg` — même traitement que les peintures possédées (1600 px max, JPEG, sans EXIF/GPS).
+- **Vidéo optionnelle :** `--video-url` (ou `source_url`). Une vraie miniature (`maxresdefault` / `sddefault` / `hqdefault`) est enregistrée dans `attachments/yt-<id>.jpg` et embarquée sur la fiche. Le placeholder gris YouTube 120×90 (typique d'une vidéo privée) n'est **pas** embarqué : seul le lien, marqué « (vidéo privée) », est affiché. Aucune fiche n'est créée dans `Videos/` pour ces liens.
+- Les tableaux de peintures, `Paints/By-Hex/`, `Paints/By-Type/` et `Paints/Index` affichent 🛒 (lien vers la fiche) pour les peintures à acheter.
+
+```bash
+# Une peinture + sa photo
+Technical/scripts/add_wishlist --brand "Kaleido Colorworks" --name "Zirconium Black" photo.jpg
+# Notes + lien YouTube (miniature téléchargée si elle est réelle)
+Technical/scripts/add_wishlist --brand "AK Interactive" --name "Radiant Flesh" \
+    --notes "Pourquoi l'acheter" --video-url 'https://youtu.be/VIDEO_ID'
+# Peinture absente de paints_db : préciser type et hex si connus
+Technical/scripts/add_wishlist --brand Kimera --name "The Red" --type Acrylique --hex D02020 --notes "…"
+# Photo d'étagère, sans peinture précise → « Photos à identifier »
+Technical/scripts/add_wishlist etagere.jpg
+# Retirer (les photos restent dans attachments/)
+Technical/scripts/add_wishlist --remove --brand Citadel --name "Abaddon Black"
+Technical/scripts/add_wishlist --list
+```
+
+Chaque appel régénère tout le coffre (sauf `--no-render`).
+
 ## Nuancier circulaire
 
-Généré à chaque `ingest`, `ingest --render-only` et `add_owned` :
+Généré à chaque `ingest`, `ingest --render-only`, `add_owned` et `add_wishlist` :
 
 | Fichier | Rôle |
 | --- | --- |
-| `Paints/Nuancier.md` | Note Obsidian : trois roues (Vues en vidéo, Possédées, Toutes) + tableaux. Aucun plugin. |
-| `Paints/attachments/nuancier-{vues,possedees,toutes}.svg` | Roues statiques embarquées par `![[…svg]]` (format image natif d'Obsidian, desktop et mobile). |
+| `Paints/Nuancier.md` | Note Obsidian : quatre roues (Vues en vidéo, Possédées, À acheter, Toutes) + tableaux. Aucun plugin. |
+| `Paints/attachments/nuancier-{vues,possedees,a-acheter,toutes}.svg` | Roues statiques embarquées par `![[…svg]]` (format image natif d'Obsidian, desktop et mobile). |
 | `Paints/Nuancier.html` | Version interactive autonome : HTML + CSS, sans CDN, hors ligne. |
 | `Technical/config/nuancier.yaml` | Nom du coffre pour les liens `obsidian://`, types exclus (Medium, Vernis). |
 
 Lecture de la roue : les couleurs sont rangées par teinte autour du cercle, dans le sens horaire à partir du rouge en haut (rouge → orange → jaune → vert → bleu → violet). Quand un anneau est plein, les cases sont réparties régulièrement dans cet ordre, l'angle n'est donc plus exact (beaucoup de bruns prennent de la place), les anneaux vont des neutres (gris, noirs, blancs, métaux, au centre) au foncé, au moyen, puis au clair (extérieur). Chaque case affiche son hex ; ● = possédée. Les anneaux se dédoublent automatiquement quand il y a trop de couleurs pour garder les hex lisibles.
 
-« Toutes » = `paints_db.yaml` + peintures citées dans les vidéos + peintures possédées. « Vues » = citée dans au moins une fiche vidéo. « Possédées » = dans `owned_paints.yaml`. Une peinture peut être les deux.
+« Toutes » = `paints_db.yaml` + peintures citées dans les vidéos + peintures possédées + peintures à acheter. « Vues » = citée dans au moins une fiche vidéo. « Possédées » = dans `owned_paints.yaml`. « À acheter » = dans `wishlist_paints.yaml`. Une peinture peut appartenir à plusieurs filtres.
 
 Pourquoi deux formats : Obsidian **n'ouvre pas** les `.html` et retire `<script>` du HTML des notes ([doc HTML](https://help.obsidian.md/html), [formats acceptés](https://help.obsidian.md/file-formats)). Le `.svg` est un format d'image natif, donc la note marche partout sans plugin. Le `.html` reste invisible dans Obsidian (sauf si « Détecter toutes les extensions » est activé) et ne gêne rien.
 
-Le HTML : boutons Toutes / Possédées / Vues (en vidéo) en CSS pur (marche même JavaScript coupé), clic ou toucher sur une couleur → fiche (nom, marque, type, hex, photo, vidéos avec liens YouTube et `obsidian://open?vault=…`). Un petit script optionnel ajoute la recherche (nom, marque, hex) et Échap pour fermer. Si ton coffre ne s'appelle pas `Miniature-Bot` dans Obsidian, change `vault_name` dans `Technical/config/nuancier.yaml` puis `--render-only`.
+Le HTML : boutons Toutes / Possédées / Vues (en vidéo) / À acheter en CSS pur (marche même JavaScript coupé), clic ou toucher sur une couleur → fiche (nom, marque, type, hex, photo, statut possédée / à acheter avec la note et le lien, vidéos avec liens YouTube et `obsidian://open?vault=…`). Un petit script optionnel ajoute la recherche (nom, marque, hex) et Échap pour fermer. Si ton coffre ne s'appelle pas `Miniature-Bot` dans Obsidian, change `vault_name` dans `Technical/config/nuancier.yaml` puis `--render-only`.
 
 Note : dans les tableaux, les `|` des liens `[[cible|alias]]` sont échappés en `\|`, comme l'exige Obsidian.

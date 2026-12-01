@@ -234,14 +234,20 @@ def owned_mark(brand: str | None, name: str | None) -> str:
     return _CTX.owned_link(brand, name)
 
 
+def wishlist_mark(brand: str | None, name: str | None) -> str:
+    if _CTX is None:
+        return ""
+    return _CTX.wishlist_link(brand, name)
+
+
 def paint_table(paints: list[dict[str, Any]]) -> str:
     from palette import table_row
 
     if not paints:
         return "_Aucune peinture identifiée._\n"
     lines = [
-        "| Swatch | Marque | Nom | Type | Hex | Possédée |",
-        "| --- | --- | --- | --- | --- | --- |",
+        "| Swatch | Marque | Nom | Type | Hex | Possédée | À acheter |",
+        "| --- | --- | --- | --- | --- | --- | --- |",
     ]
     for p in paints:
         name = p.get("name") or "—"
@@ -250,6 +256,7 @@ def paint_table(paints: list[dict[str, Any]]) -> str:
         lines.append(table_row([
             swatch(p.get("hex")), brand, name, typ, hex_link(p.get("hex")),
             owned_mark(p.get("brand"), p.get("name")),
+            wishlist_mark(p.get("brand"), p.get("name")),
         ]))
     return "\n".join(lines) + "\n"
 
@@ -648,17 +655,20 @@ def render_hex_note(hexv: str, usages: list[dict[str, Any]]) -> str:
         "",
         "Valeur **approximative** (référence communautaire, pas une mesure officielle).",
         "",
-        "← [[Paints/Index|Peintures]] · [[Paints/Nuancier|Nuancier]] · [[Paints/Owned/Index|Possédées]]",
+        "← [[Paints/Index|Peintures]] · [[Paints/Nuancier|Nuancier]] · [[Paints/Owned/Index|Possédées]] · "
+        "[[Paints/Wishlist/Index|À acheter]]",
         "",
         "## Peintures de cette teinte",
         "",
-        "| Marque | Nom | Type | Possédée | Vidéos |",
-        "| --- | --- | --- | --- | --- |",
+        "| Marque | Nom | Type | Possédée | À acheter | Vidéos |",
+        "| --- | --- | --- | --- | --- | --- |",
     ]
     for (_b, _n), p in sorted(paints.items()):
         lines.append(table_row([
             p.get("brand") or "—", p.get("name") or "—", type_link(p.get("type")),
-            owned_mark(p.get("brand"), p.get("name")), ", ".join(p["videos"]) or "—",
+            owned_mark(p.get("brand"), p.get("name")),
+            wishlist_mark(p.get("brand"), p.get("name")),
+            ", ".join(p["videos"]) or "—",
         ]))
     lines.append("")
     return "\n".join(lines)
@@ -676,13 +686,15 @@ def render_type_note(typ: str, usages: list[dict[str, Any]]) -> str:
         "",
         "Index régénéré automatiquement à partir des JSON des vidéos.",
         "",
-        "| Swatch | Marque | Nom | Hex | Possédée | Vidéos |",
-        "| --- | --- | --- | --- | --- | --- |",
+        "| Swatch | Marque | Nom | Hex | Possédée | À acheter | Vidéos |",
+        "| --- | --- | --- | --- | --- | --- | --- |",
     ]
     for (_b, _n), p in sorted(paints.items()):
         lines.append(table_row([
             swatch(p.get("hex")), p.get("brand") or "—", p.get("name") or "—", hex_link(p.get("hex")),
-            owned_mark(p.get("brand"), p.get("name")), ", ".join(p["videos"]) or "—",
+            owned_mark(p.get("brand"), p.get("name")),
+            wishlist_mark(p.get("brand"), p.get("name")),
+            ", ".join(p["videos"]) or "—",
         ]))
     lines.append("")
     return "\n".join(lines)
@@ -696,10 +708,12 @@ def render_paints_index(by_hex: dict, by_type: dict) -> str:
         "",
         "← [[Home|Accueil]] · [[Videos/Index|Vidéos]]",
         "",
-        "Régénéré automatiquement depuis `Technical/data/*.json` et `Technical/config/owned_paints.yaml`.",
+        "Régénéré automatiquement depuis `Technical/data/*.json`, `Technical/config/owned_paints.yaml` "
+        "et `Technical/config/wishlist_paints.yaml`.",
         "",
-        "- 🎨 [[Paints/Nuancier|Nuancier circulaire]] (filtres Toutes / Possédées / Vues en vidéo)",
+        "- 🎨 [[Paints/Nuancier|Nuancier circulaire]] (filtres Toutes / Possédées / Vues en vidéo / À acheter)",
         f"- ✅ [[Paints/Owned/Index|Peintures possédées]] ({len(_CTX.owned_items()) if _CTX else 0})",
+        f"- 🛒 [[Paints/Wishlist/Index|Peintures à acheter]] ({len(_CTX.wishlist_items()) if _CTX else 0})",
         "",
         "## Par type",
         "",
@@ -710,7 +724,12 @@ def render_paints_index(by_hex: dict, by_type: dict) -> str:
     for hexv in sorted(by_hex):
         names = {(u.get("brand"), u.get("name")) for u in by_hex[hexv]}
         owned = any(owned_mark(b, n) for b, n in names)
-        lines.append(f"- {hex_link(hexv)} {swatch(hexv)} — {len(names)} peinture(s){' · ✅ possédée' if owned else ''}")
+        wished = any(wishlist_mark(b, n) for b, n in names)
+        extra = "".join([
+            " · ✅ possédée" if owned else "",
+            " · 🛒 à acheter" if wished else "",
+        ])
+        lines.append(f"- {hex_link(hexv)} {swatch(hexv)} — {len(names)} peinture(s){extra}")
     lines.append("")
     return "\n".join(lines)
 
@@ -720,7 +739,7 @@ def write_paint_indexes(docs: list[dict[str, Any]]) -> None:
     PAINTS_TYPE_DIR.mkdir(parents=True, exist_ok=True)
     by_hex, by_type = collect_paint_usage(docs)
     if _CTX is not None:
-        for u in _CTX.owned_usages():
+        for u in list(_CTX.owned_usages()) + list(_CTX.wishlist_usages()):
             if u["hex"]:
                 by_hex[u["hex"]].append(u)
             by_type[u["type"]].append(u)
@@ -904,6 +923,7 @@ def render_home_generated(groups: dict[str, list[dict[str, Any]]]) -> str:
     tests = groups.get(TEST_CHANNEL) or []
     lines = [
         "🎨 [[Paints/Nuancier|Nuancier]] · ✅ [[Paints/Owned/Index|Peintures possédées]] · "
+        "🛒 [[Paints/Wishlist/Index|Peintures à acheter]] · "
         "[[Paints/Index|Peintures]] · [[Videos/Galerie.base|Galerie]]",
         "",
         "## Chaînes YouTube",
@@ -957,6 +977,7 @@ def render_home_generated(groups: dict[str, list[dict[str, Any]]]) -> str:
         "- [[Paints/Index|Peintures]]",
         "- [[Paints/Nuancier|Nuancier circulaire]]",
         "- [[Paints/Owned/Index|Peintures possédées]]",
+        "- [[Paints/Wishlist/Index|Peintures à acheter]]",
         "- [[Technical/README|Mode d'emploi du pipeline]]",
         "",
     ]

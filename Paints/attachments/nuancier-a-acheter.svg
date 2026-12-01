@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 718" width="780" height="718" role="img" aria-label="Nuancier — À acheter (3)">
+<title>Nuancier — À acheter (3)</title>
+<rect x="0" y="0" width="780" height="718" rx="28" fill="#17171c"/>
+<text x="390.0" y="44" fill="#f2f2f2" font-family="-apple-system,'Segoe UI',Roboto,'DejaVu Sans',Arial,sans-serif" font-size="28" font-weight="700" text-anchor="middle">Nuancier — À acheter (3)</text>
+<text x="390.0" y="74" fill="#a8a8b3" font-family="-apple-system,'Segoe UI',Roboto,'DejaVu Sans',Arial,sans-serif" font-size="15" text-anchor="middle">rangé par teinte (sens horaire depuis le rouge) · anneaux : neutres au centre → foncé → moyen → clair</text>
+<circle cx="390.0" cy="388.0" r="282.0" fill="#0f0f13"/>
+<circle cx="390.0" cy="388.0" r="122.0" fill="none" stroke="#1d1d24" stroke-width="96"/>
+<circle cx="390.0" cy="388.0" r="224.0" fill="none" stroke="#1d1d24" stroke-width="96"/>
+<g><title>Kaleido Colorworks Primer Black — #141414</title><path d="M320.85,232.70A170,170 0 0 1 390.00,218.00L390.00,314.00A74,74 0 0 0 359.90,320.40Z" fill="#141414" stroke="#0f0f13" stroke-width="1.4"/><text x="364.63" y="268.67" transform="rotate(78.00 364.63 268.67)" fill="#FFFFFF" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="15.0" font-weight="600" text-anchor="middle" dominant-baseline="central">#141414</text></g>
+<g><title>Kaleido Colorworks Zirconium Black — #1A1C20</title><path d="M390.00,218.00A170,170 0 0 1 459.15,232.70L420.10,320.40A74,74 0 0 0 390.00,314.00Z" fill="#1A1C20" stroke="#0f0f13" stroke-width="1.4"/><text x="415.37" y="268.67" transform="rotate(-78.00 415.37 268.67)" fill="#FFFFFF" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="15.0" font-weight="600" text-anchor="middle" dominant-baseline="central">#1A1C20</text></g>
+<g><title>AK Interactive Radiant Flesh — #FEB254</title><path d="M518.68,148.36A272,272 0 0 1 605.02,221.42L529.13,280.21A176,176 0 0 0 473.26,232.94Z" fill="#FEB254" stroke="#0f0f13" stroke-width="1.4"/><text x="534.69" y="217.00" transform="rotate(-49.77 534.69 217.00)" fill="#111111" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="15.0" font-weight="600" text-anchor="middle" dominant-baseline="central">#FEB254</text></g>
+<text x="390.0" y="382.0" fill="#f2f2f2" font-family="-apple-system,'Segoe UI',Roboto,'DejaVu Sans',Arial,sans-serif" font-size="30" font-weight="700" text-anchor="middle">3</text><text x="390.0" y="408.0" fill="#a8a8b3" font-family="-apple-system,'Segoe UI',Roboto,'DejaVu Sans',Arial,sans-serif" font-size="14" text-anchor="middle">placées</text>
+<text x="390.0" y="696.0" fill="#8a8a96" font-family="-apple-system,'Segoe UI',Roboto,'DejaVu Sans',Arial,sans-serif" font-size="13" text-anchor="middle">Hex approximatifs (référence communautaire)</text>
+</svg>

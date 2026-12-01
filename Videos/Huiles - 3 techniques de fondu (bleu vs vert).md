@@ -120,27 +120,27 @@ Quand modeling, fondus et modulation sont faits, **laisser sécher environ 24 he
 
 ## Peintures (toutes les pièces)
 
-| Swatch | Marque | Nom | Type | Hex | Possédée |
-| --- | --- | --- | --- | --- | --- |
-| <span style="display:inline-block;width:1em;height:1em;background:#006FA8;border:1px solid #555;vertical-align:middle;border-radius:2px;margin-right:.3em;" title="#006FA8"></span>`#006FA8` | Citadel | Thousand Sons Blue | [[Paints/By-Type/Acrylique\|Acrylique]] | [[Paints/By-Hex/006FA8\|#006FA8]] |  |
-| <span style="display:inline-block;width:1em;height:1em;background:#1A6A62;border:1px solid #555;vertical-align:middle;border-radius:2px;margin-right:.3em;" title="#1A6A62"></span>`#1A6A62` | Abteilung 502 | Blue Green | [[Paints/By-Type/Huile\|Huile]] | [[Paints/By-Hex/1A6A62\|#1A6A62]] |  |
-| <span style="display:inline-block;width:1em;height:1em;background:#3AA8A8;border:1px solid #555;vertical-align:middle;border-radius:2px;margin-right:.3em;" title="#3AA8A8"></span>`#3AA8A8` | Abteilung 502 | Turquoise Light | [[Paints/By-Type/Huile\|Huile]] | [[Paints/By-Hex/3AA8A8\|#3AA8A8]] |  |
-| <span style="display:inline-block;width:1em;height:1em;background:#8A2018;border:1px solid #555;vertical-align:middle;border-radius:2px;margin-right:.3em;" title="#8A2018"></span>`#8A2018` | — | Rouge (non nommé) | [[Paints/By-Type/Huile\|Huile]] | [[Paints/By-Hex/8A2018\|#8A2018]] |  |
-| <span style="display:inline-block;width:1em;height:1em;background:#B85A28;border:1px solid #555;vertical-align:middle;border-radius:2px;margin-right:.3em;" title="#B85A28"></span>`#B85A28` | Abteilung 502 | Light Rust | [[Paints/By-Type/Huile\|Huile]] | [[Paints/By-Hex/B85A28\|#B85A28]] |  |
-| — | Abteilung 502 | Mélange sombre et froid (deux teintes non nommées) | [[Paints/By-Type/Huile\|Huile]] | — |  |
-| <span style="display:inline-block;width:1em;height:1em;background:#4A2018;border:1px solid #555;vertical-align:middle;border-radius:2px;margin-right:.3em;" title="#4A2018"></span>`#4A2018` | Vallejo Model Color | Hull Red | [[Paints/By-Type/Acrylique\|Acrylique]] | [[Paints/By-Hex/4A2018\|#4A2018]] |  |
-| — | — | Chipping medium | [[Paints/By-Type/Medium\|Medium / Diluant]] | — |  |
-| <span style="display:inline-block;width:1em;height:1em;background:#3A6A38;border:1px solid #555;vertical-align:middle;border-radius:2px;margin-right:.3em;" title="#3A6A38"></span>`#3A6A38` | — | Vert (non nommé) | [[Paints/By-Type/Acrylique\|Acrylique]] | [[Paints/By-Hex/3A6A38\|#3A6A38]] |  |
-| <span style="display:inline-block;width:1em;height:1em;background:#2A5A30;border:1px solid #555;vertical-align:middle;border-radius:2px;margin-right:.3em;" title="#2A5A30"></span>`#2A5A30` | Abteilung 502 | Vert (couche de fondu / modulation) | [[Paints/By-Type/Huile\|Huile]] | [[Paints/By-Hex/2A5A30\|#2A5A30]] |  |
-| <span style="display:inline-block;width:1em;height:1em;background:#8A9A70;border:1px solid #555;vertical-align:middle;border-radius:2px;margin-right:.3em;" title="#8A9A70"></span>`#8A9A70` | Abteilung 502 | Vert éclairci (fort contenu de blanc / gris) | [[Paints/By-Type/Huile\|Huile]] | [[Paints/By-Hex/8A9A70\|#8A9A70]] |  |
-| <span style="display:inline-block;width:1em;height:1em;background:#2A4A8A;border:1px solid #555;vertical-align:middle;border-radius:2px;margin-right:.3em;" title="#2A4A8A"></span>`#2A4A8A` | Abteilung 502 | Filtre bleu (très léger) | [[Paints/By-Type/Huile\|Huile]] | [[Paints/By-Hex/2A4A8A\|#2A4A8A]] |  |
-| <span style="display:inline-block;width:1em;height:1em;background:#B85A28;border:1px solid #555;vertical-align:middle;border-radius:2px;margin-right:.3em;" title="#B85A28"></span>`#B85A28` | Abteilung 502 | Rust (teintes rouille) | [[Paints/By-Type/Huile\|Huile]] | [[Paints/By-Hex/B85A28\|#B85A28]] |  |
-| <span style="display:inline-block;width:1em;height:1em;background:#8A3A18;border:1px solid #555;vertical-align:middle;border-radius:2px;margin-right:.3em;" title="#8A3A18"></span>`#8A3A18` | — | Rouille / couches secondaires (émail) | [[Paints/By-Type/Email\|Émail / Enamel]] | [[Paints/By-Hex/8A3A18\|#8A3A18]] |  |
-| <span style="display:inline-block;width:1em;height:1em;background:#F5F5F5;border:1px solid #555;vertical-align:middle;border-radius:2px;margin-right:.3em;" title="#F5F5F5"></span>`#F5F5F5` | — | Blanc (sous-couche / base) | [[Paints/By-Type/Acrylique\|Acrylique]] | [[Paints/By-Hex/F5F5F5\|#F5F5F5]] |  |
-| <span style="display:inline-block;width:1em;height:1em;background:#D8D0C4;border:1px solid #555;vertical-align:middle;border-radius:2px;margin-right:.3em;" title="#D8D0C4"></span>`#D8D0C4` | Abteilung 502 | Blancs, gris clairs et teintes poussiéreuses | [[Paints/By-Type/Huile\|Huile]] | [[Paints/By-Hex/D8D0C4\|#D8D0C4]] |  |
-| <span style="display:inline-block;width:1em;height:1em;background:#A07840;border:1px solid #555;vertical-align:middle;border-radius:2px;margin-right:.3em;" title="#A07840"></span>`#A07840` | Abteilung 502 | Light Brown (dust color) | [[Paints/By-Type/Huile\|Huile]] | [[Paints/By-Hex/A07840\|#A07840]] |  |
-| <span style="display:inline-block;width:1em;height:1em;background:#E8E8E8;border:1px solid #555;vertical-align:middle;border-radius:2px;margin-right:.3em;" title="#E8E8E8"></span>`#E8E8E8` | — | Acrylic ultra matte varnish | [[Paints/By-Type/Vernis\|Vernis]] | [[Paints/By-Hex/E8E8E8\|#E8E8E8]] |  |
-| — | — | Mineral spirits (white spirit) | [[Paints/By-Type/Medium\|Medium / Diluant]] | — |  |
+| Swatch | Marque | Nom | Type | Hex | Possédée | À acheter |
+| --- | --- | --- | --- | --- | --- | --- |
+| <span style="display:inline-block;width:1em;height:1em;background:#006FA8;border:1px solid #555;vertical-align:middle;border-radius:2px;margin-right:.3em;" title="#006FA8"></span>`#006FA8` | Citadel | Thousand Sons Blue | [[Paints/By-Type/Acrylique\|Acrylique]] | [[Paints/By-Hex/006FA8\|#006FA8]] |  |  |
+| <span style="display:inline-block;width:1em;height:1em;background:#1A6A62;border:1px solid #555;vertical-align:middle;border-radius:2px;margin-right:.3em;" title="#1A6A62"></span>`#1A6A62` | Abteilung 502 | Blue Green | [[Paints/By-Type/Huile\|Huile]] | [[Paints/By-Hex/1A6A62\|#1A6A62]] |  |  |
+| <span style="display:inline-block;width:1em;height:1em;background:#3AA8A8;border:1px solid #555;vertical-align:middle;border-radius:2px;margin-right:.3em;" title="#3AA8A8"></span>`#3AA8A8` | Abteilung 502 | Turquoise Light | [[Paints/By-Type/Huile\|Huile]] | [[Paints/By-Hex/3AA8A8\|#3AA8A8]] |  |  |
+| <span style="display:inline-block;width:1em;height:1em;background:#8A2018;border:1px solid #555;vertical-align:middle;border-radius:2px;margin-right:.3em;" title="#8A2018"></span>`#8A2018` | — | Rouge (non nommé) | [[Paints/By-Type/Huile\|Huile]] | [[Paints/By-Hex/8A2018\|#8A2018]] |  |  |
+| <span style="display:inline-block;width:1em;height:1em;background:#B85A28;border:1px solid #555;vertical-align:middle;border-radius:2px;margin-right:.3em;" title="#B85A28"></span>`#B85A28` | Abteilung 502 | Light Rust | [[Paints/By-Type/Huile\|Huile]] | [[Paints/By-Hex/B85A28\|#B85A28]] |  |  |
+| — | Abteilung 502 | Mélange sombre et froid (deux teintes non nommées) | [[Paints/By-Type/Huile\|Huile]] | — |  |  |
+| <span style="display:inline-block;width:1em;height:1em;background:#4A2018;border:1px solid #555;vertical-align:middle;border-radius:2px;margin-right:.3em;" title="#4A2018"></span>`#4A2018` | Vallejo Model Color | Hull Red | [[Paints/By-Type/Acrylique\|Acrylique]] | [[Paints/By-Hex/4A2018\|#4A2018]] |  |  |
+| — | — | Chipping medium | [[Paints/By-Type/Medium\|Medium / Diluant]] | — |  |  |
+| <span style="display:inline-block;width:1em;height:1em;background:#3A6A38;border:1px solid #555;vertical-align:middle;border-radius:2px;margin-right:.3em;" title="#3A6A38"></span>`#3A6A38` | — | Vert (non nommé) | [[Paints/By-Type/Acrylique\|Acrylique]] | [[Paints/By-Hex/3A6A38\|#3A6A38]] |  |  |
+| <span style="display:inline-block;width:1em;height:1em;background:#2A5A30;border:1px solid #555;vertical-align:middle;border-radius:2px;margin-right:.3em;" title="#2A5A30"></span>`#2A5A30` | Abteilung 502 | Vert (couche de fondu / modulation) | [[Paints/By-Type/Huile\|Huile]] | [[Paints/By-Hex/2A5A30\|#2A5A30]] |  |  |
+| <span style="display:inline-block;width:1em;height:1em;background:#8A9A70;border:1px solid #555;vertical-align:middle;border-radius:2px;margin-right:.3em;" title="#8A9A70"></span>`#8A9A70` | Abteilung 502 | Vert éclairci (fort contenu de blanc / gris) | [[Paints/By-Type/Huile\|Huile]] | [[Paints/By-Hex/8A9A70\|#8A9A70]] |  |  |
+| <span style="display:inline-block;width:1em;height:1em;background:#2A4A8A;border:1px solid #555;vertical-align:middle;border-radius:2px;margin-right:.3em;" title="#2A4A8A"></span>`#2A4A8A` | Abteilung 502 | Filtre bleu (très léger) | [[Paints/By-Type/Huile\|Huile]] | [[Paints/By-Hex/2A4A8A\|#2A4A8A]] |  |  |
+| <span style="display:inline-block;width:1em;height:1em;background:#B85A28;border:1px solid #555;vertical-align:middle;border-radius:2px;margin-right:.3em;" title="#B85A28"></span>`#B85A28` | Abteilung 502 | Rust (teintes rouille) | [[Paints/By-Type/Huile\|Huile]] | [[Paints/By-Hex/B85A28\|#B85A28]] |  |  |
+| <span style="display:inline-block;width:1em;height:1em;background:#8A3A18;border:1px solid #555;vertical-align:middle;border-radius:2px;margin-right:.3em;" title="#8A3A18"></span>`#8A3A18` | — | Rouille / couches secondaires (émail) | [[Paints/By-Type/Email\|Émail / Enamel]] | [[Paints/By-Hex/8A3A18\|#8A3A18]] |  |  |
+| <span style="display:inline-block;width:1em;height:1em;background:#F5F5F5;border:1px solid #555;vertical-align:middle;border-radius:2px;margin-right:.3em;" title="#F5F5F5"></span>`#F5F5F5` | — | Blanc (sous-couche / base) | [[Paints/By-Type/Acrylique\|Acrylique]] | [[Paints/By-Hex/F5F5F5\|#F5F5F5]] |  |  |
+| <span style="display:inline-block;width:1em;height:1em;background:#D8D0C4;border:1px solid #555;vertical-align:middle;border-radius:2px;margin-right:.3em;" title="#D8D0C4"></span>`#D8D0C4` | Abteilung 502 | Blancs, gris clairs et teintes poussiéreuses | [[Paints/By-Type/Huile\|Huile]] | [[Paints/By-Hex/D8D0C4\|#D8D0C4]] |  |  |
+| <span style="display:inline-block;width:1em;height:1em;background:#A07840;border:1px solid #555;vertical-align:middle;border-radius:2px;margin-right:.3em;" title="#A07840"></span>`#A07840` | Abteilung 502 | Light Brown (dust color) | [[Paints/By-Type/Huile\|Huile]] | [[Paints/By-Hex/A07840\|#A07840]] |  |  |
+| <span style="display:inline-block;width:1em;height:1em;background:#E8E8E8;border:1px solid #555;vertical-align:middle;border-radius:2px;margin-right:.3em;" title="#E8E8E8"></span>`#E8E8E8` | — | Acrylic ultra matte varnish | [[Paints/By-Type/Vernis\|Vernis]] | [[Paints/By-Hex/E8E8E8\|#E8E8E8]] |  |  |
+| — | — | Mineral spirits (white spirit) | [[Paints/By-Type/Medium\|Medium / Diluant]] | — |  |  |
 
 ## Pièce bleue
 
@@ -148,13 +148,13 @@ Armure basée en **Thousand Sons Blue** (Citadel, acrylique). La couche de fondu
 
 ### Peintures utilisées
 
-| Swatch | Marque | Nom | Type | Hex | Possédée |
-| --- | --- | --- | --- | --- | --- |
-| <span style="display:inline-block;width:1em;height:1em;background:#006FA8;border:1px solid #555;vertical-align:middle;border-radius:2px;margin-right:.3em;" title="#006FA8"></span>`#006FA8` | Citadel | Thousand Sons Blue | [[Paints/By-Type/Acrylique\|Acrylique]] | [[Paints/By-Hex/006FA8\|#006FA8]] |  |
-| <span style="display:inline-block;width:1em;height:1em;background:#1A6A62;border:1px solid #555;vertical-align:middle;border-radius:2px;margin-right:.3em;" title="#1A6A62"></span>`#1A6A62` | Abteilung 502 | Blue Green | [[Paints/By-Type/Huile\|Huile]] | [[Paints/By-Hex/1A6A62\|#1A6A62]] |  |
-| <span style="display:inline-block;width:1em;height:1em;background:#3AA8A8;border:1px solid #555;vertical-align:middle;border-radius:2px;margin-right:.3em;" title="#3AA8A8"></span>`#3AA8A8` | Abteilung 502 | Turquoise Light | [[Paints/By-Type/Huile\|Huile]] | [[Paints/By-Hex/3AA8A8\|#3AA8A8]] |  |
-| <span style="display:inline-block;width:1em;height:1em;background:#8A2018;border:1px solid #555;vertical-align:middle;border-radius:2px;margin-right:.3em;" title="#8A2018"></span>`#8A2018` | — | Rouge (non nommé) | [[Paints/By-Type/Huile\|Huile]] | [[Paints/By-Hex/8A2018\|#8A2018]] |  |
-| <span style="display:inline-block;width:1em;height:1em;background:#B85A28;border:1px solid #555;vertical-align:middle;border-radius:2px;margin-right:.3em;" title="#B85A28"></span>`#B85A28` | Abteilung 502 | Light Rust | [[Paints/By-Type/Huile\|Huile]] | [[Paints/By-Hex/B85A28\|#B85A28]] |  |
+| Swatch | Marque | Nom | Type | Hex | Possédée | À acheter |
+| --- | --- | --- | --- | --- | --- | --- |
+| <span style="display:inline-block;width:1em;height:1em;background:#006FA8;border:1px solid #555;vertical-align:middle;border-radius:2px;margin-right:.3em;" title="#006FA8"></span>`#006FA8` | Citadel | Thousand Sons Blue | [[Paints/By-Type/Acrylique\|Acrylique]] | [[Paints/By-Hex/006FA8\|#006FA8]] |  |  |
+| <span style="display:inline-block;width:1em;height:1em;background:#1A6A62;border:1px solid #555;vertical-align:middle;border-radius:2px;margin-right:.3em;" title="#1A6A62"></span>`#1A6A62` | Abteilung 502 | Blue Green | [[Paints/By-Type/Huile\|Huile]] | [[Paints/By-Hex/1A6A62\|#1A6A62]] |  |  |
+| <span style="display:inline-block;width:1em;height:1em;background:#3AA8A8;border:1px solid #555;vertical-align:middle;border-radius:2px;margin-right:.3em;" title="#3AA8A8"></span>`#3AA8A8` | Abteilung 502 | Turquoise Light | [[Paints/By-Type/Huile\|Huile]] | [[Paints/By-Hex/3AA8A8\|#3AA8A8]] |  |  |
+| <span style="display:inline-block;width:1em;height:1em;background:#8A2018;border:1px solid #555;vertical-align:middle;border-radius:2px;margin-right:.3em;" title="#8A2018"></span>`#8A2018` | — | Rouge (non nommé) | [[Paints/By-Type/Huile\|Huile]] | [[Paints/By-Hex/8A2018\|#8A2018]] |  |  |
+| <span style="display:inline-block;width:1em;height:1em;background:#B85A28;border:1px solid #555;vertical-align:middle;border-radius:2px;margin-right:.3em;" title="#B85A28"></span>`#B85A28` | Abteilung 502 | Light Rust | [[Paints/By-Type/Huile\|Huile]] | [[Paints/By-Hex/B85A28\|#B85A28]] |  |  |
 
 ### Outils
 
@@ -232,18 +232,18 @@ Seconde pièce d'armure, **même logique de couche de fondu + modeling / modulat
 
 ### Peintures utilisées
 
-| Swatch | Marque | Nom | Type | Hex | Possédée |
-| --- | --- | --- | --- | --- | --- |
-| <span style="display:inline-block;width:1em;height:1em;background:#4A2018;border:1px solid #555;vertical-align:middle;border-radius:2px;margin-right:.3em;" title="#4A2018"></span>`#4A2018` | Vallejo Model Color | Hull Red | [[Paints/By-Type/Acrylique\|Acrylique]] | [[Paints/By-Hex/4A2018\|#4A2018]] |  |
-| — | — | Chipping medium | [[Paints/By-Type/Medium\|Medium / Diluant]] | — |  |
-| <span style="display:inline-block;width:1em;height:1em;background:#3A6A38;border:1px solid #555;vertical-align:middle;border-radius:2px;margin-right:.3em;" title="#3A6A38"></span>`#3A6A38` | — | Vert (non nommé) | [[Paints/By-Type/Acrylique\|Acrylique]] | [[Paints/By-Hex/3A6A38\|#3A6A38]] |  |
-| <span style="display:inline-block;width:1em;height:1em;background:#2A5A30;border:1px solid #555;vertical-align:middle;border-radius:2px;margin-right:.3em;" title="#2A5A30"></span>`#2A5A30` | Abteilung 502 | Vert (couche de fondu / modulation) | [[Paints/By-Type/Huile\|Huile]] | [[Paints/By-Hex/2A5A30\|#2A5A30]] |  |
-| <span style="display:inline-block;width:1em;height:1em;background:#8A9A70;border:1px solid #555;vertical-align:middle;border-radius:2px;margin-right:.3em;" title="#8A9A70"></span>`#8A9A70` | Abteilung 502 | Vert éclairci (fort contenu de blanc / gris) | [[Paints/By-Type/Huile\|Huile]] | [[Paints/By-Hex/8A9A70\|#8A9A70]] |  |
-| <span style="display:inline-block;width:1em;height:1em;background:#2A4A8A;border:1px solid #555;vertical-align:middle;border-radius:2px;margin-right:.3em;" title="#2A4A8A"></span>`#2A4A8A` | Abteilung 502 | Filtre bleu (très léger) | [[Paints/By-Type/Huile\|Huile]] | [[Paints/By-Hex/2A4A8A\|#2A4A8A]] |  |
-| — | Abteilung 502 | Mélange sombre et froid (deux teintes non nommées) | [[Paints/By-Type/Huile\|Huile]] | — |  |
-| <span style="display:inline-block;width:1em;height:1em;background:#B85A28;border:1px solid #555;vertical-align:middle;border-radius:2px;margin-right:.3em;" title="#B85A28"></span>`#B85A28` | Abteilung 502 | Rust (teintes rouille) | [[Paints/By-Type/Huile\|Huile]] | [[Paints/By-Hex/B85A28\|#B85A28]] |  |
-| <span style="display:inline-block;width:1em;height:1em;background:#8A3A18;border:1px solid #555;vertical-align:middle;border-radius:2px;margin-right:.3em;" title="#8A3A18"></span>`#8A3A18` | — | Rouille / couches secondaires (émail) | [[Paints/By-Type/Email\|Émail / Enamel]] | [[Paints/By-Hex/8A3A18\|#8A3A18]] |  |
-| — | — | Mineral spirits (white spirit) | [[Paints/By-Type/Medium\|Medium / Diluant]] | — |  |
+| Swatch | Marque | Nom | Type | Hex | Possédée | À acheter |
+| --- | --- | --- | --- | --- | --- | --- |
+| <span style="display:inline-block;width:1em;height:1em;background:#4A2018;border:1px solid #555;vertical-align:middle;border-radius:2px;margin-right:.3em;" title="#4A2018"></span>`#4A2018` | Vallejo Model Color | Hull Red | [[Paints/By-Type/Acrylique\|Acrylique]] | [[Paints/By-Hex/4A2018\|#4A2018]] |  |  |
+| — | — | Chipping medium | [[Paints/By-Type/Medium\|Medium / Diluant]] | — |  |  |
+| <span style="display:inline-block;width:1em;height:1em;background:#3A6A38;border:1px solid #555;vertical-align:middle;border-radius:2px;margin-right:.3em;" title="#3A6A38"></span>`#3A6A38` | — | Vert (non nommé) | [[Paints/By-Type/Acrylique\|Acrylique]] | [[Paints/By-Hex/3A6A38\|#3A6A38]] |  |  |
+| <span style="display:inline-block;width:1em;height:1em;background:#2A5A30;border:1px solid #555;vertical-align:middle;border-radius:2px;margin-right:.3em;" title="#2A5A30"></span>`#2A5A30` | Abteilung 502 | Vert (couche de fondu / modulation) | [[Paints/By-Type/Huile\|Huile]] | [[Paints/By-Hex/2A5A30\|#2A5A30]] |  |  |
+| <span style="display:inline-block;width:1em;height:1em;background:#8A9A70;border:1px solid #555;vertical-align:middle;border-radius:2px;margin-right:.3em;" title="#8A9A70"></span>`#8A9A70` | Abteilung 502 | Vert éclairci (fort contenu de blanc / gris) | [[Paints/By-Type/Huile\|Huile]] | [[Paints/By-Hex/8A9A70\|#8A9A70]] |  |  |
+| <span style="display:inline-block;width:1em;height:1em;background:#2A4A8A;border:1px solid #555;vertical-align:middle;border-radius:2px;margin-right:.3em;" title="#2A4A8A"></span>`#2A4A8A` | Abteilung 502 | Filtre bleu (très léger) | [[Paints/By-Type/Huile\|Huile]] | [[Paints/By-Hex/2A4A8A\|#2A4A8A]] |  |  |
+| — | Abteilung 502 | Mélange sombre et froid (deux teintes non nommées) | [[Paints/By-Type/Huile\|Huile]] | — |  |  |
+| <span style="display:inline-block;width:1em;height:1em;background:#B85A28;border:1px solid #555;vertical-align:middle;border-radius:2px;margin-right:.3em;" title="#B85A28"></span>`#B85A28` | Abteilung 502 | Rust (teintes rouille) | [[Paints/By-Type/Huile\|Huile]] | [[Paints/By-Hex/B85A28\|#B85A28]] |  |  |
+| <span style="display:inline-block;width:1em;height:1em;background:#8A3A18;border:1px solid #555;vertical-align:middle;border-radius:2px;margin-right:.3em;" title="#8A3A18"></span>`#8A3A18` | — | Rouille / couches secondaires (émail) | [[Paints/By-Type/Email\|Émail / Enamel]] | [[Paints/By-Hex/8A3A18\|#8A3A18]] |  |  |
+| — | — | Mineral spirits (white spirit) | [[Paints/By-Type/Medium\|Medium / Diluant]] | — |  |  |
 
 ### Outils
 
@@ -326,11 +326,11 @@ Troisième démonstration du **même** principe de couche de fondu, sur un modè
 
 ### Peintures utilisées
 
-| Swatch | Marque | Nom | Type | Hex | Possédée |
-| --- | --- | --- | --- | --- | --- |
-| <span style="display:inline-block;width:1em;height:1em;background:#F5F5F5;border:1px solid #555;vertical-align:middle;border-radius:2px;margin-right:.3em;" title="#F5F5F5"></span>`#F5F5F5` | — | Blanc (sous-couche / base) | [[Paints/By-Type/Acrylique\|Acrylique]] | [[Paints/By-Hex/F5F5F5\|#F5F5F5]] |  |
-| <span style="display:inline-block;width:1em;height:1em;background:#D8D0C4;border:1px solid #555;vertical-align:middle;border-radius:2px;margin-right:.3em;" title="#D8D0C4"></span>`#D8D0C4` | Abteilung 502 | Blancs, gris clairs et teintes poussiéreuses | [[Paints/By-Type/Huile\|Huile]] | [[Paints/By-Hex/D8D0C4\|#D8D0C4]] |  |
-| <span style="display:inline-block;width:1em;height:1em;background:#A07840;border:1px solid #555;vertical-align:middle;border-radius:2px;margin-right:.3em;" title="#A07840"></span>`#A07840` | Abteilung 502 | Light Brown (dust color) | [[Paints/By-Type/Huile\|Huile]] | [[Paints/By-Hex/A07840\|#A07840]] |  |
+| Swatch | Marque | Nom | Type | Hex | Possédée | À acheter |
+| --- | --- | --- | --- | --- | --- | --- |
+| <span style="display:inline-block;width:1em;height:1em;background:#F5F5F5;border:1px solid #555;vertical-align:middle;border-radius:2px;margin-right:.3em;" title="#F5F5F5"></span>`#F5F5F5` | — | Blanc (sous-couche / base) | [[Paints/By-Type/Acrylique\|Acrylique]] | [[Paints/By-Hex/F5F5F5\|#F5F5F5]] |  |  |
+| <span style="display:inline-block;width:1em;height:1em;background:#D8D0C4;border:1px solid #555;vertical-align:middle;border-radius:2px;margin-right:.3em;" title="#D8D0C4"></span>`#D8D0C4` | Abteilung 502 | Blancs, gris clairs et teintes poussiéreuses | [[Paints/By-Type/Huile\|Huile]] | [[Paints/By-Hex/D8D0C4\|#D8D0C4]] |  |  |
+| <span style="display:inline-block;width:1em;height:1em;background:#A07840;border:1px solid #555;vertical-align:middle;border-radius:2px;margin-right:.3em;" title="#A07840"></span>`#A07840` | Abteilung 502 | Light Brown (dust color) | [[Paints/By-Type/Huile\|Huile]] | [[Paints/By-Hex/A07840\|#A07840]] |  |  |
 
 ### Outils
 
