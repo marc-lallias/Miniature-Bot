@@ -1,0 +1,629 @@
+{
+  "video_id": "YVKz5Kw6Irs",
+  "title": "The EASIEST PLASMA EFFECT. Just THREE steps - Zero Skill 01",
+  "channel": "JuanHidalgo Miniatures",
+  "url": "https://www.youtube.com/watch?v=YVKz5Kw6Irs",
+  "date_added": "2026-12-02",
+  "status": "ok",
+  "transcript_status": "ok",
+  "status_reason": "Sous-titres YouTube toujours bloqués depuis l'IP du coffre (IpBlocked/RequestBlocked) ; transcription collée par Marc et relue intégralement.",
+  "language": "en",
+  "is_generated": null,
+  "thumbnail_url": "https://img.youtube.com/vi/YVKz5Kw6Irs/maxresdefault.jpg",
+  "thumbnail_local": "Videos/attachments/YVKz5Kw6Irs.jpg",
+  "transcript_file": "Technical/transcripts/YVKz5Kw6Irs.txt",
+  "extraction_source": "manual",
+  "manual_edits": true,
+  "short_title": "Plasma en 3 étapes sans aéro (Zero Skill)",
+  "summary": "Juan Hidalgo (JuanHidalgo Miniatures) montre un effet plasma « zero skill » en trois gestes, sans aérographe : brossage à sec de Temple Guard Blue sur une base Baharroth Blue (OSL optionnel et très léger sur le véhicule), puis Sotek Green uniquement sur le haut des bobines, et un lavis d'Oilbrusher White AMMO en bas des spires, lissé au diluant. Une touche optionnelle d'Ulthuan Grey sur les angles vifs. Pensé pour peindre tout un bataillon.",
+  "overview": "Juan Hidalgo (chaîne **JuanHidalgo Miniatures**) ouvre sa série **Zero Skill** avec un effet plasma en **trois étapes**, volontairement sans aérographe et « without any skill whatsoever ». La démo se fait sur un **gros modèle** (arme de véhicule), mais la même méthode vaut pour l'infanterie.\n\nLes bobines sont **déjà basées** en **Baharroth Blue** (Citadel ; le sous-titre auto dit « baharov blue »). Ensuite :\n\n1. **Brossage à sec** au **Temple Guard Blue** (ASR : « temper card blue ») sur les bobines, avec un pinceau à sec rond et souple (il recommande les *Model Drybrush* de **Rosemary & Co**). C'est aussi le moment d'un **OSL très subtil** sur les arêtes et le véhicule, plus léger quand la surface est loin de la lueur.\n2. **Deuxième brossage à sec**, avec un tout petit pinceau, au **Sotek Green** (ASR répété : « salty / salted green » — aucune peinture officielle de ce nom ; Sotek Green est la correction la plus probable, à confirmer si besoin). On ne couvre **que le haut** des bobines, en laissant du Temple Guard Blue visible en bas, avec autant de passes que nécessaire, chaque passe un peu plus vers le haut, jusqu'à une couverture solide.\n3. **Lavis à l'huile**, pas un lavis acrylique : **Oilbrusher White** d'**AMMO by MIG** (bouteilles pratiques, consistence proche de l'acrylique, « low oil » donc séchage plus rapide que les huiles classiques) coupé d'**une goutte** de diluant inodore AMMO. On dépose le lavis **en bas de la bobine**, avec un pinceau synthétique. Les huiles se corrigent : un peu de diluant efface un débord. On laisse d'abord les diluants s'évaporer (pas un séchage complet), puis on lisse la transition entre le **blanc** et le **Baharroth Blue** avec un pinceau à peine humide de diluant (surtout pas dégoulinant), et on essuie le blanc indésirable sur le dessus des spires.\n\nÉtape **optionnelle** : si la bobine a des **angles vifs**, un tout petit point d'**Ulthuan Grey** (ASR : « a full and gray ») juste dans le coin.\n\nIl renvoie aussi, sans le détailler ici, à une autre vidéo (coin supérieur droit) pour un **OSL rouge**. L'intérêt de la méthode : elle est assez simple pour une **armée entière** — le temps de finir la série, les premières pièces sont déjà sèches.",
+  "chapters": [
+    {
+      "time": "00:04",
+      "title": "Intro — promesse d'un plasma « zero skill » en trois étapes"
+    },
+    {
+      "time": "00:58",
+      "title": "Brossage à sec Temple Guard Blue + OSL optionnel"
+    },
+    {
+      "time": "02:21",
+      "title": "Deuxième brossage à sec (Sotek Green) sur le haut des bobines"
+    },
+    {
+      "time": "03:23",
+      "title": "Lavis d'huile (Oilbrusher White AMMO + diluant)"
+    },
+    {
+      "time": "04:52",
+      "title": "Lisser la transition au pinceau à peine humide de diluant"
+    },
+    {
+      "time": "05:37",
+      "title": "Étape optionnelle : point d'Ulthuan Grey sur les angles vifs"
+    },
+    {
+      "time": "05:53",
+      "title": "Outro et appels Patreon / membres"
+    }
+  ],
+  "paints": [
+    {
+      "brand": "Citadel",
+      "type": "Acrylique",
+      "name": "Baharroth Blue",
+      "code": "22-76",
+      "hex": "#54BDCA",
+      "mention_context": "Dit « baharov blue » (1:31) comme sous-couche déjà en place sur les bobines, et « the barrel of blue » (5:10) pour la transition avec le blanc. ASR pour Baharroth Blue (Citadel Layer 22-76). Hex approximatif (communautaire / citadelcolour)."
+    },
+    {
+      "brand": "Citadel",
+      "type": "Acrylique",
+      "name": "Temple Guard Blue",
+      "code": null,
+      "hex": "#239489",
+      "mention_context": "Dit « temper card blue » (1:38) puis « The Temper cup Loop » (2:51). ASR pour Temple Guard Blue (Citadel Layer). Premier brossage à sec, sur toute la bobine, en laissant ensuite un peu de cette teinte visible en bas. Hex approximatif (communautaire / citadelcolour)."
+    },
+    {
+      "brand": "Citadel",
+      "type": "Acrylique",
+      "name": "Sotek Green",
+      "code": null,
+      "hex": "#0B6371",
+      "mention_context": "Dit « salty green » / « salted green » à trois reprises (2:21, 2:44, 2:59). Aucune peinture officielle « Salted Green » n'existe ; correction la plus probable : Citadel Sotek Green, souvent associée à Temple Guard Blue et Baharroth Blue dans les recettes de plasma. Incertitude résiduelle (l'ASR est régulier). Hex approximatif (communautaire / citadelcolour)."
+    },
+    {
+      "brand": "AMMO by MIG",
+      "type": "Huile",
+      "name": "Oilbrusher White",
+      "code": "A.MIG-3501",
+      "hex": "#F5F5F5",
+      "mention_context": "Il présente les « oil brushes from ammo milk » (3:30, ASR pour AMMO by MIG Oilbrushers) et applique « this oil paint » en lavis en bas de la bobine. La couleur n'est pas nommée dans le sous-titre, mais il parle ensuite de la transition « between the White and the barrel of blue » (5:10) et de « some white … on top of the coils » à essuyer (5:17). Confirmé par des commentaires de peintre qui ont suivi cette vidéo (« white oilbrush » / Oilbrusher White). Code fabricant A.MIG-3501. Hex approximatif."
+    },
+    {
+      "brand": "AMMO by MIG",
+      "type": "Medium",
+      "name": "Odourless Thinner",
+      "code": "A.MIG-2019",
+      "hex": null,
+      "mention_context": "Dit « some other less thinner » puis « a drop of animal thinners » (3:53–4:03). ASR pour « odourless thinner » / « AMMO thinners ». SKU précis non dit ; A.MIG-2019 est le diluant inodore courant de la marque, utilisé avec les Oilbrushers. Type Medium, pas de hex."
+    },
+    {
+      "brand": "Citadel",
+      "type": "Acrylique",
+      "name": "Ulthuan Grey",
+      "code": null,
+      "hex": "#C6D3D0",
+      "mention_context": "Étape optionnelle (5:45) : « a small dot with a full and gray just in the very corner » sur les angles vifs. ASR très probable pour Ulthuan Grey (Citadel Layer, gris très clair). Autre lecture possible, moins convaincante. Hex approximatif (déjà dans paints_db.yaml)."
+    }
+  ],
+  "steps": [
+    {
+      "order": 1,
+      "title": "Base déjà en place : Baharroth Blue",
+      "text": "Les bobines de plasma « have been base coated with baharov blue » (1:31). Rien n'est montré pour cette sous-couche dans la vidéo : elle est un prérequis.",
+      "timestamp": "01:31",
+      "timestamp_end": "01:38",
+      "paints": [
+        {
+          "brand": "Citadel",
+          "type": "Acrylique",
+          "name": "Baharroth Blue",
+          "code": "22-76",
+          "hex": "#54BDCA",
+          "mention_context": "Dit « baharov blue » (1:31) comme sous-couche déjà en place sur les bobines, et « the barrel of blue » (5:10) pour la transition avec le blanc. ASR pour Baharroth Blue (Citadel Layer 22-76). Hex approximatif (communautaire / citadelcolour)."
+        }
+      ],
+      "dilution": "Non précisée (base déjà sèche).",
+      "tools": [],
+      "duration": null,
+      "tips": [
+        "La démo commence après cette base : avoir les bobines déjà couvertes en Baharroth Blue."
+      ]
+    },
+    {
+      "order": 2,
+      "title": "Brossage à sec au Temple Guard Blue (et OSL optionnel)",
+      "text": "Premier geste : brossage à sec au Temple Guard Blue sur les bobines, avec un pinceau à sec rond et souple. Contrôler la charge (« that looks about right ») avant de poser. On peut aussi « pick up some of the edge » très prudemment, et, si on veut de l'OSL sur le véhicule, c'est le moment : un frottis très subtil, encore plus léger sur les surfaces éloignées de la lueur.",
+      "timestamp": "01:38",
+      "timestamp_end": "02:19",
+      "paints": [
+        {
+          "brand": "Citadel",
+          "type": "Acrylique",
+          "name": "Temple Guard Blue",
+          "code": null,
+          "hex": "#239489",
+          "mention_context": "Dit « temper card blue » (1:38) puis « The Temper cup Loop » (2:51). ASR pour Temple Guard Blue (Citadel Layer). Premier brossage à sec, sur toute la bobine, en laissant ensuite un peu de cette teinte visible en bas. Hex approximatif (communautaire / citadelcolour)."
+        }
+      ],
+      "dilution": "Peinture relativement sèche sur le pinceau à sec (charge contrôlée à l'œil, sans ratio chiffré).",
+      "tools": [
+        "Pinceau à sec rond et souple (Rosemary & Co Model Drybrush recommandé, ou équivalent)"
+      ],
+      "duration": null,
+      "tips": [
+        "Recommandation d'outils : « soft round dry brushes », en particulier les Model Drybrush de Rosemary & Co ; n'importe quel équivalent convient (1:21–1:31).",
+        "OSL du véhicule : « very subtle because this is quite far away backwards from the glow so we don't have to do a lot » (2:07–2:18)."
+      ]
+    },
+    {
+      "order": 3,
+      "title": "Brossage à sec au Sotek Green, uniquement sur le haut",
+      "text": "On passe à un tout petit pinceau à sec. Le deuxième brossage (Sotek Green / ASR « salted green ») ne couvre pas toute la bobine : seulement le haut, en laissant un peu de Temple Guard Blue visible en bas. Autant de passes que nécessaire pour une couverture solide, chaque passe un peu plus vers le haut.",
+      "timestamp": "02:21",
+      "timestamp_end": "03:16",
+      "paints": [
+        {
+          "brand": "Citadel",
+          "type": "Acrylique",
+          "name": "Sotek Green",
+          "code": null,
+          "hex": "#0B6371",
+          "mention_context": "Dit « salty green » / « salted green » à trois reprises (2:21, 2:44, 2:59). Aucune peinture officielle « Salted Green » n'existe ; correction la plus probable : Citadel Sotek Green, souvent associée à Temple Guard Blue et Baharroth Blue dans les recettes de plasma. Incertitude résiduelle (l'ASR est régulier). Hex approximatif (communautaire / citadelcolour)."
+        },
+        {
+          "brand": "Citadel",
+          "type": "Acrylique",
+          "name": "Temple Guard Blue",
+          "code": null,
+          "hex": "#239489",
+          "mention_context": "Dit « temper card blue » (1:38) puis « The Temper cup Loop » (2:51). ASR pour Temple Guard Blue (Citadel Layer). Premier brossage à sec, sur toute la bobine, en laissant ensuite un peu de cette teinte visible en bas. Hex approximatif (communautaire / citadelcolour)."
+        }
+      ],
+      "dilution": "Brossage à sec, couverture solide par passes successives (pas de ratio).",
+      "tools": [
+        "Tout petit pinceau à sec (« teeny tiny dry brush »)."
+      ],
+      "duration": null,
+      "tips": [
+        "La même méthode fonctionne en infanterie comme sur un gros modèle (2:28–2:36).",
+        "Ne pas tout recouvrir : le Temple Guard Blue doit rester visible en bas des spires (2:51)."
+      ]
+    },
+    {
+      "order": 4,
+      "title": "Lavis d'Oilbrusher White AMMO en bas de la bobine",
+      "text": "Le « truc » qui rend l'effet vraiment bon est un lavis, mais à l'huile : Oilbrusher White AMMO (bouteille avec pinceau intégré, consistence proche de l'acrylique, moins d'huile donc séchage plus rapide) + une goutte de diluant inodore AMMO. Très peu de peinture suffit. On charge un pinceau synthétique (pas les beaux pinceaux) et on pose le lavis en bas de la bobine. Si on en met trop, on corrige au diluant : on a le temps de travailler. Idéal pour une armée.",
+      "timestamp": "03:23",
+      "timestamp_end": "04:52",
+      "paints": [
+        {
+          "brand": "AMMO by MIG",
+          "type": "Huile",
+          "name": "Oilbrusher White",
+          "code": "A.MIG-3501",
+          "hex": "#F5F5F5",
+          "mention_context": "Il présente les « oil brushes from ammo milk » (3:30, ASR pour AMMO by MIG Oilbrushers) et applique « this oil paint » en lavis en bas de la bobine. La couleur n'est pas nommée dans le sous-titre, mais il parle ensuite de la transition « between the White and the barrel of blue » (5:10) et de « some white … on top of the coils » à essuyer (5:17). Confirmé par des commentaires de peintre qui ont suivi cette vidéo (« white oilbrush » / Oilbrusher White). Code fabricant A.MIG-3501. Hex approximatif."
+        },
+        {
+          "brand": "AMMO by MIG",
+          "type": "Medium",
+          "name": "Odourless Thinner",
+          "code": "A.MIG-2019",
+          "hex": null,
+          "mention_context": "Dit « some other less thinner » puis « a drop of animal thinners » (3:53–4:03). ASR pour « odourless thinner » / « AMMO thinners ». SKU précis non dit ; A.MIG-2019 est le diluant inodore courant de la marque, utilisé avec les Oilbrushers. Type Medium, pas de hex."
+        }
+      ],
+      "dilution": "« Just a drop » de diluant AMMO dans un peu d'huile, jusqu'à une consistance de lavis jugée à l'œil (« this looks just about right »). Aucun ratio chiffré.",
+      "tools": [
+        "Oilbrusher AMMO (pinceau intégré pour prélever)",
+        "Pinceau synthétique pour poser le lavis",
+        "Diluant inodore AMMO"
+      ],
+      "duration": "Laisser d'abord les diluants s'évaporer, pas un séchage complet, avant l'étape suivante (4:36–4:44).",
+      "tips": [
+        "Ne pas utiliser ses beaux pinceaux : « I'm not using my nice brushes with this […] using some synthetic ones because this is not nice for your brushes » (4:03–4:11).",
+        "Les débordements sur une arête s'effacent au diluant « as if they were never there » (4:44)."
+      ]
+    },
+    {
+      "order": 5,
+      "title": "Lisser la transition blanc / Baharroth au diluant",
+      "text": "Quand c'est « dry enough », prendre un pinceau juste humide de diluant — très peu, pas dégoulinant — et lisser le léger durcissement de transition entre le blanc et le Baharroth Blue. Le blanc indésirable sur le dessus des bobines s'essuie de la même façon. Pour une armée, le temps d'arriver au bout de la série, les premières pièces sont déjà sèches ; on laisse ensuite sécher complètement.",
+      "timestamp": "04:52",
+      "timestamp_end": "05:35",
+      "paints": [
+        {
+          "brand": "AMMO by MIG",
+          "type": "Huile",
+          "name": "Oilbrusher White",
+          "code": "A.MIG-3501",
+          "hex": "#F5F5F5",
+          "mention_context": "Il présente les « oil brushes from ammo milk » (3:30, ASR pour AMMO by MIG Oilbrushers) et applique « this oil paint » en lavis en bas de la bobine. La couleur n'est pas nommée dans le sous-titre, mais il parle ensuite de la transition « between the White and the barrel of blue » (5:10) et de « some white … on top of the coils » à essuyer (5:17). Confirmé par des commentaires de peintre qui ont suivi cette vidéo (« white oilbrush » / Oilbrusher White). Code fabricant A.MIG-3501. Hex approximatif."
+        },
+        {
+          "brand": "Citadel",
+          "type": "Acrylique",
+          "name": "Baharroth Blue",
+          "code": "22-76",
+          "hex": "#54BDCA",
+          "mention_context": "Dit « baharov blue » (1:31) comme sous-couche déjà en place sur les bobines, et « the barrel of blue » (5:10) pour la transition avec le blanc. ASR pour Baharroth Blue (Citadel Layer 22-76). Hex approximatif (communautaire / citadelcolour)."
+        },
+        {
+          "brand": "AMMO by MIG",
+          "type": "Medium",
+          "name": "Odourless Thinner",
+          "code": "A.MIG-2019",
+          "hex": null,
+          "mention_context": "Dit « some other less thinner » puis « a drop of animal thinners » (3:53–4:03). ASR pour « odourless thinner » / « AMMO thinners ». SKU précis non dit ; A.MIG-2019 est le diluant inodore courant de la marque, utilisé avec les Oilbrushers. Type Medium, pas de hex."
+        }
+      ],
+      "dilution": "Pinceau à peine humide de diluant, jamais « dripping » (4:52–5:01).",
+      "tools": [
+        "Pinceau (synthétique) à peine humide de diluant AMMO."
+      ],
+      "duration": "Séchage complet après le lissage (5:26–5:32).",
+      "tips": [
+        "Le pinceau doit être presque sec de diluant : « look at how very little thinner there is there you don't want this dripping » (4:52–5:01)."
+      ]
+    },
+    {
+      "order": 6,
+      "title": "Optionnel : point d'Ulthuan Grey sur les angles vifs",
+      "text": "Si la bobine a des coins bien tranchants, on peut ajouter « a small dot with a full and gray just in the very corner » (5:37–5:51). Correction ASR : Ulthuan Grey. C'est un plus, pas une des trois étapes de base.",
+      "timestamp": "05:37",
+      "timestamp_end": "05:53",
+      "paints": [
+        {
+          "brand": "Citadel",
+          "type": "Acrylique",
+          "name": "Ulthuan Grey",
+          "code": null,
+          "hex": "#C6D3D0",
+          "mention_context": "Étape optionnelle (5:45) : « a small dot with a full and gray just in the very corner » sur les angles vifs. ASR très probable pour Ulthuan Grey (Citadel Layer, gris très clair). Autre lecture possible, moins convaincante. Hex approximatif (déjà dans paints_db.yaml)."
+        }
+      ],
+      "dilution": "Non précisée (petit point, peinture plutôt opaque).",
+      "tools": [
+        "Pinceau fin (non précisé)."
+      ],
+      "duration": null,
+      "tips": [
+        "Uniquement si la bobine a des « sharp corners » comme sur le modèle de la démo."
+      ]
+    }
+  ],
+  "pieces": [
+    {
+      "id": "plasma-coils",
+      "name": "Bobines de plasma (véhicule)",
+      "name_en": "Plasma coils (vehicle)",
+      "description": "Démo sur l'arme à plasma d'un gros modèle (un véhicule, d'après le cadre et l'OSL « on the vehicle itself »). La même enchaînement s'applique aux armes d'infanterie (2:28). Base Baharroth Blue déjà en place ; Temple Guard Blue en brossage à sec sur toute la bobine (et OSL optionnel, très léger, sur le véhicule) ; Sotek Green sur le haut seulement ; lavis d'Oilbrusher White en bas des spires, lissé au diluant ; point optionnel d'Ulthuan Grey dans les angles vifs.",
+      "paints": [
+        {
+          "brand": "Citadel",
+          "type": "Acrylique",
+          "name": "Baharroth Blue",
+          "code": "22-76",
+          "hex": "#54BDCA",
+          "mention_context": "Dit « baharov blue » (1:31) comme sous-couche déjà en place sur les bobines, et « the barrel of blue » (5:10) pour la transition avec le blanc. ASR pour Baharroth Blue (Citadel Layer 22-76). Hex approximatif (communautaire / citadelcolour)."
+        },
+        {
+          "brand": "Citadel",
+          "type": "Acrylique",
+          "name": "Temple Guard Blue",
+          "code": null,
+          "hex": "#239489",
+          "mention_context": "Dit « temper card blue » (1:38) puis « The Temper cup Loop » (2:51). ASR pour Temple Guard Blue (Citadel Layer). Premier brossage à sec, sur toute la bobine, en laissant ensuite un peu de cette teinte visible en bas. Hex approximatif (communautaire / citadelcolour)."
+        },
+        {
+          "brand": "Citadel",
+          "type": "Acrylique",
+          "name": "Sotek Green",
+          "code": null,
+          "hex": "#0B6371",
+          "mention_context": "Dit « salty green » / « salted green » à trois reprises (2:21, 2:44, 2:59). Aucune peinture officielle « Salted Green » n'existe ; correction la plus probable : Citadel Sotek Green, souvent associée à Temple Guard Blue et Baharroth Blue dans les recettes de plasma. Incertitude résiduelle (l'ASR est régulier). Hex approximatif (communautaire / citadelcolour)."
+        },
+        {
+          "brand": "AMMO by MIG",
+          "type": "Huile",
+          "name": "Oilbrusher White",
+          "code": "A.MIG-3501",
+          "hex": "#F5F5F5",
+          "mention_context": "Il présente les « oil brushes from ammo milk » (3:30, ASR pour AMMO by MIG Oilbrushers) et applique « this oil paint » en lavis en bas de la bobine. La couleur n'est pas nommée dans le sous-titre, mais il parle ensuite de la transition « between the White and the barrel of blue » (5:10) et de « some white … on top of the coils » à essuyer (5:17). Confirmé par des commentaires de peintre qui ont suivi cette vidéo (« white oilbrush » / Oilbrusher White). Code fabricant A.MIG-3501. Hex approximatif."
+        },
+        {
+          "brand": "AMMO by MIG",
+          "type": "Medium",
+          "name": "Odourless Thinner",
+          "code": "A.MIG-2019",
+          "hex": null,
+          "mention_context": "Dit « some other less thinner » puis « a drop of animal thinners » (3:53–4:03). ASR pour « odourless thinner » / « AMMO thinners ». SKU précis non dit ; A.MIG-2019 est le diluant inodore courant de la marque, utilisé avec les Oilbrushers. Type Medium, pas de hex."
+        },
+        {
+          "brand": "Citadel",
+          "type": "Acrylique",
+          "name": "Ulthuan Grey",
+          "code": null,
+          "hex": "#C6D3D0",
+          "mention_context": "Étape optionnelle (5:45) : « a small dot with a full and gray just in the very corner » sur les angles vifs. ASR très probable pour Ulthuan Grey (Citadel Layer, gris très clair). Autre lecture possible, moins convaincante. Hex approximatif (déjà dans paints_db.yaml)."
+        }
+      ],
+      "tools": [
+        "Pinceau à sec rond et souple (Rosemary & Co Model Drybrush ou équivalent)",
+        "Tout petit pinceau à sec pour le Sotek Green",
+        "Pinceaux synthétiques pour le lavis à l'huile et le lissage au diluant",
+        "Oilbrusher AMMO (prélèvement) et diluant inodore AMMO"
+      ],
+      "steps": [
+        {
+          "order": 1,
+          "title": "Base Baharroth Blue (déjà faite)",
+          "text": "Bobines préalablement couvertes en Baharroth Blue.",
+          "timestamp": "01:31",
+          "timestamp_end": "01:38",
+          "paints": [
+            {
+              "brand": "Citadel",
+              "type": "Acrylique",
+              "name": "Baharroth Blue",
+              "code": "22-76",
+              "hex": "#54BDCA",
+              "mention_context": "Dit « baharov blue » (1:31) comme sous-couche déjà en place sur les bobines, et « the barrel of blue » (5:10) pour la transition avec le blanc. ASR pour Baharroth Blue (Citadel Layer 22-76). Hex approximatif (communautaire / citadelcolour)."
+            }
+          ],
+          "dilution": null,
+          "tools": [],
+          "duration": null,
+          "tips": []
+        },
+        {
+          "order": 2,
+          "title": "Brossage à sec Temple Guard Blue sur les bobines",
+          "text": "Premier brossage à sec sur les spires, après avoir contrôlé la charge du pinceau.",
+          "timestamp": "01:38",
+          "timestamp_end": "01:55",
+          "paints": [
+            {
+              "brand": "Citadel",
+              "type": "Acrylique",
+              "name": "Temple Guard Blue",
+              "code": null,
+              "hex": "#239489",
+              "mention_context": "Dit « temper card blue » (1:38) puis « The Temper cup Loop » (2:51). ASR pour Temple Guard Blue (Citadel Layer). Premier brossage à sec, sur toute la bobine, en laissant ensuite un peu de cette teinte visible en bas. Hex approximatif (communautaire / citadelcolour)."
+            }
+          ],
+          "dilution": "Brossage à sec, charge contrôlée à l'œil.",
+          "tools": [
+            "Pinceau à sec rond et souple."
+          ],
+          "duration": null,
+          "tips": []
+        },
+        {
+          "order": 3,
+          "title": "OSL optionnel et très léger sur le véhicule",
+          "text": "Au même Temple Guard Blue, on peut accrocher quelques arêtes et poser un OSL « over style » très subtil sur le véhicule, encore plus discret loin de la source.",
+          "timestamp": "01:55",
+          "timestamp_end": "02:19",
+          "paints": [
+            {
+              "brand": "Citadel",
+              "type": "Acrylique",
+              "name": "Temple Guard Blue",
+              "code": null,
+              "hex": "#239489",
+              "mention_context": "Dit « temper card blue » (1:38) puis « The Temper cup Loop » (2:51). ASR pour Temple Guard Blue (Citadel Layer). Premier brossage à sec, sur toute la bobine, en laissant ensuite un peu de cette teinte visible en bas. Hex approximatif (communautaire / citadelcolour)."
+            }
+          ],
+          "dilution": "Encore plus desséché / plus léger que sur les bobines (effet « very subtle »).",
+          "tools": [
+            "Le même type de pinceau à sec, avec beaucoup de retenue."
+          ],
+          "duration": null,
+          "tips": [
+            "Plus la surface est loin de la lueur, moins on en met (2:15–2:18).",
+            "Un OSL rouge est renvoyé à une autre vidéo (lien en haut à droite, 0:58–1:06), pas traité ici."
+          ]
+        },
+        {
+          "order": 4,
+          "title": "Sotek Green au petit pinceau à sec, haut des bobines seulement",
+          "text": "Couverture solide du haut des spires par passes successives, en montant un peu à chaque passe, sans noyer le Temple Guard Blue du bas.",
+          "timestamp": "02:21",
+          "timestamp_end": "03:16",
+          "paints": [
+            {
+              "brand": "Citadel",
+              "type": "Acrylique",
+              "name": "Sotek Green",
+              "code": null,
+              "hex": "#0B6371",
+              "mention_context": "Dit « salty green » / « salted green » à trois reprises (2:21, 2:44, 2:59). Aucune peinture officielle « Salted Green » n'existe ; correction la plus probable : Citadel Sotek Green, souvent associée à Temple Guard Blue et Baharroth Blue dans les recettes de plasma. Incertitude résiduelle (l'ASR est régulier). Hex approximatif (communautaire / citadelcolour)."
+            }
+          ],
+          "dilution": "Brossage à sec, plusieurs passes jusqu'à couverture solide.",
+          "tools": [
+            "Tout petit pinceau à sec."
+          ],
+          "duration": null,
+          "tips": [
+            "Valable aussi sur les armes d'infanterie (2:28–2:36)."
+          ]
+        },
+        {
+          "order": 5,
+          "title": "Lavis Oilbrusher White en bas des spires, puis lissage",
+          "text": "Lavis (huile blanche AMMO + une goutte de diluant) déposé en bas de la bobine au pinceau synthétique. Après évaporation des diluants, lisser la transition blanc / Baharroth avec un pinceau à peine humide, et essuyer le blanc trop haut sur les spires. Laisser sécher complètement.",
+          "timestamp": "03:23",
+          "timestamp_end": "05:35",
+          "paints": [
+            {
+              "brand": "AMMO by MIG",
+              "type": "Huile",
+              "name": "Oilbrusher White",
+              "code": "A.MIG-3501",
+              "hex": "#F5F5F5",
+              "mention_context": "Il présente les « oil brushes from ammo milk » (3:30, ASR pour AMMO by MIG Oilbrushers) et applique « this oil paint » en lavis en bas de la bobine. La couleur n'est pas nommée dans le sous-titre, mais il parle ensuite de la transition « between the White and the barrel of blue » (5:10) et de « some white … on top of the coils » à essuyer (5:17). Confirmé par des commentaires de peintre qui ont suivi cette vidéo (« white oilbrush » / Oilbrusher White). Code fabricant A.MIG-3501. Hex approximatif."
+            },
+            {
+              "brand": "AMMO by MIG",
+              "type": "Medium",
+              "name": "Odourless Thinner",
+              "code": "A.MIG-2019",
+              "hex": null,
+              "mention_context": "Dit « some other less thinner » puis « a drop of animal thinners » (3:53–4:03). ASR pour « odourless thinner » / « AMMO thinners ». SKU précis non dit ; A.MIG-2019 est le diluant inodore courant de la marque, utilisé avec les Oilbrushers. Type Medium, pas de hex."
+            },
+            {
+              "brand": "Citadel",
+              "type": "Acrylique",
+              "name": "Baharroth Blue",
+              "code": "22-76",
+              "hex": "#54BDCA",
+              "mention_context": "Dit « baharov blue » (1:31) comme sous-couche déjà en place sur les bobines, et « the barrel of blue » (5:10) pour la transition avec le blanc. ASR pour Baharroth Blue (Citadel Layer 22-76). Hex approximatif (communautaire / citadelcolour)."
+            }
+          ],
+          "dilution": "Une goutte de diluant dans un peu d'huile ; puis pinceau presque sec de diluant pour le lissage.",
+          "tools": [
+            "Pinceaux synthétiques",
+            "Diluant AMMO"
+          ],
+          "duration": "Évaporation des diluants avant le lissage, puis séchage complet (4:36–5:32).",
+          "tips": [
+            "Corrigeable tant que c'est de l'huile : diluant et on recommence (4:20–4:28, 4:44).",
+            "Pratique en série : « by the time you end doing this this will already be dry » (5:17–5:26)."
+          ]
+        },
+        {
+          "order": 6,
+          "title": "Point optionnel d'Ulthuan Grey dans les angles vifs",
+          "text": "Si le canon a des coins bien découpés, un minuscule point de gris très clair (Ulthuan Grey) juste dans l'angle.",
+          "timestamp": "05:37",
+          "timestamp_end": "05:53",
+          "paints": [
+            {
+              "brand": "Citadel",
+              "type": "Acrylique",
+              "name": "Ulthuan Grey",
+              "code": null,
+              "hex": "#C6D3D0",
+              "mention_context": "Étape optionnelle (5:45) : « a small dot with a full and gray just in the very corner » sur les angles vifs. ASR très probable pour Ulthuan Grey (Citadel Layer, gris très clair). Autre lecture possible, moins convaincante. Hex approximatif (déjà dans paints_db.yaml)."
+            }
+          ],
+          "dilution": null,
+          "tools": [
+            "Pinceau fin."
+          ],
+          "duration": null,
+          "tips": [
+            "Optionnel, en plus des trois étapes principales."
+          ]
+        }
+      ]
+    }
+  ],
+  "painter_comments": [
+    {
+      "text": "La recette est conçue pour n'exiger « no skill whatsoever » et tenir en trois étapes, « anyone can do ».",
+      "timestamp": "00:33",
+      "piece": null
+    },
+    {
+      "text": "Il renvoie à une autre vidéo (lien en haut à droite) pour un OSL rouge, hors sujet de ce tutoriel.",
+      "timestamp": "00:58",
+      "piece": null
+    },
+    {
+      "text": "Pinceaux recommandés : drybrush ronds et souples, en particulier les Model Drybrush de Rosemary & Co ; n'importe quel équivalent convient.",
+      "timestamp": "01:21",
+      "piece": "plasma-coils"
+    },
+    {
+      "text": "L'OSL sur le véhicule doit rester très subtil : plus la surface est loin de la lueur, moins on en met.",
+      "timestamp": "02:07",
+      "piece": "plasma-coils"
+    },
+    {
+      "text": "La méthode marche aussi bien sur l'infanterie que sur un gros modèle.",
+      "timestamp": "02:28",
+      "piece": "plasma-coils"
+    },
+    {
+      "text": "Les Oilbrushers AMMO sont des huiles « made convenient » : consistance proche de l'acrylique, pinceau intégré, « low oil » donc séchage plus rapide que les huiles classiques.",
+      "timestamp": "03:30",
+      "piece": null
+    },
+    {
+      "text": "Réserver les pinceaux synthétiques au lavis à l'huile : ce n'est pas bon pour les beaux pinceaux.",
+      "timestamp": "04:03",
+      "piece": "plasma-coils"
+    },
+    {
+      "text": "Si on en met trop, on corrige au diluant : « you have plenty of time to work with ». Il présente ça comme la technique idéale pour du plasma d'armée.",
+      "timestamp": "04:20",
+      "piece": "plasma-coils"
+    },
+    {
+      "text": "On ne laisse pas sécher complètement avant le lissage : juste assez pour que les diluants s'évaporent. Les débordements sur une arête s'effacent « as if they were never there ».",
+      "timestamp": "04:36",
+      "piece": "plasma-coils"
+    },
+    {
+      "text": "Pour le lissage, le pinceau doit porter très peu de diluant, surtout pas dégoulinant.",
+      "timestamp": "04:52",
+      "piece": "plasma-coils"
+    },
+    {
+      "text": "En série, le temps de finir le lot, les premières pièces sont déjà sèches.",
+      "timestamp": "05:17",
+      "piece": null
+    },
+    {
+      "text": "« Now you don't have any excuses to get your plasma weapons to the next level. »",
+      "timestamp": "05:53",
+      "piece": null
+    }
+  ],
+  "techniques": [
+    {
+      "slug": "dry-brush",
+      "name": "Dry brush",
+      "name_fr": "Brossage à sec"
+    },
+    {
+      "slug": "osl",
+      "name": "OSL",
+      "name_fr": "OSL"
+    },
+    {
+      "slug": "lavis",
+      "name": "Wash",
+      "name_fr": "Lavis"
+    },
+    {
+      "slug": "edge-highlight",
+      "name": "Edge highlight",
+      "name_fr": "Liseré"
+    }
+  ],
+  "tags": [
+    "plasma",
+    "zero-skill",
+    "juan-hidalgo",
+    "juanhidalgo-miniatures",
+    "sans-aerographe",
+    "brossage-a-sec",
+    "osl",
+    "huile",
+    "oilbrusher",
+    "ammo-mig",
+    "citadel",
+    "baharroth-blue",
+    "temple-guard-blue",
+    "sotek-green",
+    "ulthuan-grey",
+    "lavis",
+    "tutoriel",
+    "armee"
+  ],
+  "tools": [
+    "Pinceaux à sec ronds et souples (Rosemary & Co Model Drybrush recommandés, ou équivalent)",
+    "Tout petit pinceau à sec pour le deuxième passage",
+    "Pinceaux synthétiques (lavis à l'huile et lissage au diluant)",
+    "Oilbrushers AMMO by MIG (bouteille avec pinceau intégré)",
+    "Diluant inodore AMMO by MIG (une goutte pour le lavis, puis pinceau à peine humide pour lisser)",
+    "Pinceau fin pour le point optionnel d'Ulthuan Grey"
+  ],
+  "notes": "Fiche remplie à la main d'après la transcription fournie par Marc (`Technical/transcripts/YVKz5Kw6Irs.txt`). Les sous-titres sont des auto-captions : les noms de peintures ont été corrigés quand le catalogue le permettait (baharov blue → Baharroth Blue ; temper card blue / Temper cup Loop → Temple Guard Blue ; animal / other less thinner → Odourless Thinner AMMO ; ammo milk → AMMO by MIG ; a full and gray → Ulthuan Grey). « salty / salted green » n'existe pas au catalogue : correction la plus probable Citadel Sotek Green, avec une incertitude résiduelle signalée dans le contexte. La couleur exacte de l'Oilbrusher n'est pas nommée à l'écran dans le transcript ; le blanc est déduit de « the White » / « some white on top of the coils » et de retours de peintres qui ont suivi cette vidéo. Les hex sont des approximations communautaires. Aucun ratio de dilution chiffré (seulement « a drop » et « looks about right »). L'OSL rouge annoncé en lien n'est pas traité ici."
+}

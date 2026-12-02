@@ -19,5 +19,5 @@ Object Source Lighting : on peint la lumière comme si elle venait d'une source 
 <!-- BEGIN GENERATED -->
 ## Vidéos qui utilisent cette technique
 
-_Aucune vidéo indexée pour le moment._
+- [[Videos/Plasma en 3 étapes sans aéro (Zero Skill)]]
 <!-- END GENERATED -->

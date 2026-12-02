@@ -1891,3 +1891,60 @@ paints:
   - kp103
   - primer black matt
   - kp203
+- brand: Citadel
+  name: Baharroth Blue
+  type: Acrylique
+  range: Layer
+  hex: 54BDCA
+  hex_approximate: true
+  code: 22-76
+  aliases:
+  - baharov blue
+  - baharoth blue
+  - baharroth
+- brand: Citadel
+  name: Temple Guard Blue
+  type: Acrylique
+  range: Layer
+  hex: 239489
+  hex_approximate: true
+  code: null
+  aliases:
+  - temper card blue
+  - temper cup blue
+  - temple guard
+- brand: Citadel
+  name: Sotek Green
+  type: Acrylique
+  range: Layer
+  hex: 0B6371
+  hex_approximate: true
+  code: null
+  aliases:
+  - salty green
+  - salted green
+  - sotek
+- brand: AMMO by MIG
+  name: Oilbrusher White
+  type: Huile
+  range: Oilbrusher
+  hex: F5F5F5
+  hex_approximate: true
+  code: A.MIG-3501
+  aliases:
+  - oilbrusher white
+  - ammo oilbrusher white
+  - oil brush white
+  - oilbrusher
+- brand: AMMO by MIG
+  name: Odourless Thinner
+  type: Medium
+  range: Auxiliary
+  hex: null
+  hex_approximate: true
+  code: A.MIG-2019
+  aliases:
+  - odorless thinner
+  - ammo thinner
+  - animal thinners
+  - other less thinner

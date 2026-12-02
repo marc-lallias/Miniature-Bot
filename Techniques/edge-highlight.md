@@ -24,5 +24,5 @@ Ligne claire tracée sur les arêtes pour faire lire les volumes, typique des fi
 <!-- BEGIN GENERATED -->
 ## Vidéos qui utilisent cette technique
 
-_Aucune vidéo indexée pour le moment._
+- [[Videos/Plasma en 3 étapes sans aéro (Zero Skill)]]
 <!-- END GENERATED -->

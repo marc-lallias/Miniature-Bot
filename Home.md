@@ -49,6 +49,17 @@ Henry (Cult of Paint) montre plusieurs façons de peindre l'os, les défenses et
 Vue d'ensemble des huiles Abteilung 502 : couche de fondu inspirée du liquid white de Bob Ross, modeling, modulation et filtrage, démontrés sur une pièce bleue (frottis) et une pièce verte (aérographe), avant vernis.
 
 
+### [[Channels/JuanHidalgo Miniatures]]
+
+1 tutoriel indexé.
+
+#### [[Videos/Plasma en 3 étapes sans aéro (Zero Skill)]]
+
+<img src="Videos/attachments/YVKz5Kw6Irs.jpg" alt="Plasma en 3 étapes sans aéro (Zero Skill)" width="320">
+
+Juan Hidalgo (JuanHidalgo Miniatures) montre un effet plasma « zero skill » en trois gestes, sans aérographe : brossage à sec de Temple Guard Blue sur une base Baharroth Blue (OSL optionnel et très léger sur le véhicule), puis Sotek Green uniquement sur le haut des bobines, et un lavis d'Oilbrusher White AMMO en bas des spires, lissé au diluant. Une touche optionnelle d'Ulthuan Grey sur les angles vifs. Pensé pour peindre tout un bataillon.
+
+
 ## Autres index
 
 - [[Videos/Index|Toutes les vidéos]]

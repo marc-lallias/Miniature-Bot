@@ -26,5 +26,6 @@ Dans [[Videos/Huiles - 3 techniques de fondu (bleu vs vert)]], le « scrubbing o
 <!-- BEGIN GENERATED -->
 ## Vidéos qui utilisent cette technique
 
+- [[Videos/Plasma en 3 étapes sans aéro (Zero Skill)]]
 - [[Videos/Huiles - 3 techniques de fondu (bleu vs vert)]]
 <!-- END GENERATED -->
