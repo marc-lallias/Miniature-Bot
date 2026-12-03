@@ -1,0 +1,2217 @@
+{
+  "video_id": "0O6XU5VwxBQ",
+  "title": "ARMY PAINTING HOUSE MALINAX | Horus Heresy | IMPERIAL KNIGHTS | WARHAMMER 40k |",
+  "channel": "Cult of Paint",
+  "url": "https://www.youtube.com/watch?v=0O6XU5VwxBQ",
+  "date_added": "2026-12-03",
+  "status": "ok",
+  "transcript_status": "ok",
+  "status_reason": "Sous-titres YouTube bloqués depuis l'IP du coffre (RequestBlocked) ; transcription collée par Marc et relue intégralement.",
+  "language": "en",
+  "is_generated": null,
+  "thumbnail_url": "https://img.youtube.com/vi/0O6XU5VwxBQ/maxresdefault.jpg",
+  "thumbnail_local": "Videos/attachments/0O6XU5VwxBQ.jpg",
+  "transcript_file": "Technical/transcripts/0O6XU5VwxBQ.txt",
+  "extraction_source": "manual",
+  "manual_edits": true,
+  "short_title": "Knight Lancer House Malinax en army painting (squelette gras, armure filtrée à l'huile)",
+  "summary": "Henry (Cult of Paint) peint un Knight Lancer House Malinax en army painting : squelette noir et gras (Exhaust Manifold + Black Legion en stippling, Contrasts rouge/vert, lavis AK Winter Streaking Grime essuyé au mineral spirits), panneaux rouges Tamiya + Clear Red, bronze patiné, et armure beige Tamiya filtrée par points d'huile Abteilung 502 puis ombrée à la Sepia. Garnitures noir mat, échappements rouillés, lentilles argent + Clear Red.",
+  "paints": [
+    {
+      "brand": "Citadel",
+      "type": "Acrylique",
+      "name": "Wraithbone",
+      "code": null,
+      "hex": "#DBD1B2",
+      "mention_context": "« Games Workshop wraith bone » (28:11) : liserés « tippy taps » sur les arêtes des garnitures noires et sur la tête. Pot Base (aussi existant en bombe). ASR : « wraith bone »."
+    },
+    {
+      "brand": "Citadel",
+      "type": "Contrast",
+      "name": "Flesh Tearers Red",
+      "code": null,
+      "hex": "#4A0E10",
+      "mention_context": "« Flash terror's red » / « flesh terror's red » (06:40, 12:55) : Contrast rouge coupé 50/50 au diluant aéro, pulvérisé par taches sur le squelette puis sur les panneaux rouges. ASR corrigé : Flesh Tearers Red."
+    },
+    {
+      "brand": "Citadel",
+      "type": "Contrast",
+      "name": "Dark Angels Green",
+      "code": null,
+      "hex": "#00502F",
+      "mention_context": "« a green » (07:27) : Contrast vert pulvérisé comme le rouge, mais environ aux deux tiers. Nom non prononcé ; Dark Angels Green d'après la liste de la description (Marc)."
+    },
+    {
+      "brand": "Citadel",
+      "type": "Acrylique",
+      "name": "Corvus Black",
+      "code": null,
+      "hex": "#171717",
+      "mention_context": "« corvus black » (08:08) : « very very dark turquoise color but quite boring », sur une poignée de tuyaux."
+    },
+    {
+      "brand": "Citadel",
+      "type": "Acrylique",
+      "name": "Khorne Red",
+      "code": null,
+      "hex": "#6B0E0E",
+      "mention_context": "« corn red » (08:16) : rouge « boring » sur une poignée de tuyaux. L'auteur se demande lui-même s'il s'agissait de Mephiston Red ; Khorne Red d'après la liste de la description (Marc)."
+    },
+    {
+      "brand": "Citadel",
+      "type": "Contrast",
+      "name": "Black Legion",
+      "code": null,
+      "hex": "#232324",
+      "mention_context": "« black contrast paint, I think it was black Legion » (05:45) : mélangé à l'Exhaust Manifold pour l'assombrir. Contrast Black Legion."
+    },
+    {
+      "brand": "Vallejo Model Air",
+      "type": "Metallique",
+      "name": "Steel",
+      "code": "71.065",
+      "hex": "#BBBBC7",
+      "mention_context": "« the Leo model air steel » (28:45) : argent très brillant posé en couche pleine sur les lentilles, avant le Clear Red Tamiya. ASR : « Leo » = Vallejo."
+    },
+    {
+      "brand": "Vallejo Metal Color",
+      "type": "Metallique",
+      "name": "Exhaust Manifold",
+      "code": "77.723",
+      "hex": "#7D7D7B",
+      "mention_context": "« one of the Vallejo metal color series metals, I think was exhaust manifold » (05:36) : base métal du squelette, assombrie au Black Legion et posée en stippling."
+    },
+    {
+      "brand": "Vallejo Metal Color",
+      "type": "Metallique",
+      "name": "Dark Aluminium",
+      "code": "77.703",
+      "hex": "#949496",
+      "mention_context": "« dark aluminum, it doesn't matter just a dark silver and a light silver » (29:46) : éponge claire sur le métal du bouclier ionique."
+    },
+    {
+      "brand": "Vallejo Metal Color",
+      "type": "Metallique",
+      "name": "Gunmetal Grey",
+      "code": "77.720",
+      "hex": "#737373",
+      "mention_context": "« gunmetal gray » (29:39) : base sombre du bouclier ionique, avant l'éponge Dark Aluminium."
+    },
+    {
+      "brand": "Vallejo Model Color",
+      "type": "Acrylique",
+      "name": "Black",
+      "code": "70.950",
+      "hex": "#000000",
+      "mention_context": "« just a simple matte black trim » (24:13) : noir mat des garnitures. La marque n'est pas citée ; Vallejo Model Color Black d'après la liste de la description (Marc) — inféré."
+    },
+    {
+      "brand": "Scale75",
+      "type": "Acrylique",
+      "name": "Petroleum Grey",
+      "code": null,
+      "hex": "#554D4B",
+      "mention_context": "Présent dans la liste de la description de la vidéo, mais non prononcé dans la transcription ; usage non localisé (aucune hypothèse avancée)."
+    },
+    {
+      "brand": "Scale75",
+      "type": "Metallique",
+      "name": "Decayed Metal",
+      "code": null,
+      "hex": "#5D4038",
+      "mention_context": "« you can see I've used decayed metal » (14:26) : base bronze vieilli des parties techniques (générateurs de bouclier)."
+    },
+    {
+      "brand": "Scale75",
+      "type": "Metallique",
+      "name": "Thrash Metal",
+      "code": null,
+      "hex": "#544943",
+      "mention_context": "« thrash metal by scale 75 » (15:05) : brossage à sec plus clair sur le bronze ; « rum or brass » (ASR) comme équivalents."
+    },
+    {
+      "brand": "Abteilung 502",
+      "type": "Huile",
+      "name": "Turquoise Lights",
+      "code": "AKABT515",
+      "hex": "#00927B",
+      "mention_context": "« abdomen 502 oil again, this is called turquoise lights » (14:48) : lavis d'huile très chargé sur le bronze pour un effet vert-de-gris. Nom officiel : Turquoise Lights (AKABT515)."
+    },
+    {
+      "brand": "Abteilung 502",
+      "type": "Huile",
+      "name": "Sepia",
+      "code": "AKABT002",
+      "hex": "#1D1612",
+      "mention_context": "« sepia from absolute 502 » (14:41) : huile utilisée tout au long de la vidéo (bronze, creux de l'armure, garnitures noires, lavis général) ; son « oil version of Agrax » (30:21)."
+    },
+    {
+      "brand": "Abteilung 502",
+      "type": "Huile",
+      "name": "Dark Rust",
+      "code": "AKABT070",
+      "hex": "#47261C",
+      "mention_context": "« Panzer Aces dark rusts, one of my absolute favorite browns » (25:24) puis « dark rust » (30:55). Posé en petit chipping ; alternative annoncée : Rhinox Hide. Nom de marque ASR douteux (voir Notes) ; Abteilung 502 Dark Rust d'après la liste de la description (Marc)."
+    },
+    {
+      "brand": "Abteilung 502",
+      "type": "Huile",
+      "name": "Light Rust",
+      "code": "AKABT060",
+      "hex": "#9E3E16",
+      "mention_context": "« a color called light rust » (27:02) : lavis d'huile dans les creux des échappements ; alternative : Burnt Sienna."
+    },
+    {
+      "brand": "Abteilung 502",
+      "type": "Huile",
+      "name": "Ochre",
+      "code": "AKABT610",
+      "hex": "#C27D18",
+      "mention_context": "« the yellow color there so the ocher » (17:01) : point d'huile pour le filtrage de l'armure principale."
+    },
+    {
+      "brand": "Abteilung 502",
+      "type": "Huile",
+      "name": "Buff",
+      "code": "AKABT035",
+      "hex": "#D4BB98",
+      "mention_context": "« and then the buff » (17:01) : point d'huile pour le filtrage."
+    },
+    {
+      "brand": "Abteilung 502",
+      "type": "Huile",
+      "name": "Light Flesh Tone",
+      "code": "AKABT135",
+      "hex": "#FBD5BA",
+      "mention_context": "« and that slightly lighter color as well » (17:08) : troisième couleur de filtrage, nom non prononcé ; Light Flesh Tone d'après la liste de la description (Marc) — inféré."
+    },
+    {
+      "brand": "Tamiya",
+      "type": "Acrylique",
+      "name": "Flat White",
+      "code": "XF-2",
+      "hex": "#F0F0F0",
+      "mention_context": "« Tamiya xf2 » (12:29) : blanc de la préombre blanc-sur-noir des panneaux rouges."
+    },
+    {
+      "brand": "Tamiya",
+      "type": "Acrylique",
+      "name": "Flat Earth",
+      "code": "XF-52",
+      "hex": "#994930",
+      "mention_context": "« Tamiya Flat Earth » (15:46) : base de l'armure beige, posée en couches sur sous-couche noire."
+    },
+    {
+      "brand": "Tamiya",
+      "type": "Acrylique",
+      "name": "Wooden Deck Tan",
+      "code": "XF-78",
+      "hex": "#C8A870",
+      "mention_context": "« wooden dectan » (16:08) : ton plus jaune et plus chaud pour monter l'armure."
+    },
+    {
+      "brand": "Tamiya",
+      "type": "Acrylique",
+      "name": "Clear Red",
+      "code": "X-27",
+      "hex": "#ED1C24",
+      "mention_context": "« Tamiya clear red » (13:33 et 28:53) : vernis rouge translucide, brillant, sur les panneaux rouges puis sur les lentilles. Référence X-27 par déduction (Clear Red Tamiya)."
+    },
+    {
+      "brand": "Tamiya",
+      "type": "Medium",
+      "name": "Acrylic Thinner X-20A",
+      "code": "X-20A",
+      "hex": null,
+      "mention_context": "« Tamiya x20a thinner » (13:41) : diluant dédié pour le Clear Red."
+    },
+    {
+      "brand": "AK Interactive",
+      "type": "Wash",
+      "name": "Fresh Engine Oil",
+      "code": "AK084",
+      "hex": "#413C36",
+      "mention_context": "« Fresh engine oil » (27:34, 30:55) : émail glossy en lavis sur les pistons, puis touches finales."
+    },
+    {
+      "brand": "AK Interactive",
+      "type": "Wash",
+      "name": "Engine Grime",
+      "code": "AK082",
+      "hex": "#413C36",
+      "mention_context": "« engine grease as an oil » (30:55) : ASR vraisemblablement pour Engine Grime (AK082) — voir Notes ; touches de saleté grasse."
+    },
+    {
+      "brand": "AK Interactive",
+      "type": "Wash",
+      "name": "Winter Streaking Grime",
+      "code": "AK014",
+      "hex": "#4B4515",
+      "mention_context": "« winter streak and grime » (09:29) : lavis d'émail verdâtre sur le squelette, essuyé ensuite au mineral spirits. Référence AK014 ; le fabricant le décrit en gris clair, l'auteur le dit vert (voir Notes)."
+    },
+    {
+      "brand": "AMMO by MIG",
+      "type": "Vernis",
+      "name": "Lucky Varnish Matt",
+      "code": "A.MIG-2055",
+      "hex": null,
+      "mention_context": "« ammo by Mig lucky matte varnish » (24:28) : vernis mat (« I didn't go ultra matte ») pour unifier les finitions. Référence A.MIG-2055 déduite."
+    },
+    {
+      "brand": "Citadel",
+      "type": "Acrylique",
+      "name": "Rhinox Hide",
+      "code": null,
+      "hex": "#47291B",
+      "mention_context": "« rhinox hide » (25:32, 26:19) : alternative au Dark Rust pour le chipping ; brun sombre posé en stippling sur les échappements."
+    },
+    {
+      "brand": "Citadel",
+      "type": "Acrylique",
+      "name": "Mournfang Brown",
+      "code": null,
+      "hex": "#5E2F1C",
+      "mention_context": "« more Frank Brown » (26:32) : brun plus clair et plus orangé, passé à l'éponge sur les échappements. ASR probable pour Mournfang Brown — incertain."
+    },
+    {
+      "brand": "Citadel",
+      "type": "Wash",
+      "name": "Agrax Earthshade",
+      "code": null,
+      "hex": "#3B2A1C",
+      "mention_context": "« agric shade » (14:33) : lavis lourd sur le bronze. ASR corrigé : Agrax Earthshade."
+    },
+    {
+      "brand": "Citadel",
+      "type": "Contrast",
+      "name": "Terradon Turquoise",
+      "code": null,
+      "hex": "#1A6A6A",
+      "mention_context": "« pterodon turquoise » (14:33) : « a dot » mélangé au lavis Agrax. ASR corrigé : Terradon Turquoise."
+    },
+    {
+      "brand": null,
+      "type": "Primer",
+      "name": "Sous-couche noire (non nommée)",
+      "code": null,
+      "hex": "#0A0A0A",
+      "mention_context": "« I've sprayed the skeleton black primer » (05:29) ; Flat Earth posé « all over a black prime » (15:46). Marque non dite ; le terme générique « black primer » suffit."
+    },
+    {
+      "brand": null,
+      "type": "Metallique",
+      "name": "Argent très brillant (non nommé)",
+      "code": null,
+      "hex": null,
+      "mention_context": "« a really really bright silver color » sur les pistons (08:41) et argent sur les chaînes de bijoutier (30:39). Nom non dit."
+    },
+    {
+      "brand": null,
+      "type": "Vernis",
+      "name": "Vernis polyuréthane brillant (non nommé)",
+      "code": null,
+      "hex": null,
+      "mention_context": "« polyurethane gloss varnish through the airbrush » (08:49) : marque non dite, vernis « très épais »."
+    },
+    {
+      "brand": null,
+      "type": "Vernis",
+      "name": "Vernis satiné (non nommé)",
+      "code": null,
+      "hex": null,
+      "mention_context": "« a coat of satin varnish » (11:49). Marque non dite."
+    },
+    {
+      "brand": null,
+      "type": "Medium",
+      "name": "White spirit / mineral spirits (non nommé)",
+      "code": null,
+      "hex": null,
+      "mention_context": "Mineral spirits cités à 09:29, 10:56, 17:26, 19:40 : diluant pour essuyer le lavis AK, estomper les points d'huile et plumer le Sepia. Marque non dite."
+    },
+    {
+      "brand": null,
+      "type": "Medium",
+      "name": "Diluant aérographe (non nommé)",
+      "code": null,
+      "hex": null,
+      "mention_context": "« airbrush thinner » (06:46, 13:10) : coupe les Contrast à environ 50/50. Marque non dite."
+    }
+  ],
+  "steps": [
+    {
+      "order": 1,
+      "title": "Montage et repose : jambe levée, languettes coupées",
+      "text": "Le kit plastique Knight Lancer se monte en sous-ensembles très simples (planche de décalques fournie). Henry le repose légèrement : il coupe les petites languettes (hanches, pointe du pied) pour libérer le mouvement, plie genou et cheville et place une jambe levée. L'autre jambe reste presque en pose d'origine, pied à plat : c'est ce qui donne de la stabilité et une pose plus naturelle. Il colle en « pin washing » avec de la colle plastique extra fine Tamiya : la capillarité aspire la colle dans la jonction et fond les deux pièces ensemble sans bavure.",
+      "timestamp": "01:30",
+      "timestamp_end": "04:57",
+      "paints": [],
+      "dilution": null,
+      "tools": [
+        "Pince coupante (languettes)",
+        "Colle plastique extra fine Tamiya (application au pinceau, capillarité)"
+      ],
+      "duration": null,
+      "tips": [
+        "En coupant les languettes, vérifier le dégagement sous les panneaux et la longueur des pistons : un membre très étendu peut demander une tige plastique ou laiton (02:08).",
+        "Garder une jambe presque d'origine, pied à plat, donne plus de liberté à l'autre jambe et plus de stabilité (03:37–03:53).",
+        "Il n'aime pas les chevaliers et Titans en « ninja kick » : il les veut lourds (02:23)."
+      ]
+    },
+    {
+      "order": 2,
+      "title": "Socle : tête de Titan Reaver sous le pied",
+      "text": "Pour le socle, Henry réutilise une pièce de décor avec une tête de Titan plastique, issue du kit du Lord Solar Leontus (ASR : « Leonardas »). Il n'aime pas le modèle mais trouve le socle formidable. Seul regret : la place logique du pied fait regarder la tête vers l'arrière. La finition du socle n'est pas détaillée : il la peint comme dans presque toutes ses vidéos et renvoie à un lien.",
+      "timestamp": "02:41",
+      "timestamp_end": "03:22",
+      "paints": [],
+      "dilution": null,
+      "tools": [],
+      "duration": null,
+      "tips": [
+        "Le socle est peint comme dans les autres vidéos de la chaîne (31:19) ; lien en description / carte."
+      ]
+    },
+    {
+      "order": 3,
+      "title": "Lavis d'huile Sepia sur l'ensemble du modèle",
+      "text": "Une fois les zones sèches, Henry repasse un lavis d'huile Sepia sur la grande majorité du modèle. C'est devenu « ma version à l'huile d'Agrax » : un réflexe de plus en plus personnel. La couleur de saleté doit se retrouver partout sur le modèle : la poussière a la même teinte sur le noir que sur le beige.",
+      "timestamp": "30:06",
+      "timestamp_end": "30:30",
+      "paints": [
+        {
+          "brand": "Abteilung 502",
+          "type": "Huile",
+          "name": "Sepia",
+          "code": "AKABT002",
+          "hex": "#1D1612",
+          "mention_context": "« we've used this sepia oil wash over the vast majority of the model » (30:13) ; « my oil version of Agrax » (30:21)."
+        }
+      ],
+      "dilution": "Huile appliquée en lavis ; solvant non précisé pour ce passage (mineral spirits utilisés sur le reste du modèle).",
+      "tools": [
+        "Pinceau souple"
+      ],
+      "duration": null,
+      "tips": [
+        "Choisir une couleur de saleté et la répéter sur toutes les zones pour unifier l'ensemble (24:54–25:09)."
+      ]
+    },
+    {
+      "order": 4,
+      "title": "Chaînes de bijoutier sur le fanion du bassin",
+      "text": "À la place d'un fanion, Henry fixe quelques maillons de chaîne de bijoutier, puis les peint en argent. S'il veut les rigidifier, il peut y faire couler de la colle cyanoacrylate fluide ; lui les laisse libres de cliqueter.",
+      "timestamp": "30:30",
+      "timestamp_end": "30:48",
+      "paints": [
+        {
+          "brand": null,
+          "type": "Metallique",
+          "name": "Argent très brillant (non nommé)",
+          "code": null,
+          "hex": null,
+          "mention_context": "« a really really bright silver color » sur les pistons (08:41) et argent sur les chaînes de bijoutier (30:39). Nom non dit."
+        }
+      ],
+      "dilution": null,
+      "tools": [
+        "Chaîne de bijoutier",
+        "Colle cyanoacrylate fluide (optionnel)"
+      ],
+      "duration": null,
+      "tips": [
+        "Pour une chaîne figée : un filet de super glue fine suffit (30:39)."
+      ]
+    },
+    {
+      "order": 5,
+      "title": "Touches finales : Fresh Engine Oil, Engine Grime, Dark Rust",
+      "text": "Dernier tour du modèle avec trois produits : l'émail Fresh Engine Oil (glossy), l'Engine Grime et l'huile Dark Rust. Il pose ça par points ici et là sur le squelette ou les garnitures, là où il veut un éclat de couleur, et en lavis sur les pièces mobiles qui doivent paraître constamment graissées (par exemple un élément mobile de la protection ionique).",
+      "timestamp": "30:48",
+      "timestamp_end": "31:27",
+      "paints": [
+        {
+          "brand": "AK Interactive",
+          "type": "Wash",
+          "name": "Fresh Engine Oil",
+          "code": "AK084",
+          "hex": "#413C36",
+          "mention_context": "« I've got the fresh engine oil » (30:55)."
+        },
+        {
+          "brand": "AK Interactive",
+          "type": "Wash",
+          "name": "Engine Grime",
+          "code": "AK082",
+          "hex": "#413C36",
+          "mention_context": "« I've got some engine grease as an oil » (30:55) — ASR probable pour Engine Grime."
+        },
+        {
+          "brand": "Abteilung 502",
+          "type": "Huile",
+          "name": "Dark Rust",
+          "code": "AKABT070",
+          "hex": "#47261C",
+          "mention_context": "« and dark rust » (30:55) : touches de couleur en plus."
+        }
+      ],
+      "dilution": null,
+      "tools": [
+        "Pinceau fin"
+      ],
+      "duration": null,
+      "tips": [
+        "Les pièces en mouvement permanent doivent paraître vraiment grasses (31:12)."
+      ]
+    },
+    {
+      "order": 6,
+      "title": "Décalques : une heure maximum",
+      "text": "La planche de décalques est jolie, mais le film est épais : les faire adhérer bien a demandé plus de travail que prévu. Henry s'impose donc une heure ; à l'échéance il change d'approche et en pose moins que d'habitude pour que le modèle sorte réellement. Il rappelle que c'est l'état d'esprit « army painting » : finir plutôt que de produire une pièce d'étagère.",
+      "timestamp": "33:40",
+      "timestamp_end": "34:27",
+      "paints": [],
+      "dilution": null,
+      "tools": [
+        "Décalques fournis dans le kit"
+      ],
+      "duration": "1 h (limite fixée)",
+      "tips": [
+        "Prévoir plus de temps que prévu pour des décalques à film épais (33:50)."
+      ]
+    }
+  ],
+  "painter_comments": [
+    {
+      "text": "Le projet : peindre un grand modèle sans passer des semaines en niveau vitrine ; choisir quelques points sur lesquels se concentrer, essayer des choses différentes de ses habitudes pour alimenter son carnet de peinture personnel.",
+      "timestamp": "00:49",
+      "piece": null
+    },
+    {
+      "text": "Il n'aime pas le métal très brillant, même un argent « lavé » : il préfère les vieilles machines industrielles ou agricoles, noires et huileuses.",
+      "timestamp": "05:13",
+      "piece": "squelette"
+    },
+    {
+      "text": "Le stippling au gros pinceau est plus long que l'aérographe mais donne une texture que l'aérographe ne donne pas.",
+      "timestamp": "06:01",
+      "piece": "squelette"
+    },
+    {
+      "text": "La graisse unifie tout : seule une poignée de tuyaux est peinte autrement. Il précise qu'on peut aller bien plus loin (bandes de danger), mais que l'objectif est ici de gagner du temps.",
+      "timestamp": "07:53",
+      "piece": "squelette"
+    },
+    {
+      "text": "Le vernis brillant n'est pas là pour protéger : il sert à ce que le lavis AK s'essuie sans forcer sur le modèle.",
+      "timestamp": "09:06",
+      "piece": "squelette"
+    },
+    {
+      "text": "C'est la pression et l'abrasion qui enlèvent la peinture, pas le mineral spirits ni le vernis.",
+      "timestamp": "11:23",
+      "piece": "squelette"
+    },
+    {
+      "text": "En army painting, il limite le nombre de peintures : plus efficace et plus d'harmonie sur le modèle.",
+      "timestamp": "13:02",
+      "piece": null
+    },
+    {
+      "text": "Il n'aime pas l'OSL ni les effets gadget ; choix de goût, pas un jugement.",
+      "timestamp": "14:05",
+      "piece": "bronze"
+    },
+    {
+      "text": "Le filtrage par points d'huile est une technique dont il est un grand fan, efficace sur les petites figurines et les véhicules ; difficile de la rater, et on peut essuyer pour recommencer.",
+      "timestamp": "16:35",
+      "piece": "armure-principale"
+    },
+    {
+      "text": "Le comportement de l'huile varie selon la marque, la chaleur de la pièce et la vitesse de séchage.",
+      "timestamp": "17:57",
+      "piece": "armure-principale"
+    },
+    {
+      "text": "Il aime les huiles Abteilung 502 parce qu'elles sèchent relativement vite.",
+      "timestamp": "19:48",
+      "piece": "armure-principale"
+    },
+    {
+      "text": "Choix assumé : pas de grosse dose de chipping ni de traînées ; à la fois lassé de les voir partout et d'avis que, faits à la va-vite, ils font bâclés.",
+      "timestamp": "20:37",
+      "piece": null
+    },
+    {
+      "text": "« Paint how you want to paint, paint how you like the results » : pas de règle, pas de « bonne » technique imposée par un tutoriel ou Instagram.",
+      "timestamp": "21:43",
+      "piece": null
+    },
+    {
+      "text": "Faire tous les panneaux d'abord, puis revenir sur le premier pour le polissage.",
+      "timestamp": "22:39",
+      "piece": "armure-principale"
+    },
+    {
+      "text": "Dark Rust est l'un de ses bruns préférés ; Rhinox Hide ferait presque pareil.",
+      "timestamp": "25:24",
+      "piece": "garnitures"
+    },
+    {
+      "text": "Les échappements rouillés rappellent l'échappement de sa camionnette.",
+      "timestamp": "26:03",
+      "piece": "echappements"
+    },
+    {
+      "text": "Pour les lentilles, un argent très brillant (ou un « Chrome ») donne un excellent résultat avec le Clear Red.",
+      "timestamp": "28:45",
+      "piece": "lentilles"
+    },
+    {
+      "text": "Le lavis d'huile Sepia est devenu son « go-to » : sa version à l'huile d'Agrax.",
+      "timestamp": "30:21",
+      "piece": null
+    },
+    {
+      "text": "Le film des décalques fournis était épais ; il a donc posé moins de décalques que d'habitude pour tenir son budget d'une heure.",
+      "timestamp": "33:50",
+      "piece": null
+    },
+    {
+      "text": "Il propose une vidéo en plusieurs semaines sur un seul modèle peint « au maximum », ou de la réserver à Patreon.",
+      "timestamp": "34:20",
+      "piece": null
+    },
+    {
+      "text": "Il a aussi peint un modèle d'essai (Questoris) ; un Castigator est prévu, il reviendra peut-être retoucher.",
+      "timestamp": "35:00",
+      "piece": null
+    }
+  ],
+  "techniques": [
+    {
+      "slug": "stippling",
+      "name": "Stippling",
+      "name_fr": "Pointillage"
+    },
+    {
+      "slug": "airbrush",
+      "name": "Airbrush",
+      "name_fr": "Aérographe"
+    },
+    {
+      "slug": "contraste",
+      "name": "Contrast / Speedpaint",
+      "name_fr": "Contraste / Speedpaint"
+    },
+    {
+      "slug": "pre-ombrage",
+      "name": "Pre-shading",
+      "name_fr": "Pré-ombrage"
+    },
+    {
+      "slug": "filtre",
+      "name": "Filter",
+      "name_fr": "Filtre"
+    },
+    {
+      "slug": "feathering",
+      "name": "Feathering",
+      "name_fr": "Feathering"
+    },
+    {
+      "slug": "lavis",
+      "name": "Wash",
+      "name_fr": "Lavis"
+    },
+    {
+      "slug": "recess-shade",
+      "name": "Recess shading",
+      "name_fr": "Ombrage des creux"
+    },
+    {
+      "slug": "eponge",
+      "name": "Sponge weathering",
+      "name_fr": "Technique de l'éponge"
+    },
+    {
+      "slug": "dry-brush",
+      "name": "Dry brush",
+      "name_fr": "Brossage à sec"
+    },
+    {
+      "slug": "edge-highlight",
+      "name": "Edge highlight",
+      "name_fr": "Liseré"
+    },
+    {
+      "slug": "chipping",
+      "name": "Chipping",
+      "name_fr": "Écaillage"
+    },
+    {
+      "slug": "glacis",
+      "name": "Glaze",
+      "name_fr": "Glacis"
+    },
+    {
+      "slug": "oil-and-air",
+      "name": "Oil and air",
+      "name_fr": "Huile à l'aérographe"
+    }
+  ],
+  "tags": [
+    "army-painting",
+    "cult-of-paint",
+    "house-malinax",
+    "horus-heresy",
+    "knight-lancer",
+    "imperial-knights",
+    "chevalier",
+    "squelette",
+    "metal-sombre",
+    "stippling",
+    "contrast",
+    "tamiya",
+    "huile",
+    "abteilung-502",
+    "filtrage-par-points",
+    "sepia",
+    "mineral-spirits",
+    "vernis",
+    "email",
+    "ak-interactive",
+    "rouille",
+    "bronze",
+    "lentilles",
+    "decalques",
+    "tutoriel",
+    "armee"
+  ],
+  "pieces": [
+    {
+      "id": "squelette",
+      "name": "Squelette mécanique (métal gras)",
+      "name_en": "Mechanical skeleton (greasy metal)",
+      "description": "Objectif n°1 de Henry : un squelette de vieille machine industrielle ou agricole, noire et grasse, pas de métal brillant. Sous-couche noire, Exhaust Manifold + Black Legion tamponné, Contrasts rouge et vert vaporisés, quelques tuyaux d'une autre couleur, vernis brillant puis lavis AK Winter Streaking Grime essuyé à l'éponge au mineral spirits, vernis satiné, et pistons à l'émail Fresh Engine Oil.",
+      "paints": [
+        {
+          "brand": null,
+          "type": "Primer",
+          "name": "Sous-couche noire (non nommée)",
+          "code": null,
+          "hex": "#0A0A0A",
+          "mention_context": "« I've sprayed the skeleton black primer » (05:29) ; Flat Earth posé « all over a black prime » (15:46). Marque non dite ; le terme générique « black primer » suffit."
+        },
+        {
+          "brand": "Vallejo Metal Color",
+          "type": "Metallique",
+          "name": "Exhaust Manifold",
+          "code": "77.723",
+          "hex": "#7D7D7B",
+          "mention_context": "Base métallique."
+        },
+        {
+          "brand": "Citadel",
+          "type": "Contrast",
+          "name": "Black Legion",
+          "code": null,
+          "hex": "#232324",
+          "mention_context": "Assombrissement."
+        },
+        {
+          "brand": "Citadel",
+          "type": "Contrast",
+          "name": "Flesh Tearers Red",
+          "code": null,
+          "hex": "#4A0E10",
+          "mention_context": "Contrast rouge."
+        },
+        {
+          "brand": "Citadel",
+          "type": "Contrast",
+          "name": "Dark Angels Green",
+          "code": null,
+          "hex": "#00502F",
+          "mention_context": "Contrast vert."
+        },
+        {
+          "brand": "Citadel",
+          "type": "Acrylique",
+          "name": "Corvus Black",
+          "code": null,
+          "hex": "#171717",
+          "mention_context": "Tuyaux."
+        },
+        {
+          "brand": "Citadel",
+          "type": "Acrylique",
+          "name": "Khorne Red",
+          "code": null,
+          "hex": "#6B0E0E",
+          "mention_context": "Tuyaux."
+        },
+        {
+          "brand": null,
+          "type": "Metallique",
+          "name": "Argent très brillant (non nommé)",
+          "code": null,
+          "hex": null,
+          "mention_context": "« a really really bright silver color » sur les pistons (08:41) et argent sur les chaînes de bijoutier (30:39). Nom non dit."
+        },
+        {
+          "brand": null,
+          "type": "Vernis",
+          "name": "Vernis polyuréthane brillant (non nommé)",
+          "code": null,
+          "hex": null,
+          "mention_context": "« polyurethane gloss varnish through the airbrush » (08:49) : marque non dite, vernis « très épais »."
+        },
+        {
+          "brand": "AK Interactive",
+          "type": "Wash",
+          "name": "Winter Streaking Grime",
+          "code": "AK014",
+          "hex": "#4B4515",
+          "mention_context": "Lavis."
+        },
+        {
+          "brand": null,
+          "type": "Medium",
+          "name": "White spirit / mineral spirits (non nommé)",
+          "code": null,
+          "hex": null,
+          "mention_context": "Mineral spirits cités à 09:29, 10:56, 17:26, 19:40 : diluant pour essuyer le lavis AK, estomper les points d'huile et plumer le Sepia. Marque non dite."
+        },
+        {
+          "brand": null,
+          "type": "Vernis",
+          "name": "Vernis satiné (non nommé)",
+          "code": null,
+          "hex": null,
+          "mention_context": "« a coat of satin varnish » (11:49). Marque non dite."
+        },
+        {
+          "brand": "AK Interactive",
+          "type": "Wash",
+          "name": "Fresh Engine Oil",
+          "code": "AK084",
+          "hex": "#413C36",
+          "mention_context": "Pistons."
+        }
+      ],
+      "tools": [
+        "Gros pinceau à brossage à sec (stippling)",
+        "Aérographe 0,4 mm",
+        "Éponge à maquillage douce",
+        "Mineral spirits"
+      ],
+      "steps": [
+        {
+          "order": 1,
+          "title": "Sous-couche noire, Exhaust Manifold + Black Legion en stippling",
+          "text": "Le squelette est d'abord sprayé en noir. Henry prend ensuite un métal Vallejo Metal Color (Exhaust Manifold) et lui ajoute un peu de Contrast noir Black Legion pour le foncer encore : métallique, mais très sombre et gras. Au lieu de l'aérographe, il le tamponne au très gros pinceau à brossage à sec (stippling) : c'est plus long, mais on obtient une texture que l'aérographe ne donne pas. Le métal garde un reflet mais devient déjà beaucoup plus mat et foncé.",
+          "timestamp": "05:29",
+          "timestamp_end": "06:33",
+          "paints": [
+            {
+              "brand": null,
+              "type": "Primer",
+              "name": "Sous-couche noire (non nommée)",
+              "code": null,
+              "hex": "#0A0A0A",
+              "mention_context": "« I've sprayed the skeleton black primer » (05:29) ; Flat Earth posé « all over a black prime » (15:46). Marque non dite ; le terme générique « black primer » suffit."
+            },
+            {
+              "brand": "Vallejo Metal Color",
+              "type": "Metallique",
+              "name": "Exhaust Manifold",
+              "code": "77.723",
+              "hex": "#7D7D7B",
+              "mention_context": "Base métallique du squelette (05:36)."
+            },
+            {
+              "brand": "Citadel",
+              "type": "Contrast",
+              "name": "Black Legion",
+              "code": null,
+              "hex": "#232324",
+              "mention_context": "Ajouté au métal pour l'assombrir (05:45)."
+            }
+          ],
+          "dilution": "Mélange Exhaust Manifold + un peu de Black Legion (proportion non précisée).",
+          "tools": [
+            "Très gros pinceau à brossage à sec (stippling)"
+          ],
+          "duration": null,
+          "tips": [
+            "Pas d'aérographe ici : le stippling donne une texture irremplaçable (06:09–06:25).",
+            "Objectif : métallique mais très sombre et gras ; pas d'argent brillant (05:13)."
+          ]
+        },
+        {
+          "order": 2,
+          "title": "Contrasts rouge et vert pulvérisés pour donner de la vie au métal",
+          "text": "Henry coupe le Contrast rouge Flesh Tearers Red à environ 50/50 avec du diluant aérographe et le « shoote » en divers endroits du modèle, placés au hasard, mais plutôt dans les zones d'ombre que dans les lumières. Il ne veut surtout pas un effet de vernis rouge sur métal : juste un peu de couleur et de vie. Même geste avec le vert (Dark Angels Green), environ aux deux tiers de la quantité de rouge ; le rouge et le vert fonctionnent ensemble.",
+          "timestamp": "06:33",
+          "timestamp_end": "07:53",
+          "paints": [
+            {
+              "brand": "Citadel",
+              "type": "Contrast",
+              "name": "Flesh Tearers Red",
+              "code": null,
+              "hex": "#4A0E10",
+              "mention_context": "Contrast rouge, ~50/50 diluant aéro (06:40–06:46)."
+            },
+            {
+              "brand": "Citadel",
+              "type": "Contrast",
+              "name": "Dark Angels Green",
+              "code": null,
+              "hex": "#00502F",
+              "mention_context": "Même geste avec le vert, ~2/3 du rouge (07:27–07:36)."
+            },
+            {
+              "brand": null,
+              "type": "Medium",
+              "name": "Diluant aérographe (non nommé)",
+              "code": null,
+              "hex": null,
+              "mention_context": "« airbrush thinner » (06:46, 13:10) : coupe les Contrast à environ 50/50. Marque non dite."
+            }
+          ],
+          "dilution": "Environ 50 % Contrast / 50 % diluant aérographe (rouge, par estimation « I don't know maybe 50 50 »).",
+          "tools": [
+            "Aérographe"
+          ],
+          "duration": null,
+          "tips": [
+            "Viser les zones d'ombre plutôt que les lumières (06:54–07:01).",
+            "Rester en touches de couleur, pas en « clear coat » rouge intégral (07:10)."
+          ]
+        },
+        {
+          "order": 3,
+          "title": "Quelques tuyaux d'une autre couleur",
+          "text": "Presque tous les tuyaux gardent la couleur du squelette : une machine entretenue à coups de graisse finit uniformément sombre. Henry en diffère juste une poignée : Corvus Black (turquoise très sombre, « boring ») et un rouge (Khorne Red ; il dit « corn red » puis se demande si c'était Mephiston Red). Il précise qu'on peut aller bien plus loin (bandes de danger noir et blanc), mais qu'ici l'objectif est de gagner du temps.",
+          "timestamp": "07:45",
+          "timestamp_end": "08:41",
+          "paints": [
+            {
+              "brand": "Citadel",
+              "type": "Acrylique",
+              "name": "Corvus Black",
+              "code": null,
+              "hex": "#171717",
+              "mention_context": "Quelques tuyaux seulement (08:08)."
+            },
+            {
+              "brand": "Citadel",
+              "type": "Acrylique",
+              "name": "Khorne Red",
+              "code": null,
+              "hex": "#6B0E0E",
+              "mention_context": "Quelques tuyaux seulement ; Mephiston Red possible (08:16)."
+            }
+          ],
+          "dilution": null,
+          "tools": [
+            "Pinceau"
+          ],
+          "duration": null,
+          "tips": [
+            "Un peu de variété sans temps perdu : zones sans importance simplifiées (08:33)."
+          ]
+        },
+        {
+          "order": 4,
+          "title": "Pistons : argent très brillant",
+          "text": "Les pistons (environ 10 à 12 sur tout le modèle) reçoivent une peinture argent très brillante, non nommée dans la vidéo. Plus tard, ils recevront aussi le lavis d'émail Fresh Engine Oil (voir plus bas).",
+          "timestamp": "08:41",
+          "timestamp_end": "08:49",
+          "paints": [
+            {
+              "brand": null,
+              "type": "Metallique",
+              "name": "Argent très brillant (non nommé)",
+              "code": null,
+              "hex": null,
+              "mention_context": "« a really really bright silver color » sur les pistons (08:41) et argent sur les chaînes de bijoutier (30:39). Nom non dit."
+            }
+          ],
+          "dilution": null,
+          "tools": [
+            "Pinceau fin"
+          ],
+          "duration": null,
+          "tips": [
+            "Ne concerne que ~10 % du modèle : un argent franc suffit (08:41)."
+          ]
+        },
+        {
+          "order": 5,
+          "title": "Deux couches de vernis polyuréthane brillant à l'aérographe",
+          "text": "Tout le modèle reçoit deux couches de vernis polyuréthane brillant, aérographe Harder & Steenbeck Infinity Signature Series, aiguille/buse 0,4 mm, à 25–30 PSI. Le vernis est très épais : deux gouttes de diluant pour une goutte de vernis. Henry ne le pose pas pour protéger la peinture, mais parce que le produit qui suivra (lavis AK) s'essuiera bien plus facilement sur une surface brillante, sans forcer sur le modèle.",
+          "timestamp": "08:49",
+          "timestamp_end": "09:29",
+          "paints": [
+            {
+              "brand": null,
+              "type": "Vernis",
+              "name": "Vernis polyuréthane brillant (non nommé)",
+              "code": null,
+              "hex": null,
+              "mention_context": "« polyurethane gloss varnish through the airbrush » (08:49) : marque non dite, vernis « très épais »."
+            },
+            {
+              "brand": null,
+              "type": "Medium",
+              "name": "Diluant aérographe (non nommé)",
+              "code": null,
+              "hex": null,
+              "mention_context": "« airbrush thinner » (06:46, 13:10) : coupe les Contrast à environ 50/50. Marque non dite."
+            }
+          ],
+          "dilution": "2 gouttes de diluant pour 1 goutte de vernis ; 25–30 PSI, aiguille et buse 0,4 mm.",
+          "tools": [
+            "Aérographe Harder & Steenbeck Infinity Signature Series, 0,4 mm"
+          ],
+          "duration": null,
+          "tips": [
+            "Un fond brillant permet d'essuyer le lavis en appuyant moins fort sur la figurine (09:13–09:22)."
+          ]
+        },
+        {
+          "order": 6,
+          "title": "Lavis Winter Streaking Grime, puis essuyage à l'éponge au mineral spirits",
+          "text": "Dans un petit godet, mineral spirits ; le pot de Winter Streaking Grime est bien secoué. Henry l'a choisi parce qu'il est vert (cela fait écho à la couleur de l'os de l'armure, et si on introduit du rouge dans le modèle, il s'y marie bien). Il le pose sur tout le squelette, sans en mettre trop mais sans timidité. Il laisse sécher environ une heure (il va promener le chien). Puis il utilise une éponge à maquillage très douce, trempée dans les mineral spirits, et tamponne le modèle pour retirer une partie du dépôt : il garde ce qu'il veut représenter comme graisse et crasse. Sans forcer, il n'y a aucun risque d'enlever de la peinture ; quand on arrache de la peinture, c'est l'abrasion de la manipulation, pas le solvant ou le vernis.",
+          "timestamp": "09:29",
+          "timestamp_end": "11:49",
+          "paints": [
+            {
+              "brand": "AK Interactive",
+              "type": "Wash",
+              "name": "Winter Streaking Grime",
+              "code": "AK014",
+              "hex": "#4B4515",
+              "mention_context": "Lavis posé sur tout le squelette (09:29–09:52)."
+            },
+            {
+              "brand": null,
+              "type": "Medium",
+              "name": "White spirit / mineral spirits (non nommé)",
+              "code": null,
+              "hex": null,
+              "mention_context": "Mineral spirits cités à 09:29, 10:56, 17:26, 19:40 : diluant pour essuyer le lavis AK, estomper les points d'huile et plumer le Sepia. Marque non dite."
+            }
+          ],
+          "dilution": "Mineral spirits pour essuyer ; le produit est appliqué tel quel (émail, déjà liquide).",
+          "tools": [
+            "Éponge à maquillage très douce (achetée en magasin à bas prix (« pound shop »))",
+            "Godet de mineral spirits"
+          ],
+          "duration": "Séchage ≈ 1 h avant essuyage",
+          "tips": [
+            "Ne pas appuyer fort : c'est l'abrasion qui enlève la peinture, pas le diluant (11:23–11:41).",
+            "Prévoir un temps de séchage (≈ 1 h) avant de tamponner (10:47)."
+          ]
+        },
+        {
+          "order": 7,
+          "title": "Vernis satiné",
+          "text": "Quand tout est sec, un coup de vernis satiné pour garder un léger reflet sur le squelette. Henry est ravi du résultat et dit qu'il fera désormais ses squelettes de chevaliers et Titans ainsi, jusqu'à changer d'avis.",
+          "timestamp": "11:49",
+          "timestamp_end": "12:13",
+          "paints": [
+            {
+              "brand": null,
+              "type": "Vernis",
+              "name": "Vernis satiné (non nommé)",
+              "code": null,
+              "hex": null,
+              "mention_context": "« a coat of satin varnish » (11:49). Marque non dite."
+            }
+          ],
+          "dilution": null,
+          "tools": [
+            "Aérographe ou bombe (non précisé)"
+          ],
+          "duration": null,
+          "tips": [
+            "Un fini satiné sur le squelette contraste avec le mat des garnitures (24:37)."
+          ]
+        },
+        {
+          "order": 8,
+          "title": "Pistons : lavis d'émail Fresh Engine Oil",
+          "text": "Sur les pistons, lavis d'émail glossy Fresh Engine Oil tiré de haut en bas pour qu'il se rassemble surtout près des extrémités. On obtient un anneau de graisse qui montre jusqu'où le piston se déplace d'ordinaire.",
+          "timestamp": "27:25",
+          "timestamp_end": "27:57",
+          "paints": [
+            {
+              "brand": "AK Interactive",
+              "type": "Wash",
+              "name": "Fresh Engine Oil",
+              "code": "AK084",
+              "hex": "#413C36",
+              "mention_context": "Lavis d'émail glossy sur les pistons (27:34)."
+            }
+          ],
+          "dilution": null,
+          "tools": [
+            "Pinceau fin"
+          ],
+          "duration": null,
+          "tips": [
+            "Tirer le lavis de haut en bas pour qu'il s'accumule vers les extrémités (27:34–27:49)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "panneaux-rouges",
+      "name": "Panneaux rouges (préombre + Contrast + Clear Red)",
+      "name_en": "Red armor panels",
+      "description": "Quelques panneaux rouges, restés simples : préombre blanc sur noir au Tamiya XF-2, Contrast Flesh Tearers Red 50/50, puis deux couches de Tamiya Clear Red pour redonner de la profondeur.",
+      "paints": [
+        {
+          "brand": "Tamiya",
+          "type": "Acrylique",
+          "name": "Flat White",
+          "code": "XF-2",
+          "hex": "#F0F0F0",
+          "mention_context": "Préombre."
+        },
+        {
+          "brand": "Tamiya",
+          "type": "Medium",
+          "name": "Acrylic Thinner X-20A",
+          "code": "X-20A",
+          "hex": null,
+          "mention_context": "Diluant."
+        },
+        {
+          "brand": "Citadel",
+          "type": "Contrast",
+          "name": "Flesh Tearers Red",
+          "code": null,
+          "hex": "#4A0E10",
+          "mention_context": "Contrast."
+        },
+        {
+          "brand": "Tamiya",
+          "type": "Acrylique",
+          "name": "Clear Red",
+          "code": "X-27",
+          "hex": "#ED1C24",
+          "mention_context": "Couches finales."
+        }
+      ],
+      "tools": [
+        "Aérographe 0,4 mm (25–30 PSI)"
+      ],
+      "steps": [
+        {
+          "order": 1,
+          "title": "Préombre blanc sur noir avec Tamiya XF-2",
+          "text": "Pour les panneaux rouges (présents sur certaines illustrations, couleur secondaire ou tertiaire intéressante), Henry procède en préombre blanc sur noir : noir, gris foncé, puis blanc, en couches. Peinture : Tamiya acrylique XF-2 (Flat White), à base de solvant, donc diluant Tamiya : environ 3 à 4 gouttes de diluant pour une goutte de peinture ; aérographe à 25–30 PSI, buse/aiguille 0,4 mm. Il utilise le même aérographe pour tout.",
+          "timestamp": "12:13",
+          "timestamp_end": "12:55",
+          "paints": [
+            {
+              "brand": "Tamiya",
+              "type": "Acrylique",
+              "name": "Flat White",
+              "code": "XF-2",
+              "hex": "#F0F0F0",
+              "mention_context": "Blanc de la préombre (12:29)."
+            },
+            {
+              "brand": "Tamiya",
+              "type": "Medium",
+              "name": "Acrylic Thinner X-20A",
+              "code": "X-20A",
+              "hex": null,
+              "mention_context": "« Tamiya thinner » (12:29) : 3 à 4 gouttes par goutte de peinture."
+            }
+          ],
+          "dilution": "3–4 gouttes de diluant Tamiya par goutte de peinture ; 25–30 PSI, 0,4 mm.",
+          "tools": [
+            "Aérographe 0,4 mm"
+          ],
+          "duration": null,
+          "tips": [
+            "Construire progressivement noir → gris foncé → blanc (12:46–12:55)."
+          ]
+        },
+        {
+          "order": 2,
+          "title": "Contrast Flesh Tearers Red",
+          "text": "Pour le rouge, uniquement du Contrast Flesh Tearers Red coupé environ 50/50 avec du diluant aérographe, pulvérisé sur la préombre. Henry aime travailler avec un nombre limité de peintures en army painting : plus efficace, et cela apporte de l'harmonie.",
+          "timestamp": "12:55",
+          "timestamp_end": "13:26",
+          "paints": [
+            {
+              "brand": "Citadel",
+              "type": "Contrast",
+              "name": "Flesh Tearers Red",
+              "code": null,
+              "hex": "#4A0E10",
+              "mention_context": "Contrast ~50/50 diluant aéro (13:02–13:10)."
+            },
+            {
+              "brand": null,
+              "type": "Medium",
+              "name": "Diluant aérographe (non nommé)",
+              "code": null,
+              "hex": null,
+              "mention_context": "« airbrush thinner » (06:46, 13:10) : coupe les Contrast à environ 50/50. Marque non dite."
+            }
+          ],
+          "dilution": "≈ 50 % Contrast / 50 % diluant aérographe.",
+          "tools": [
+            "Aérographe"
+          ],
+          "duration": null,
+          "tips": [
+            "Limiter le nombre de peintures pour gagner en efficacité et en cohérence (13:02)."
+          ]
+        },
+        {
+          "order": 3,
+          "title": "Deux couches de Tamiya Clear Red pour redonner de la profondeur",
+          "text": "Une fois sec, le Contrast est devenu trop mat à son goût. Plutôt que d'ajouter un vernis brillant, il utilise le Tamiya Clear Red qu'il avait sous la main pour un usage prévu plus loin (lentilles) : deux fines couches, diluées au Tamiya X-20A. Le rouge devient bien plus profond et riche.",
+          "timestamp": "13:26",
+          "timestamp_end": "13:57",
+          "paints": [
+            {
+              "brand": "Tamiya",
+              "type": "Acrylique",
+              "name": "Clear Red",
+              "code": "X-27",
+              "hex": "#ED1C24",
+              "mention_context": "Deux couches fines (13:33–13:41)."
+            },
+            {
+              "brand": "Tamiya",
+              "type": "Medium",
+              "name": "Acrylic Thinner X-20A",
+              "code": "X-20A",
+              "hex": null,
+              "mention_context": "Diluant dédié (13:41)."
+            }
+          ],
+          "dilution": "Diluant X-20A ; deux couches fines (ratio non chiffré).",
+          "tools": [
+            "Aérographe"
+          ],
+          "duration": null,
+          "tips": [
+            "Le Contrast sèche mat ; un vernis rouge brillant redonne profondeur et richesse (13:48)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bronze",
+      "name": "Parties techniques en bronze vieilli (vert-de-gris)",
+      "name_en": "Aged bronze tech parts",
+      "description": "Générateurs de bouclier et pièces « techy » : Decayed Metal, lavis lourd Agrax/Terradon, huiles Sepia puis Turquoise Lights, brossage à sec Thrash Metal.",
+      "paints": [
+        {
+          "brand": "Scale75",
+          "type": "Metallique",
+          "name": "Decayed Metal",
+          "code": null,
+          "hex": "#5D4038",
+          "mention_context": "Base."
+        },
+        {
+          "brand": "Citadel",
+          "type": "Wash",
+          "name": "Agrax Earthshade",
+          "code": null,
+          "hex": "#3B2A1C",
+          "mention_context": "Lavis."
+        },
+        {
+          "brand": "Citadel",
+          "type": "Contrast",
+          "name": "Terradon Turquoise",
+          "code": null,
+          "hex": "#1A6A6A",
+          "mention_context": "Lavis."
+        },
+        {
+          "brand": "Abteilung 502",
+          "type": "Huile",
+          "name": "Sepia",
+          "code": "AKABT002",
+          "hex": "#1D1612",
+          "mention_context": "Lavis d'huile."
+        },
+        {
+          "brand": "Abteilung 502",
+          "type": "Huile",
+          "name": "Turquoise Lights",
+          "code": "AKABT515",
+          "hex": "#00927B",
+          "mention_context": "Lavis d'huile."
+        },
+        {
+          "brand": "Scale75",
+          "type": "Metallique",
+          "name": "Thrash Metal",
+          "code": null,
+          "hex": "#544943",
+          "mention_context": "Brossage à sec."
+        }
+      ],
+      "tools": [
+        "Pinceaux",
+        "Pinceau pour brossage à sec"
+      ],
+      "steps": [
+        {
+          "order": 1,
+          "title": "Base Decayed Metal puis lavis lourd Agrax + point de Terradon Turquoise",
+          "text": "Pour les générateurs de bouclier et autres éléments « techy », Henry veut un vieux bronze patiné. Il part de Scale75 Decayed Metal, puis applique un lavis lourd d'Agrax Earthshade avec juste un point de Terradon Turquoise. Il explique qu'il n'aime pas l'OSL ni les effets gadget en général : question de goût.",
+          "timestamp": "13:57",
+          "timestamp_end": "14:33",
+          "paints": [
+            {
+              "brand": "Scale75",
+              "type": "Metallique",
+              "name": "Decayed Metal",
+              "code": null,
+              "hex": "#5D4038",
+              "mention_context": "Base bronze vieilli (14:26)."
+            },
+            {
+              "brand": "Citadel",
+              "type": "Wash",
+              "name": "Agrax Earthshade",
+              "code": null,
+              "hex": "#3B2A1C",
+              "mention_context": "Lavis lourd (14:33)."
+            },
+            {
+              "brand": "Citadel",
+              "type": "Contrast",
+              "name": "Terradon Turquoise",
+              "code": null,
+              "hex": "#1A6A6A",
+              "mention_context": "Un point dans le lavis (14:33)."
+            }
+          ],
+          "dilution": "Lavis Agrax épais avec un point de Terradon Turquoise (proportion non précisée).",
+          "tools": [
+            "Pinceau"
+          ],
+          "duration": null,
+          "tips": [
+            "Il ne cherche pas d'effet source de lumière : le bronze reste mat et patiné (14:05–14:19)."
+          ]
+        },
+        {
+          "order": 2,
+          "title": "Lavis lourd d'huile Sepia",
+          "text": "Une fois sec, un deuxième lavis lourd, cette fois à l'huile Abteilung 502 Sepia. Henry annonce qu'il va l'utiliser beaucoup dans la vidéo.",
+          "timestamp": "14:33",
+          "timestamp_end": "14:48",
+          "paints": [
+            {
+              "brand": "Abteilung 502",
+              "type": "Huile",
+              "name": "Sepia",
+              "code": "AKABT002",
+              "hex": "#1D1612",
+              "mention_context": "Lavis lourd d'huile (14:41)."
+            }
+          ],
+          "dilution": null,
+          "tools": [
+            "Pinceau"
+          ],
+          "duration": null,
+          "tips": []
+        },
+        {
+          "order": 3,
+          "title": "Lavis lourd d'huile Turquoise Lights : effet vert-de-gris",
+          "text": "Une fois sec, un nouveau lavis d'huile très chargé avec Turquoise Lights d'Abteilung 502. Il ne s'inquiète pas que l'huile s'accumule en poches : cela donnera un effet vert-de-gris, exactement ce qu'il vise.",
+          "timestamp": "14:48",
+          "timestamp_end": "15:05",
+          "paints": [
+            {
+              "brand": "Abteilung 502",
+              "type": "Huile",
+              "name": "Turquoise Lights",
+              "code": "AKABT515",
+              "hex": "#00927B",
+              "mention_context": "Lavis lourd, flaques acceptées (14:48–14:57)."
+            }
+          ],
+          "dilution": null,
+          "tools": [
+            "Pinceau"
+          ],
+          "duration": null,
+          "tips": [
+            "Les accumulations d'huile sont bienvenues : elles imitent le vert-de-gris (14:57)."
+          ]
+        },
+        {
+          "order": 4,
+          "title": "Brossage à sec Thrash Metal",
+          "text": "Pour éclaircir, brossage à sec avec Scale75 Thrash Metal (un peu plus clair que la base). Un équivalent de laiton ou bronze convient aussi. Henry n'avait pas utilisé cette peinture depuis longtemps ; c'est simple mais très efficace, la clé en army painting.",
+          "timestamp": "15:05",
+          "timestamp_end": "15:30",
+          "paints": [
+            {
+              "brand": "Scale75",
+              "type": "Metallique",
+              "name": "Thrash Metal",
+              "code": null,
+              "hex": "#544943",
+              "mention_context": "Brossage à sec (15:05–15:23)."
+            }
+          ],
+          "dilution": null,
+          "tools": [
+            "Pinceau pour brossage à sec"
+          ],
+          "duration": null,
+          "tips": [
+            "Simple mais efficace : la clé de l'army painting (15:23)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "armure-principale",
+      "name": "Armure principale (beige, filtrée à l'huile)",
+      "name_en": "Main armor (tan, oil-filtered)",
+      "description": "Le cœur du projet : Flat Earth puis Wooden Deck Tan Tamiya à l'aérographe, filtrage par points d'huile (Ochre, Buff, Light Flesh Tone), estompage au mineral spirits, ombres et crasse à l'huile Sepia plumée puis polie à sec.",
+      "paints": [
+        {
+          "brand": null,
+          "type": "Primer",
+          "name": "Sous-couche noire (non nommée)",
+          "code": null,
+          "hex": "#0A0A0A",
+          "mention_context": "« I've sprayed the skeleton black primer » (05:29) ; Flat Earth posé « all over a black prime » (15:46). Marque non dite ; le terme générique « black primer » suffit."
+        },
+        {
+          "brand": "Tamiya",
+          "type": "Acrylique",
+          "name": "Flat Earth",
+          "code": "XF-52",
+          "hex": "#994930",
+          "mention_context": "Base."
+        },
+        {
+          "brand": "Tamiya",
+          "type": "Acrylique",
+          "name": "Wooden Deck Tan",
+          "code": "XF-78",
+          "hex": "#C8A870",
+          "mention_context": "Teinte plus chaude."
+        },
+        {
+          "brand": "Tamiya",
+          "type": "Medium",
+          "name": "Acrylic Thinner X-20A",
+          "code": "X-20A",
+          "hex": null,
+          "mention_context": "Diluant."
+        },
+        {
+          "brand": "Abteilung 502",
+          "type": "Huile",
+          "name": "Ochre",
+          "code": "AKABT610",
+          "hex": "#C27D18",
+          "mention_context": "Filtrage."
+        },
+        {
+          "brand": "Abteilung 502",
+          "type": "Huile",
+          "name": "Buff",
+          "code": "AKABT035",
+          "hex": "#D4BB98",
+          "mention_context": "Filtrage."
+        },
+        {
+          "brand": "Abteilung 502",
+          "type": "Huile",
+          "name": "Light Flesh Tone",
+          "code": "AKABT135",
+          "hex": "#FBD5BA",
+          "mention_context": "Filtrage."
+        },
+        {
+          "brand": "Abteilung 502",
+          "type": "Huile",
+          "name": "Sepia",
+          "code": "AKABT002",
+          "hex": "#1D1612",
+          "mention_context": "Ombres et crasse."
+        },
+        {
+          "brand": null,
+          "type": "Medium",
+          "name": "White spirit / mineral spirits (non nommé)",
+          "code": null,
+          "hex": null,
+          "mention_context": "Mineral spirits cités à 09:29, 10:56, 17:26, 19:40 : diluant pour essuyer le lavis AK, estomper les points d'huile et plumer le Sepia. Marque non dite."
+        }
+      ],
+      "tools": [
+        "Aérographe 0,4 mm",
+        "Pinceau doux en biseau (wedge)",
+        "Pinceau très doux presque sec",
+        "Papier absorbant"
+      ],
+      "steps": [
+        {
+          "order": 1,
+          "title": "Tamiya Flat Earth sur sous-couche noire, en couches",
+          "text": "La couleur principale (hors squelette) est le point que Henry voulait réussir : aucune des versions vues ne lui ressemblait vraiment, notamment par rapport à l'illustration. Il démarre avec Tamiya Flat Earth sur sous-couche noire, en couches, un peu plus sombre dans les ombres. Une bombe convient si on n'a pas d'aérographe : le reste du modèle n'a plus besoin d'aérographe.",
+          "timestamp": "15:30",
+          "timestamp_end": "16:08",
+          "paints": [
+            {
+              "brand": null,
+              "type": "Primer",
+              "name": "Sous-couche noire (non nommée)",
+              "code": null,
+              "hex": "#0A0A0A",
+              "mention_context": "« I've sprayed the skeleton black primer » (05:29) ; Flat Earth posé « all over a black prime » (15:46). Marque non dite ; le terme générique « black primer » suffit."
+            },
+            {
+              "brand": "Tamiya",
+              "type": "Acrylique",
+              "name": "Flat Earth",
+              "code": "XF-52",
+              "hex": "#994930",
+              "mention_context": "Base de l'armure, couches progressives (15:46–16:01)."
+            }
+          ],
+          "dilution": "Diluant Tamiya (ratio non chiffré pour cette étape).",
+          "tools": [
+            "Aérographe ou bombe"
+          ],
+          "duration": null,
+          "tips": [
+            "Sans aérographe : bombe de peinture possible (15:46)."
+          ]
+        },
+        {
+          "order": 2,
+          "title": "Wooden Deck Tan par-dessus pour la teinte jaune",
+          "text": "Ensuite Tamiya Wooden Deck Tan, un ton plus jaune et plus chaud, dilué comme le Flat Earth : 3 à 4 gouttes de diluant par goutte de peinture. Cela apporte la légère dominante jaune caractéristique de l'armure.",
+          "timestamp": "16:08",
+          "timestamp_end": "16:28",
+          "paints": [
+            {
+              "brand": "Tamiya",
+              "type": "Acrylique",
+              "name": "Wooden Deck Tan",
+              "code": "XF-78",
+              "hex": "#C8A870",
+              "mention_context": "Teinte plus jaune et chaude (16:08)."
+            },
+            {
+              "brand": "Tamiya",
+              "type": "Medium",
+              "name": "Acrylic Thinner X-20A",
+              "code": "X-20A",
+              "hex": null,
+              "mention_context": "Diluant (« three to four drops of thinner to paint », 16:19)."
+            }
+          ],
+          "dilution": "3–4 gouttes de diluant par goutte de peinture.",
+          "tools": [
+            "Aérographe"
+          ],
+          "duration": null,
+          "tips": []
+        },
+        {
+          "order": 3,
+          "title": "Filtrage par points d'huile (oil dot filtering) : Ochre, Buff, Light Flesh Tone",
+          "text": "Technique dont Henry est un grand fan, particulièrement efficace sur les figurines de cette taille et sur les véhicules. Il pose de petits points d'huile non diluée sur toute la surface : Ochre (jaune), Buff et une couleur légèrement plus claire (Light Flesh Tone, inféré). L'effet : changer subtilement la couleur en dessous et apporter de la variation sur chaque panneau. L'acrylique dessous doit être sec ; pas besoin de vernis. Difficile de rater : si le résultat déplaît, on essuie et on recommence.",
+          "timestamp": "16:28",
+          "timestamp_end": "17:26",
+          "paints": [
+            {
+              "brand": "Abteilung 502",
+              "type": "Huile",
+              "name": "Ochre",
+              "code": "AKABT610",
+              "hex": "#C27D18",
+              "mention_context": "Point jaune (17:01)."
+            },
+            {
+              "brand": "Abteilung 502",
+              "type": "Huile",
+              "name": "Buff",
+              "code": "AKABT035",
+              "hex": "#D4BB98",
+              "mention_context": "Point plus clair (17:01)."
+            },
+            {
+              "brand": "Abteilung 502",
+              "type": "Huile",
+              "name": "Light Flesh Tone",
+              "code": "AKABT135",
+              "hex": "#FBD5BA",
+              "mention_context": "Troisième point, plus clair (17:08) — inféré."
+            }
+          ],
+          "dilution": "Huile pure, non diluée.",
+          "tools": [
+            "Petit pinceau pour déposer les points"
+          ],
+          "duration": null,
+          "tips": [
+            "Point de départ : acrylique sec dessous ; pas de vernis obligatoire (16:52–17:01).",
+            "Difficile à rater : on peut tout essuyer et recommencer (17:17–17:26)."
+          ]
+        },
+        {
+          "order": 4,
+          "title": "Estomper les points au pinceau biseauté à peine humide de mineral spirits",
+          "text": "Pinceau doux en biseau (« wedge »), à peine humide de mineral spirits : il bouge la peinture sans la transformer en lavis, qui coulerait dans les creux. On essuie souvent le pinceau sur papier absorbant, quelques passes suffisent. Les temps varient selon l'huile et la température. Henry tourne le panneau de 180° pour tirer les traînées dans la même direction tout en alternant le sens du geste, pour un effet plus naturel.",
+          "timestamp": "17:26",
+          "timestamp_end": "18:37",
+          "paints": [
+            {
+              "brand": null,
+              "type": "Medium",
+              "name": "White spirit / mineral spirits (non nommé)",
+              "code": null,
+              "hex": null,
+              "mention_context": "Mineral spirits cités à 09:29, 10:56, 17:26, 19:40 : diluant pour essuyer le lavis AK, estomper les points d'huile et plumer le Sepia. Marque non dite."
+            }
+          ],
+          "dilution": "Pinceau juste humide de mineral spirits, jamais détrempé.",
+          "tools": [
+            "Pinceau doux en biseau (wedge)",
+            "Papier absorbant"
+          ],
+          "duration": null,
+          "tips": [
+            "Ne jamais inonder la surface : le but est de déplacer l'huile sans la laver (17:33–17:49).",
+            "Tourner le panneau de 180° pour varier le sens des passes (18:05–18:21).",
+            "La vitesse de séchage dépend de l'huile et de la chaleur ambiante (17:57)."
+          ]
+        },
+        {
+          "order": 5,
+          "title": "Huile Sepia dans les creux, plumée au mineral spirits puis polie à sec",
+          "text": "Technique qu'il pratiquait beaucoup sur ses chars. Henry pose de la Sepia pure dans quelques creux pour ajouter de l'ombre et de la crasse ; puis, avec un pinceau doux, avec un peu de mineral spirits, tamponne et plume l'huile vers la zone voisine, sans la transformer en lavis. L'huile Abteilung 502 sèche assez vite : il laisse 3 à 5 minutes (le temps de peindre un autre panneau), puis passe un pinceau presque sec très doux pour polir (« buff ») et plumer encore plus loin. Cela apporte une ombre subtile et une crasse sur l'armure. En polissant, il peut aussi tirer un peu vers le bas pour une légère traînée.",
+          "timestamp": "18:37",
+          "timestamp_end": "20:29",
+          "paints": [
+            {
+              "brand": "Abteilung 502",
+              "type": "Huile",
+              "name": "Sepia",
+              "code": "AKABT002",
+              "hex": "#1D1612",
+              "mention_context": "Sepia pure dans les creux (19:08–19:16)."
+            },
+            {
+              "brand": null,
+              "type": "Medium",
+              "name": "White spirit / mineral spirits (non nommé)",
+              "code": null,
+              "hex": null,
+              "mention_context": "Mineral spirits cités à 09:29, 10:56, 17:26, 19:40 : diluant pour essuyer le lavis AK, estomper les points d'huile et plumer le Sepia. Marque non dite."
+            }
+          ],
+          "dilution": "Sepia non diluée ; pinceau à peine humide de mineral spirits pour plumer.",
+          "tools": [
+            "Pinceau doux",
+            "Pinceau très doux presque sec (polissage)"
+          ],
+          "duration": "3 à 5 min de séchage avant polissage",
+          "tips": [
+            "Les huiles Abteilung 502 sèchent relativement vite (19:48).",
+            "Ombre + crasse en un seul geste : alternative à l'aérographe ou à de nombreux glacis (20:12–20:29)."
+          ]
+        },
+        {
+          "order": 6,
+          "title": "Faire tous les panneaux d'abord, polir ensuite",
+          "text": "Un panneau ayant eu plus de temps de séchage se polit beaucoup plus vite et mieux : il vaut mieux faire tous les panneaux, puis revenir au premier pour le polissage. Henry compare un panneau qui n'a eu qu'un pin wash de Sepia avec un panneau passé par tout le processus : l'écart est net, il est ravi de la couleur et de l'effet de l'armure principale.",
+          "timestamp": "22:15",
+          "timestamp_end": "23:59",
+          "paints": [
+            {
+              "brand": "Abteilung 502",
+              "type": "Huile",
+              "name": "Sepia",
+              "code": "AKABT002",
+              "hex": "#1D1612",
+              "mention_context": "Comparaison pin wash / polissage complet (23:33)."
+            }
+          ],
+          "dilution": null,
+          "tools": [
+            "Pinceau très doux presque sec"
+          ],
+          "duration": null,
+          "tips": [
+            "Ne pas polir un panneau encore trop humide : laisser sécher puis revenir (22:31–22:48).",
+            "Un simple pin wash de Sepia donne beaucoup moins que le polissage complet (23:33–23:49)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "garnitures",
+      "name": "Garnitures noires et liserés",
+      "name_en": "Black trim and edges",
+      "description": "Noir mat tout simple, vernis mat Lucky Varnish pour unifier, lavis Sepia, petit chipping Dark Rust (ou Rhinox Hide) et liserés Wraithbone.",
+      "paints": [
+        {
+          "brand": "Vallejo Model Color",
+          "type": "Acrylique",
+          "name": "Black",
+          "code": "70.950",
+          "hex": "#000000",
+          "mention_context": "Noir mat."
+        },
+        {
+          "brand": "AMMO by MIG",
+          "type": "Vernis",
+          "name": "Lucky Varnish Matt",
+          "code": "A.MIG-2055",
+          "hex": null,
+          "mention_context": "Vernis mat."
+        },
+        {
+          "brand": "Abteilung 502",
+          "type": "Huile",
+          "name": "Sepia",
+          "code": "AKABT002",
+          "hex": "#1D1612",
+          "mention_context": "Lavis."
+        },
+        {
+          "brand": "Abteilung 502",
+          "type": "Huile",
+          "name": "Dark Rust",
+          "code": "AKABT070",
+          "hex": "#47261C",
+          "mention_context": "Chipping."
+        },
+        {
+          "brand": "Citadel",
+          "type": "Acrylique",
+          "name": "Rhinox Hide",
+          "code": null,
+          "hex": "#47291B",
+          "mention_context": "Alternative."
+        },
+        {
+          "brand": "Citadel",
+          "type": "Acrylique",
+          "name": "Wraithbone",
+          "code": null,
+          "hex": "#DBD1B2",
+          "mention_context": "Liserés."
+        }
+      ],
+      "tools": [
+        "Pinceau fin",
+        "Aérographe ou bombe pour le vernis"
+      ],
+      "steps": [
+        {
+          "order": 1,
+          "title": "Garnitures : noir mat tout simple",
+          "text": "Henry hésitait (métal noir très patiné, etc.), puis, une fois le squelette et l'armure faits, un simple noir mat lui a semblé très bien. Il n'a pas eu besoin d'en faire beaucoup plus.",
+          "timestamp": "23:59",
+          "timestamp_end": "24:28",
+          "paints": [
+            {
+              "brand": "Vallejo Model Color",
+              "type": "Acrylique",
+              "name": "Black",
+              "code": "70.950",
+              "hex": "#000000",
+              "mention_context": "Noir mat des garnitures (24:13) — inféré d'après la liste de la description."
+            }
+          ],
+          "dilution": null,
+          "tools": [
+            "Pinceau"
+          ],
+          "duration": null,
+          "tips": [
+            "Décider de la couleur des garnitures une fois les autres zones faites (24:06–24:13)."
+          ]
+        },
+        {
+          "order": 2,
+          "title": "Vernis mat Lucky Varnish pour unifier les finitions",
+          "text": "Le modèle compte alors beaucoup de finitions différentes : Henry pulvérise un vernis mat AMMO by MIG Lucky Varnish pour les unifier, avec un fini différent de celui du squelette en dessous. Il évite l'ultra-mat, qui tue souvent les transitions de couleurs ; le mat adoucit les contrastes et unifie.",
+          "timestamp": "24:28",
+          "timestamp_end": "24:54",
+          "paints": [
+            {
+              "brand": "AMMO by MIG",
+              "type": "Vernis",
+              "name": "Lucky Varnish Matt",
+              "code": "A.MIG-2055",
+              "hex": null,
+              "mention_context": "Vernis mat, pas ultra-mat (24:28–24:45)."
+            }
+          ],
+          "dilution": null,
+          "tools": [
+            "Aérographe ou bombe (non précisé)"
+          ],
+          "duration": null,
+          "tips": [
+            "Éviter l'ultra-mat : il écrase les transitions (24:37–24:45)."
+          ]
+        },
+        {
+          "order": 3,
+          "title": "Lavis de Sepia sur le noir",
+          "text": "Pour redonner de la vie au noir, un lavis de Sepia. Il est important que la couleur de saleté soit présente sur tout le modèle : la poussière aurait la même teinte sur le noir et sur le beige.",
+          "timestamp": "24:54",
+          "timestamp_end": "25:09",
+          "paints": [
+            {
+              "brand": "Abteilung 502",
+              "type": "Huile",
+              "name": "Sepia",
+              "code": "AKABT002",
+              "hex": "#1D1612",
+              "mention_context": "Lavis sur les garnitures noires (24:54)."
+            }
+          ],
+          "dilution": null,
+          "tools": [
+            "Pinceau"
+          ],
+          "duration": null,
+          "tips": [
+            "Même couleur de saleté partout (25:02)."
+          ]
+        },
+        {
+          "order": 4,
+          "title": "Léger chipping au Dark Rust",
+          "text": "Henry avait dit qu'il ne ferait pas de chipping, mais en fait un peu, très retenu, car c'est pratique : cela masque aussi les zones où du noir a débordé sur l'armure. Couleur : un brun de rouille (Dark Rust, ASR « Panzer Aces dark rusts »), « un de mes bruns préférés » ; Rhinox Hide ferait aussi l'affaire (il confond les deux par habitude). Une rayure accidentelle sur le panneau devient ainsi intentionnelle.",
+          "timestamp": "25:09",
+          "timestamp_end": "26:03",
+          "paints": [
+            {
+              "brand": "Abteilung 502",
+              "type": "Huile",
+              "name": "Dark Rust",
+              "code": "AKABT070",
+              "hex": "#47261C",
+              "mention_context": "Chipping très retenu (25:24)."
+            },
+            {
+              "brand": "Citadel",
+              "type": "Acrylique",
+              "name": "Rhinox Hide",
+              "code": null,
+              "hex": "#47291B",
+              "mention_context": "Alternative évoquée (25:24–25:40)."
+            }
+          ],
+          "dilution": null,
+          "tools": [
+            "Petit pinceau fin"
+          ],
+          "duration": null,
+          "tips": [
+            "Transformer un accident de peinture en chipping volontaire (25:48).",
+            "Rester sobre : il doit s'empêcher d'en faire partout (25:56)."
+          ]
+        },
+        {
+          "order": 5,
+          "title": "Liserés Wraithbone sur les arêtes",
+          "text": "Finalement, Henry ajoute quelques liserés au Wraithbone sur les arêtes (il y en a peu, beaucoup de panneaux étant plats), par petites touches (« tippy taps »). Cela fait liseré et, en même temps, donne l'impression de petits dégâts de bataille. Aussi efficace sur la tête.",
+          "timestamp": "27:57",
+          "timestamp_end": "28:28",
+          "paints": [
+            {
+              "brand": "Citadel",
+              "type": "Acrylique",
+              "name": "Wraithbone",
+              "code": null,
+              "hex": "#DBD1B2",
+              "mention_context": "Petites touches sur les arêtes (28:11)."
+            }
+          ],
+          "dilution": null,
+          "tools": [
+            "Pinceau fin"
+          ],
+          "duration": null,
+          "tips": [
+            "Les touches irrégulières servent à la fois de liseré et de dégâts de combat (28:11–28:20)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "echappements",
+      "name": "Échappements (acier rouillé)",
+      "name_en": "Exhausts (rusty steel)",
+      "description": "Trois étapes : Rhinox Hide tamponné, brun plus clair à l'éponge, lavis d'huile Light Rust dans les creux.",
+      "paints": [
+        {
+          "brand": "Citadel",
+          "type": "Acrylique",
+          "name": "Rhinox Hide",
+          "code": null,
+          "hex": "#47291B",
+          "mention_context": "Base."
+        },
+        {
+          "brand": "Citadel",
+          "type": "Acrylique",
+          "name": "Mournfang Brown",
+          "code": null,
+          "hex": "#5E2F1C",
+          "mention_context": "Éponge."
+        },
+        {
+          "brand": "Abteilung 502",
+          "type": "Huile",
+          "name": "Light Rust",
+          "code": "AKABT060",
+          "hex": "#9E3E16",
+          "mention_context": "Lavis."
+        }
+      ],
+      "tools": [
+        "Éponge",
+        "Pinceau"
+      ],
+      "steps": [
+        {
+          "order": 1,
+          "title": "Rhinox Hide en stippling",
+          "text": "Pour les échappements, de la couleur supplémentaire : vieux métal rouillé, comme ceux de sa camionnette. Il prend un brun sombre (Rhinox Hide) qu'il tamponne pour de la texture.",
+          "timestamp": "26:03",
+          "timestamp_end": "26:32",
+          "paints": [
+            {
+              "brand": "Citadel",
+              "type": "Acrylique",
+              "name": "Rhinox Hide",
+              "code": null,
+              "hex": "#47291B",
+              "mention_context": "Brun sombre en stippling (26:19)."
+            }
+          ],
+          "dilution": null,
+          "tools": [
+            "Pinceau pour stippling"
+          ],
+          "duration": null,
+          "tips": []
+        },
+        {
+          "order": 2,
+          "title": "Brun plus clair et orangé à l'éponge",
+          "text": "Il prend ensuite un brun plus clair et plus orangé (« Frank Brown » dans les sous-titres ; probablement Mournfang Brown) et l'applique à l'éponge pour représenter de l'acier rouillé. Peu de peinture sur l'éponge : on appuie doucement, juste assez pour marquer, sans grosses taches.",
+          "timestamp": "26:32",
+          "timestamp_end": "27:02",
+          "paints": [
+            {
+              "brand": "Citadel",
+              "type": "Acrylique",
+              "name": "Mournfang Brown",
+              "code": null,
+              "hex": "#5E2F1C",
+              "mention_context": "Brun plus clair et orangé, à l'éponge (26:32–26:46) — identification probable, non certaine."
+            }
+          ],
+          "dilution": null,
+          "tools": [
+            "Éponge"
+          ],
+          "duration": null,
+          "tips": [
+            "Très peu de peinture sur l'éponge, sans appuyer fort (26:39–26:46)."
+          ]
+        },
+        {
+          "order": 3,
+          "title": "Lavis d'huile Light Rust dans les creux",
+          "text": "Enfin un petit lavis d'huile Light Rust dans quelques creux. Burnt Sienna conviendrait très bien, c'est une couleur courante dans les huiles. En trois étapes seulement, c'est très efficace.",
+          "timestamp": "27:02",
+          "timestamp_end": "27:25",
+          "paints": [
+            {
+              "brand": "Abteilung 502",
+              "type": "Huile",
+              "name": "Light Rust",
+              "code": "AKABT060",
+              "hex": "#9E3E16",
+              "mention_context": "Lavis d'huile dans les creux (27:02–27:17)."
+            }
+          ],
+          "dilution": null,
+          "tools": [
+            "Pinceau"
+          ],
+          "duration": null,
+          "tips": [
+            "Équivalent : Burnt Sienna (27:09)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lentilles",
+      "name": "Lentilles / yeux",
+      "name_en": "Lenses",
+      "description": "Argent très brillant, puis Tamiya Clear Red au pinceau en deux couches.",
+      "paints": [
+        {
+          "brand": "Vallejo Model Air",
+          "type": "Metallique",
+          "name": "Steel",
+          "code": "71.065",
+          "hex": "#BBBBC7",
+          "mention_context": "Base."
+        },
+        {
+          "brand": "Tamiya",
+          "type": "Acrylique",
+          "name": "Clear Red",
+          "code": "X-27",
+          "hex": "#ED1C24",
+          "mention_context": "Couches de Clear Red."
+        }
+      ],
+      "tools": [
+        "Pinceau fin"
+      ],
+      "steps": [
+        {
+          "order": 1,
+          "title": "Lentilles : argent brillant puis Tamiya Clear Red",
+          "text": "Une de ses façons favorites de peindre les lentilles : un argent très brillant en couche pleine (Vallejo Model Air Steel ; un « Chrome » serait parfait), puis le Tamiya Clear Red au pinceau par-dessus. Habituellement il ne brosse jamais les Tamiya, mais les clears marchent très bien ainsi. Une fois sec, une seconde couche pour plus de profondeur. Rapide et très efficace à cette taille.",
+          "timestamp": "28:28",
+          "timestamp_end": "29:23",
+          "paints": [
+            {
+              "brand": "Vallejo Model Air",
+              "type": "Metallique",
+              "name": "Steel",
+              "code": "71.065",
+              "hex": "#BBBBC7",
+              "mention_context": "Argent brillant (28:45)."
+            },
+            {
+              "brand": "Tamiya",
+              "type": "Acrylique",
+              "name": "Clear Red",
+              "code": "X-27",
+              "hex": "#ED1C24",
+              "mention_context": "Au pinceau, deux couches (28:53–29:15)."
+            }
+          ],
+          "dilution": null,
+          "tools": [
+            "Pinceau fin"
+          ],
+          "duration": null,
+          "tips": [
+            "Un « Chrome » convient aussi à la place du Steel (28:45).",
+            "Les Tamiya Clear fonctionnent très bien au pinceau, contrairement aux autres Tamiya (29:01–29:08)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bouclier-ionique",
+      "name": "Bouclier ionique (métal différent)",
+      "name_en": "Ion shield metal",
+      "description": "Gunmetal Grey puis éponge de Dark Aluminium, pour un métal clairement distinct du squelette ; lavis général de Sepia ensuite.",
+      "paints": [
+        {
+          "brand": "Vallejo Metal Color",
+          "type": "Metallique",
+          "name": "Gunmetal Grey",
+          "code": "77.720",
+          "hex": "#737373",
+          "mention_context": "Base."
+        },
+        {
+          "brand": "Vallejo Metal Color",
+          "type": "Metallique",
+          "name": "Dark Aluminium",
+          "code": "77.703",
+          "hex": "#949496",
+          "mention_context": "Éponge."
+        }
+      ],
+      "tools": [
+        "Éponge"
+      ],
+      "steps": [
+        {
+          "order": 1,
+          "title": "Gunmetal Grey puis éponge Dark Aluminium",
+          "text": "Pour le bouclier ionique, Henry veut un métal différent du squelette : celui-ci est entretenu autrement, il ne sera pas simplement graissé et laissé. Base argent foncé Gunmetal Grey, puis éponge d'un argent plus clair (Dark Aluminium) pour la texture et les hautes lumières. Une fois sec, il lave au Sepia à l'huile (voir étapes communes).",
+          "timestamp": "29:23",
+          "timestamp_end": "30:06",
+          "paints": [
+            {
+              "brand": "Vallejo Metal Color",
+              "type": "Metallique",
+              "name": "Gunmetal Grey",
+              "code": "77.720",
+              "hex": "#737373",
+              "mention_context": "Argent sombre en base (29:39)."
+            },
+            {
+              "brand": "Vallejo Metal Color",
+              "type": "Metallique",
+              "name": "Dark Aluminium",
+              "code": "77.703",
+              "hex": "#949496",
+              "mention_context": "Éponge d'argent clair (29:46)."
+            }
+          ],
+          "dilution": null,
+          "tools": [
+            "Éponge"
+          ],
+          "duration": null,
+          "tips": [
+            "Les noms exacts importent peu : un argent sombre et un argent clair à l'éponge (29:46)."
+          ]
+        }
+      ]
+    }
+  ],
+  "overview": "**Henry (Cult of Paint)** peint un **Knight Lancer plastique** (GW) aux couleurs de **House Malinax** (Horus Heresy), en mode **army painting** : quelques zones à réussir vraiment (l'armure et le squelette), des choix de teintes inhabituels, et le tout en une semaine environ.\n\nIl commence par un montage avec légère repose (languettes coupées, jambe levée) et un socle avec tête de Titan, puis traite les zones une à une :\n- **Squelette** : métal noir et gras (sous-couche noire + Vallejo Metal Color Exhaust Manifold + Black Legion en **stippling**), Contrasts rouge et vert pulvérisés, vernis brillant, lavis d'émail **AK Winter Streaking Grime** essuyé à l'éponge au **mineral spirits**, vernis satiné, pistons à l'émail Fresh Engine Oil ;\n- **Panneaux rouges** : préombre Tamiya XF-2, Contrast Flesh Tearers Red, couches de Tamiya Clear Red ;\n- **Bronze patiné** (pièces « techy ») : Decayed Metal, lavis lourds Agrax/Terradon puis huiles Sepia et Turquoise Lights (vert-de-gris), brossage à sec Thrash Metal ;\n- **Armure principale beige** : Tamiya Flat Earth puis Wooden Deck Tan, **filtrage par points d'huile Abteilung 502** (Ochre, Buff, Light Flesh Tone), estompage au mineral spirits, ombres/crasse à l'huile **Sepia** plumée puis polie ;\n- **Garnitures** noir mat avec vernis Lucky mat, Sepia, léger chipping Dark Rust et liserés Wraithbone ; **échappements** rouillés ; **lentilles** argent + Tamiya Clear Red ; **bouclier ionique** Gunmetal Grey + éponge Dark Aluminium.\n\nPhilosophie : peu de peintures, pas d'OSL, peu de chipping, effets obtenus à l'huile ; l'important est de peindre comme on aime.",
+  "chapters": [
+    {
+      "time": "00:00",
+      "title": "Intro — Knight Lancer plastique pour House Malinax, philosophie « army painting »"
+    },
+    {
+      "time": "01:30",
+      "title": "Montage et repose : languettes coupées, jambe levée, colle extra fine Tamiya"
+    },
+    {
+      "time": "02:41",
+      "title": "Socle : tête de Titan Reaver (kit Lord Solar Leontus)"
+    },
+    {
+      "time": "04:57",
+      "title": "Squelette : métal noir et gras, sous-couche + Exhaust Manifold + Black Legion en stippling"
+    },
+    {
+      "time": "06:33",
+      "title": "Contrasts rouge (Flesh Tearers) et vert (Dark Angels) vaporisés dans le métal"
+    },
+    {
+      "time": "07:45",
+      "title": "Quelques tuyaux en Corvus Black et rouge, pistons argent"
+    },
+    {
+      "time": "08:49",
+      "title": "Vernis polyuréthane brillant à l'aérographe"
+    },
+    {
+      "time": "09:29",
+      "title": "Lavis Winter Streaking Grime puis essuyage à l'éponge (mineral spirits)"
+    },
+    {
+      "time": "11:49",
+      "title": "Vernis satiné sur le squelette"
+    },
+    {
+      "time": "12:13",
+      "title": "Panneaux rouges : préombre Tamiya XF-2, Flesh Tearers Red, Tamiya Clear Red"
+    },
+    {
+      "time": "13:57",
+      "title": "Parties techniques bronze : Decayed Metal, Agrax/Terradon, Sepia, Turquoise Lights, Thrash Metal"
+    },
+    {
+      "time": "15:30",
+      "title": "Armure principale : Tamiya Flat Earth puis Wooden Deck Tan"
+    },
+    {
+      "time": "16:28",
+      "title": "Filtrage par points d'huile (Ochre, Buff, Light Flesh Tone)"
+    },
+    {
+      "time": "17:26",
+      "title": "Estomper au pinceau biseauté et mineral spirits"
+    },
+    {
+      "time": "18:37",
+      "title": "Huile Sepia dans les creux, plumage et polissage à sec"
+    },
+    {
+      "time": "21:09",
+      "title": "Réflexion : peindre comme on aime, pas comme on te dit"
+    },
+    {
+      "time": "23:59",
+      "title": "Garnitures : noir mat, vernis Lucky mat, lavis Sepia, chipping Dark Rust"
+    },
+    {
+      "time": "26:03",
+      "title": "Échappements rouillés : Rhinox Hide, éponge brune, huile Light Rust"
+    },
+    {
+      "time": "27:25",
+      "title": "Pistons : émail Fresh Engine Oil ; liserés Wraithbone"
+    },
+    {
+      "time": "28:28",
+      "title": "Lentilles : argent brillant + Tamiya Clear Red"
+    },
+    {
+      "time": "29:23",
+      "title": "Bouclier ionique : Gunmetal Grey + éponge Dark Aluminium"
+    },
+    {
+      "time": "30:06",
+      "title": "Lavis Sepia général, chaînes de bijoutier, touches finales"
+    },
+    {
+      "time": "31:35",
+      "title": "Bilan : objectifs atteints, ce qu'il aurait fait avec plus de temps"
+    },
+    {
+      "time": "33:40",
+      "title": "Décalques, état d'esprit army painting, outro"
+    }
+  ],
+  "tools": [
+    "Aérographe Harder & Steenbeck Infinity Signature Series, buse/aiguille 0,4 mm, 25–30 PSI",
+    "Très gros pinceau à brossage à sec (stippling du squelette)",
+    "Éponge à maquillage douce (essuyage du lavis AK, texture sur échappements et bouclier)",
+    "Pinceau doux en biseau (wedge) et pinceau très doux presque sec (filtrage et polissage des huiles)",
+    "Mineral spirits / white spirit, godet, papier absorbant",
+    "Colle plastique extra fine Tamiya (application au pinceau, capillarité)",
+    "Chaîne de bijoutier (fanion du bassin)"
+  ],
+  "notes": "Fiche remplie à la main d'après la transcription fournie par Marc (`Technical/transcripts/0O6XU5VwxBQ.txt`), relue intégralement. Les sous-titres sont des auto-captions ; corrections de noms : agric shade → Agrax Earthshade ; pterodon turquoise → Terradon Turquoise ; absolute / abdomen 502 → Abteilung 502 ; Flash terror's red → Flesh Tearers Red ; Leo model air steel → Vallejo Model Air Steel ; wooden dectan → Tamiya Wooden Deck Tan ; Tamiya xf2 → XF-2 Flat White ; winter streak and grime → AK Interactive Winter Streaking Grime (AK014) ; serastus / cesarean → House Cerastus ; hard & steam back → Harder & Steenbeck ; sepra / sepio → Sepia ; « Leonardas » → Lord Solar Leontus.\n\n**Incertitudes à garder en tête :**\n- **Khorne Red** : l'auteur dit « corn red » puis se demande si c'était Mephiston Red ; Khorne Red retenu d'après la liste de la description (Marc).\n- **Dark Angels Green** : le Contrast vert n'est pas nommé à voix haute (« a green ») ; nom pris dans la liste de la description.\n- **Light Flesh Tone** : jamais nommé ; déduit de « that slightly lighter color as well » (17:08), à côté d'Ochre et Buff.\n- **Vallejo Model Color Black** : jamais nommé ; déduit du « simple matte black trim » (24:13).\n- **Petroleum Grey (Scale75)** : présent dans la liste de la description, mais pas dans la transcription ; usage non localisé.\n- **Dark Rust** : à 25:24, l'ASR dit « Panzer Aces dark rusts » alors que la liste de la description ne cite que Abteilung 502 Dark Rust ; on a gardé Abteilung 502 (aussi cité à 30:55). Panzer Aces est une vraie marque, donc une confusion de marque reste possible.\n- **Mournfang Brown** : « more Frank Brown » (26:32) → probablement Mournfang Brown, non confirmé.\n- **Engine Grime** : « engine grease as an oil » (30:55) → probablement AK Engine Grime (AK082) ; AK n'a pas de produit « Engine Grease » dans cette gamme.\n- **Winter Streaking Grime** : AK le décrit comme un gris clair, l'auteur dit que c'est « green » ; le hex #4B4515 vient d'un swatch communautaire (olive foncé).\n- **Lucky Varnish Matt** (A.MIG-2055) : déduit de « lucky matte varnish » et de « I didn't go ultra matte ». X-27 Clear Red et X-20A : références déduites des noms.\n- **Black Legion** : Contrast chez Citadel, cohérent avec « black contrast paint » (05:45). Les hex sont des approximations (catalogues communautaires)."
+}

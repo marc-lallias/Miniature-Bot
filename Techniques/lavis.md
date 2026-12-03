@@ -26,6 +26,7 @@ Dans [[Videos/Huiles - 3 techniques de fondu (bleu vs vert)]], la méthode « oi
 <!-- BEGIN GENERATED -->
 ## Vidéos qui utilisent cette technique
 
+- [[Videos/Knight Lancer House Malinax en army painting (squelette gras, armure filtrée à l'huile)]]
 - [[Videos/Filtre à points d'huile et pin wash - Cult of Paint]]
 - [[Videos/Plasma en 3 étapes sans aéro (Zero Skill)]]
 - [[Videos/Huiles - 3 techniques de fondu (bleu vs vert)]]

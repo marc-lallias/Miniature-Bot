@@ -24,5 +24,6 @@ Ligne claire tracée sur les arêtes pour faire lire les volumes, typique des fi
 <!-- BEGIN GENERATED -->
 ## Vidéos qui utilisent cette technique
 
+- [[Videos/Knight Lancer House Malinax en army painting (squelette gras, armure filtrée à l'huile)]]
 - [[Videos/Plasma en 3 étapes sans aéro (Zero Skill)]]
 <!-- END GENERATED -->

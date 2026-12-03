@@ -19,5 +19,5 @@ Application par petits points ou tamponnages pour texturer (peau, pierre, corros
 <!-- BEGIN GENERATED -->
 ## Vidéos qui utilisent cette technique
 
-_Aucune vidéo indexée pour le moment._
+- [[Videos/Knight Lancer House Malinax en army painting (squelette gras, armure filtrée à l'huile)]]
 <!-- END GENERATED -->

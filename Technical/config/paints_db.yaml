@@ -1580,8 +1580,8 @@ paints:
 - brand: Scale75
   name: Petroleum Grey
   type: Acrylique
-  range: null
-  hex: 4A5050
+  range: Scale Color
+  hex: 554D4B
   hex_approximate: true
   code: null
   aliases:
@@ -1823,13 +1823,14 @@ paints:
   - chaos black spray
 - brand: Citadel
   name: Wraithbone
-  type: Primer
-  range: Primer
-  hex: D8CDB0
+  type: Acrylique
+  range: Base
+  hex: DBD1B2
   hex_approximate: true
   code: null
   aliases:
   - wraith bone
+  - wraithbone spray
 - brand: Vallejo
   name: Black Primer
   type: Primer
@@ -1948,3 +1949,222 @@ paints:
   - ammo thinner
   - animal thinners
   - other less thinner
+- brand: Citadel
+  name: Black Legion
+  type: Contrast
+  range: Contrast
+  hex: '232324'
+  hex_approximate: true
+  code: null
+  aliases:
+  - black legion contrast
+- brand: Vallejo Model Air
+  name: Steel
+  type: Metallique
+  range: Model Air
+  hex: BBBBC7
+  hex_approximate: true
+  code: '71.065'
+  aliases:
+  - model air steel
+  - leo model air steel
+- brand: Vallejo Metal Color
+  name: Exhaust Manifold
+  type: Metallique
+  range: Metal Color
+  hex: 7D7D7B
+  hex_approximate: true
+  code: '77.723'
+  aliases:
+  - metal color exhaust manifold
+- brand: Vallejo Metal Color
+  name: Dark Aluminium
+  type: Metallique
+  range: Metal Color
+  hex: '949496'
+  hex_approximate: true
+  code: '77.703'
+  aliases:
+  - dark aluminum
+  - metal color dark aluminium
+- brand: Vallejo Metal Color
+  name: Gunmetal Grey
+  type: Metallique
+  range: Metal Color
+  hex: '737373'
+  hex_approximate: true
+  code: '77.720'
+  aliases:
+  - gunmetal gray
+  - metal color gunmetal grey
+- brand: Scale75
+  name: Decayed Metal
+  type: Metallique
+  range: Metal N' Alchemy
+  hex: 5D4038
+  hex_approximate: true
+  code: null
+  aliases: []
+- brand: Scale75
+  name: Thrash Metal
+  type: Metallique
+  range: Metal N' Alchemy
+  hex: '544943'
+  hex_approximate: true
+  code: null
+  aliases:
+  - thrash metal
+- brand: Abteilung 502
+  name: Sepia
+  type: Huile
+  range: Oil
+  hex: 1D1612
+  hex_approximate: true
+  code: AKABT002
+  aliases:
+  - sepia oil
+  - sepra
+  - sepio
+- brand: Abteilung 502
+  name: Turquoise Lights
+  type: Huile
+  range: Oil
+  hex: 00927B
+  hex_approximate: true
+  code: AKABT515
+  aliases:
+  - turquoise light
+- brand: Abteilung 502
+  name: Dark Rust
+  type: Huile
+  range: Oil
+  hex: 47261C
+  hex_approximate: true
+  code: AKABT070
+  aliases:
+  - burnt sienna
+  - dark rusts
+- brand: Abteilung 502
+  name: Light Rust
+  type: Huile
+  range: Oil
+  hex: 9E3E16
+  hex_approximate: true
+  code: AKABT060
+  aliases:
+  - red ochre
+- brand: Abteilung 502
+  name: Ochre
+  type: Huile
+  range: Oil
+  hex: C27D18
+  hex_approximate: true
+  code: AKABT610
+  aliases:
+  - ocher
+- brand: Abteilung 502
+  name: Buff
+  type: Huile
+  range: Oil
+  hex: D4BB98
+  hex_approximate: true
+  code: AKABT035
+  aliases: []
+- brand: Abteilung 502
+  name: Light Flesh Tone
+  type: Huile
+  range: Oil
+  hex: FBD5BA
+  hex_approximate: true
+  code: AKABT135
+  aliases: []
+- brand: Tamiya
+  name: Flat White
+  type: Acrylique
+  range: XF
+  hex: F0F0F0
+  hex_approximate: true
+  code: XF-2
+  aliases:
+  - xf2
+  - xf-2
+- brand: Tamiya
+  name: Flat Earth
+  type: Acrylique
+  range: XF
+  hex: '994930'
+  hex_approximate: true
+  code: XF-52
+  aliases:
+  - xf52
+  - xf-52
+- brand: Tamiya
+  name: Wooden Deck Tan
+  type: Acrylique
+  range: XF
+  hex: C8A870
+  hex_approximate: true
+  code: XF-78
+  aliases:
+  - wooden dectan
+  - xf78
+  - xf-78
+- brand: Tamiya
+  name: Clear Red
+  type: Acrylique
+  range: X
+  hex: ED1C24
+  hex_approximate: true
+  code: X-27
+  aliases:
+  - x27
+  - x-27
+  - tamiya clear red
+- brand: Tamiya
+  name: Acrylic Thinner X-20A
+  type: Medium
+  range: Thinner
+  hex: null
+  hex_approximate: true
+  code: X-20A
+  aliases:
+  - x20a
+  - x-20a
+  - tamiya thinner
+- brand: AK Interactive
+  name: Fresh Engine Oil
+  type: Wash
+  range: Enamel Effects
+  hex: 413C36
+  hex_approximate: true
+  code: AK084
+  aliases:
+  - engine oil
+- brand: AK Interactive
+  name: Engine Grime
+  type: Wash
+  range: Enamel Effects
+  hex: 413C36
+  hex_approximate: true
+  code: AK082
+  aliases:
+  - engine grease
+- brand: AK Interactive
+  name: Winter Streaking Grime
+  type: Wash
+  range: Enamel Effects
+  hex: 4B4515
+  hex_approximate: true
+  code: AK014
+  aliases:
+  - winter streak and grime
+- brand: AMMO by MIG
+  name: Lucky Varnish Matt
+  type: Vernis
+  range: Auxiliary
+  hex: null
+  hex_approximate: true
+  code: A.MIG-2055
+  aliases:
+  - lucky varnish
+  - lucky matte varnish

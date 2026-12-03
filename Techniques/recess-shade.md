@@ -18,5 +18,6 @@ On applique l'ombre uniquement dans les recoins (pin wash ou pinceau fin) pour g
 <!-- BEGIN GENERATED -->
 ## Vidéos qui utilisent cette technique
 
+- [[Videos/Knight Lancer House Malinax en army painting (squelette gras, armure filtrée à l'huile)]]
 - [[Videos/Filtre à points d'huile et pin wash - Cult of Paint]]
 <!-- END GENERATED -->

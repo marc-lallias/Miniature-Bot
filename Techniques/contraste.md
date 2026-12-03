@@ -23,5 +23,6 @@ Peintures auto-ombrantes (Contrast, Speedpaint, Xpress, etc.) : un passage se d�
 <!-- BEGIN GENERATED -->
 ## Vidéos qui utilisent cette technique
 
+- [[Videos/Knight Lancer House Malinax en army painting (squelette gras, armure filtrée à l'huile)]]
 - [[Videos/Os, cornes et défenses - Cult of Paint]]
 <!-- END GENERATED -->

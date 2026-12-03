@@ -19,5 +19,5 @@ Peinture très diluée, appliquée en voiles transparents pour teinter, unifier 
 <!-- BEGIN GENERATED -->
 ## Vidéos qui utilisent cette technique
 
-_Aucune vidéo indexée pour le moment._
+- [[Videos/Knight Lancer House Malinax en army painting (squelette gras, armure filtrée à l'huile)]]
 <!-- END GENERATED -->

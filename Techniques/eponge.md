@@ -19,5 +19,5 @@ Tamponnage à l'éponge pour texture, écaillage ou mousse/lichens, en contrôla
 <!-- BEGIN GENERATED -->
 ## Vidéos qui utilisent cette technique
 
-_Aucune vidéo indexée pour le moment._
+- [[Videos/Knight Lancer House Malinax en army painting (squelette gras, armure filtrée à l'huile)]]
 <!-- END GENERATED -->

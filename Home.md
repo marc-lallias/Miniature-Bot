@@ -23,13 +23,19 @@ Choisis une chaîne, puis une vidéo (titre + court résumé) pour ouvrir la fic
 
 ### [[Channels/Cult of Paint]]
 
-2 tutoriels indexés.
+3 tutoriels indexés.
 
 #### [[Videos/Filtre à points d'huile et pin wash - Cult of Paint]]
 
 <img src="Videos/attachments/DEU38NDR-0E.jpg" alt="Filtre à points d&#x27;huile et pin wash - Cult of Paint" width="320">
 
 Henry applique un oil dot filtering puis un pin wash sur un Fellblade Space Marine en schéma Death Guard de l'Hérésie, dans le cadre du Super Heavy challenge.
+
+#### [[Videos/Knight Lancer House Malinax en army painting (squelette gras, armure filtrée à l'huile)]]
+
+<img src="Videos/attachments/0O6XU5VwxBQ.jpg" alt="Knight Lancer House Malinax en army painting (squelette gras, armure filtrée à l&#x27;huile)" width="320">
+
+Henry (Cult of Paint) peint un Knight Lancer House Malinax en army painting : squelette noir et gras (Exhaust Manifold + Black Legion en stippling, Contrasts rouge/vert, lavis AK Winter Streaking Grime essuyé au mineral spirits), panneaux rouges Tamiya + Clear Red, bronze patiné, et armure beige Tamiya filtrée par points d'huile Abteilung 502 puis ombrée à la Sepia. Garnitures noir mat, échappements rouillés, lentilles argent + Clear Red.
 
 #### [[Videos/Os, cornes et défenses - Cult of Paint]]
 

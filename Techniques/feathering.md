@@ -19,5 +19,6 @@ D'après la vidéo Grimdark Compendium (*Miniature Painting with Oils*, [[Videos
 <!-- BEGIN GENERATED -->
 ## Vidéos qui utilisent cette technique
 
+- [[Videos/Knight Lancer House Malinax en army painting (squelette gras, armure filtrée à l'huile)]]
 - [[Videos/Huiles - 3 techniques de fondu (bleu vs vert)]]
 <!-- END GENERATED -->

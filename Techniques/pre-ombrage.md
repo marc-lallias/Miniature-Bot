@@ -19,5 +19,5 @@ On pose ombres et lumières (souvent à l'aérographe) avant les couleurs locale
 <!-- BEGIN GENERATED -->
 ## Vidéos qui utilisent cette technique
 
-_Aucune vidéo indexée pour le moment._
+- [[Videos/Knight Lancer House Malinax en army painting (squelette gras, armure filtrée à l'huile)]]
 <!-- END GENERATED -->
