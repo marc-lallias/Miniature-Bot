@@ -110,6 +110,8 @@ class PaintEntry:
     range: str | None = None
     aliases: list[str] = field(default_factory=list)
     patterns: list[re.Pattern] = field(default_factory=list)
+    wheel_group: str | None = None  # optional override: aerographe | huile | acrylique | email
+    airbrush: bool = False
 
 
 @dataclass
@@ -151,6 +153,8 @@ def load_paint_db(path: Path | None = None) -> PaintDB:
             code=raw.get("code"),
             range=raw.get("range"),
             aliases=list(raw.get("aliases") or []),
+            wheel_group=raw.get("wheel_group") or raw.get("application") or raw.get("category"),
+            airbrush=bool(raw.get("airbrush")),
         )
         phrases = [entry.name, *entry.aliases]
         entry.patterns = [_word_re(ph) for ph in phrases if normalize(ph)]

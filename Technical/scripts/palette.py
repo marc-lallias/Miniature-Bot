@@ -57,9 +57,122 @@ HEX_SOURCE_LABELS = {
 FILTERS = [
     ("toutes", "Toutes"),
     ("possedees", "Possédées"),
-    ("vues", "Vues en vidéo"),
+    ("pas-possedees", "Pas possédées"),
     ("a-acheter", "À acheter"),
+    ("vues", "Vues en vidéo"),
 ]
+
+# Categories on the color wheel (application), distinct from paint `type`.
+WHEEL_GROUPS = [
+    ("aerographe", "Aérographe"),
+    ("huile", "Huile"),
+    ("acrylique", "Acrylique"),
+    ("email", "Émail"),
+]
+WHEEL_GROUP_LABEL = dict(WHEEL_GROUPS)
+# Always shown; "email" is added only when at least one paint classifies there.
+CORE_WHEEL_GROUPS = ("aerographe", "huile", "acrylique")
+# Statuses that get a category breakdown in Nuancier.md (owned vs not owned).
+SPLIT_FILTERS = ("possedees", "pas-possedees")
+
+WHEEL_GROUP_ALIASES = {
+    "aerographe": "aerographe",
+    "aerograph": "aerographe",
+    "aero": "aerographe",
+    "airbrush": "aerographe",
+    "air": "aerographe",
+    "huile": "huile",
+    "oil": "huile",
+    "acrylique": "acrylique",
+    "acrylic": "acrylique",
+    "email": "email",
+    "enamel": "email",
+    "autres": "email",
+    "autre": "email",
+    "other": "email",
+    "others": "email",
+}
+
+AIRBRUSH_BRANDS = {
+    "vallejo model air",
+    "vallejo game air",
+    "vallejo metal color",
+    "tamiya",
+    "kaleido colorworks",
+}
+AIRBRUSH_RANGES = {
+    "model air",
+    "game air",
+    "metal color",
+    "metal colors",
+    "metal n color",
+    "air",
+    "xf",
+    "x",
+}
+
+
+def normalize_wheel_group(value: Any) -> str | None:
+    if value is None:
+        return None
+    return WHEEL_GROUP_ALIASES.get(normalize(str(value)))
+
+
+def infer_wheel_group(
+    brand: str | None,
+    typ: str | None,
+    range_: str | None,
+    *,
+    explicit: Any = None,
+    airbrush: Any = None,
+    application: Any = None,
+    category: Any = None,
+) -> str:
+    """Classify a paint for the nuancier: aerographe | huile | acrylique | email.
+
+    An explicit ``wheel_group`` / ``application`` / ``category`` wins, then
+    ``airbrush: true``, then smart defaults from type, brand and line so new
+    catalogue entries classify without a manual field.
+    """
+    for cand in (explicit, application, category):
+        hit = normalize_wheel_group(cand)
+        if hit:
+            return hit
+    if airbrush is True or (isinstance(airbrush, str) and normalize(airbrush) in {"true", "yes", "1"}):
+        return "aerographe"
+
+    typ_n = normalize(typ or "")
+    if typ_n in {"huile", "oil"}:
+        return "huile"
+    if typ_n in {"email", "enamel"}:
+        return "email"
+
+    rng_n = normalize(range_ or "")
+    if typ_n == "wash" and rng_n and ("enamel" in rng_n or "email" in rng_n):
+        return "email"
+
+    if normalize(brand or "") in AIRBRUSH_BRANDS:
+        return "aerographe"
+    if rng_n in AIRBRUSH_RANGES or rng_n.endswith(" air"):
+        return "aerographe"
+    return "acrylique"
+
+
+def active_wheel_groups(items: list[dict[str, Any]]) -> list[str]:
+    """Core groups, plus Émail when at least one paint would otherwise vanish."""
+    groups = list(CORE_WHEEL_GROUPS)
+    if any(it.get("wheel_group") == "email" for it in items):
+        groups.append("email")
+    return groups
+
+
+EMPTY_FILTER = {
+    "toutes": "Aucune peinture",
+    "possedees": "Aucune peinture possédée pour l'instant",
+    "pas-possedees": "Aucune peinture non possédée pour l'instant",
+    "a-acheter": "Aucune peinture à acheter pour l'instant",
+    "vues": "Aucune peinture vue en vidéo",
+}
 
 # --------------------------------------------------------------------------- config
 
@@ -283,6 +396,7 @@ class Context:
                 "key": key, "brand": e.brand, "name": e.name, "type": e.type, "code": e.code,
                 "range": e.range, "hex": norm_hex(e.hex), "hex_source": "db" if e.hex else None,
                 "in_db": True, "owned": None, "wishlist": None, "videos": [],
+                "wheel_group_explicit": e.wheel_group, "airbrush_flag": e.airbrush,
             }
 
         for doc in docs:
@@ -297,6 +411,7 @@ class Context:
                         "type": p.get("type") or "Acrylique", "code": p.get("code"), "range": None,
                         "hex": norm_hex(p.get("hex")), "hex_source": "video" if norm_hex(p.get("hex")) else None,
                         "in_db": False, "owned": None, "wishlist": None, "videos": [],
+                        "wheel_group_explicit": None, "airbrush_flag": False,
                     }
                 if not it["hex"] and norm_hex(p.get("hex")):
                     it["hex"], it["hex_source"] = norm_hex(p.get("hex")), "video"
@@ -313,6 +428,7 @@ class Context:
                     "type": o.get("type") or "Acrylique", "code": o.get("code"), "range": None,
                     "hex": ohex, "hex_source": (o.get("hex_source") or "manuel") if ohex else None,
                     "in_db": False, "owned": None, "wishlist": None, "videos": [],
+                        "wheel_group_explicit": None, "airbrush_flag": False,
                 }
             elif ohex and (o.get("hex_source") == "manuel" or not it["hex"]):
                 it["hex"], it["hex_source"] = ohex, o.get("hex_source") or "manuel"
@@ -332,6 +448,7 @@ class Context:
                     "type": w.get("type") or "Acrylique", "code": w.get("code"), "range": None,
                     "hex": whex, "hex_source": (w.get("hex_source") or "manuel") if whex else None,
                     "in_db": False, "owned": None, "wishlist": None, "videos": [],
+                        "wheel_group_explicit": None, "airbrush_flag": False,
                 }
             elif whex and (w.get("hex_source") == "manuel" or not it["hex"]):
                 it["hex"], it["hex_source"] = whex, w.get("hex_source") or "manuel"
@@ -364,18 +481,27 @@ class Context:
                     stem, n = f"{owned_stem(it.get('brand'), it['name'])} ({n})", n + 1
                 used_wish_stems.add(stem.lower())
                 it["wishlist_stem"] = stem
+            it["wheel_group"] = infer_wheel_group(
+                it.get("brand"), it.get("type"), it.get("range"),
+                explicit=it.get("wheel_group_explicit"),
+                airbrush=it.get("airbrush_flag"),
+            )
 
     # -- views
-    def wheel_items(self, flt: str) -> list[dict[str, Any]]:
+    def wheel_items(self, flt: str, group: str | None = None) -> list[dict[str, Any]]:
         out = []
         for it in self.items.values():
             if it["excluded"]:
                 continue
             if flt == "possedees" and it["owned"] is None:
                 continue
+            if flt == "pas-possedees" and it["owned"] is not None:
+                continue
             if flt == "vues" and not it["videos"]:
                 continue
             if flt == "a-acheter" and it["wishlist"] is None:
+                continue
+            if group and group not in (None, "", "tous") and it.get("wheel_group") != group:
                 continue
             out.append(it)
         return sorted(out, key=lambda i: (normalize(i.get("brand") or "~"), normalize(i["name"])))
@@ -971,20 +1097,102 @@ def _paint_table(ctx: Context, items: list[dict[str, Any]], hex_notes, type_note
     return rows
 
 
+def _combo_empty_msg(flt: str, group: str) -> str:
+    return (
+        f"Aucune peinture dans cette combinaison "
+        f"({dict(FILTERS)[flt]} + {WHEEL_GROUP_LABEL[group]})"
+    )
+
+
+def _counts_line(items: list[dict[str, Any]], groups: list[str]) -> str:
+    n = len(items)
+    noun = "peinture" if n == 1 else "peintures"
+    bits = [
+        f"{WHEEL_GROUP_LABEL[g]} {sum(1 for i in items if i.get('wheel_group') == g)}"
+        for g in groups
+    ]
+    return f"{n} {noun} — " + " · ".join(bits) + "."
+
+
+def _append_table(
+    lines: list[str],
+    items: list[dict[str, Any]],
+    ctx: "Context",
+    hex_notes: set[str],
+    type_notes: set[str],
+    collapse: bool,
+) -> None:
+    if not items:
+        return
+    table = _paint_table(ctx, items, hex_notes, type_notes)
+    if collapse:
+        lines += [f"> [!note]- Liste des {len(items)} peintures (clique pour déplier)"]
+        lines += [("> " + r) if r else ">" for r in table[:-1]]
+        lines.append("")
+    else:
+        lines += table
+
+
 def write_nuancier(ctx: Context, hex_notes: set[str], type_notes: set[str]) -> None:
     from render import frontmatter
 
     PAINTS_ATTACHMENTS_DIR.mkdir(parents=True, exist_ok=True)
+    all_items = ctx.wheel_items("toutes")
+    groups = active_wheel_groups(all_items)
     views = {f: ctx.wheel_items(f) for f, _ in FILTERS}
-    empty = {
-        "toutes": "Aucune peinture",
-        "possedees": "Aucune peinture possédée pour l'instant",
-        "vues": "Aucune peinture vue en vidéo",
-        "a-acheter": "Aucune peinture à acheter pour l'instant",
-    }
+    keep: set[str] = set()
+
+    def emit(filename: str, items: list[dict[str, Any]], title: str, empty_msg: str, mark_owned: bool) -> None:
+        svg = wheel_svg(items, title, empty_msg, mark_owned=mark_owned)
+        (PAINTS_ATTACHMENTS_DIR / filename).write_text(svg + "\n", encoding="utf-8")
+        keep.add(filename)
+
     for f, label in FILTERS:
-        svg = wheel_svg(views[f], f"Nuancier — {label} ({len(views[f])})", empty[f], mark_owned=f not in ("possedees", "a-acheter"))
-        (PAINTS_ATTACHMENTS_DIR / f"nuancier-{f}.svg").write_text(svg + "\n", encoding="utf-8")
+        mark = f not in ("possedees", "a-acheter")
+        emit(
+            f"nuancier-{f}.svg",
+            views[f],
+            f"Nuancier — {label} ({len(views[f])})",
+            EMPTY_FILTER[f],
+            mark,
+        )
+        if f not in SPLIT_FILTERS:
+            continue
+        for g in groups:
+            sub = ctx.wheel_items(f, g)
+            if not sub:
+                continue
+            gl = WHEEL_GROUP_LABEL[g]
+            emit(
+                f"nuancier-{f}-{g}.svg",
+                sub,
+                f"Nuancier — {label} · {gl} ({len(sub)})",
+                _combo_empty_msg(f, g),
+                mark,
+            )
+
+    for path in PAINTS_ATTACHMENTS_DIR.glob("nuancier-*.svg"):
+        if path.name not in keep:
+            path.unlink()
+
+    md_filters = [
+        ("possedees", "Possédées"),
+        ("pas-possedees", "Pas possédées"),
+        ("a-acheter", "À acheter"),
+        ("vues", "Vues en vidéo"),
+        ("toutes", "Toutes"),
+    ]
+    status_nav = " · ".join(f"[[#{label}|{label}]]" for _, label in md_filters)
+    cat_nav = []
+    for f, label in FILTERS:
+        if f not in SPLIT_FILTERS or not views[f]:
+            continue
+        for g in groups:
+            heading = f"{WHEEL_GROUP_LABEL[g]} ({label.lower()})"
+            cat_nav.append(f"[[#{heading}|{WHEEL_GROUP_LABEL[g]} · {label}]]")
+    cat_nav_line = ("Catégories : " + " · ".join(cat_nav)) if cat_nav else ""
+
+    email_note = " et **Émail**" if "email" in groups else ""
 
     lines = [
         frontmatter({"title": "Nuancier", "generated": True, "tags": ["paints", "nuancier"]}), "",
@@ -995,30 +1203,57 @@ def write_nuancier(ctx: Context, hex_notes: set[str], type_notes: set[str]) -> N
         "des neutres (centre) au foncé, au moyen, puis au clair (extérieur). Chaque case affiche son hex ; "
         "● = peinture possédée. Les tableaux sous chaque roue donnent le détail (pratique sur téléphone).",
         "",
-        "Filtres : [[#Vues en vidéo]] · [[#Possédées]] · [[#À acheter]] · [[#Toutes]]",
+        "Deux axes de lecture : le **statut** (Toutes, Possédées, Pas possédées, À acheter, Vues en vidéo) "
+        "et la **catégorie** (**Aérographe**, **Huile**, **Acrylique**"
+        f"{email_note}). Les émaux et effets (s'il y en a) vont dans Émail, rien n'est écarté. "
+        "Les sections Possédées et Pas possédées sont découpées par catégorie ; "
+        "une mention remplace la roue quand un groupe est vide.",
         "",
-        "> [!tip] Version interactive (clic sur une couleur → nom, marque, vidéos)",
-        "> Ouvre le fichier `Paints/Nuancier.html` du coffre dans un navigateur : "
-        "sur ordinateur, double-clic depuis le Finder / l'Explorateur. "
-        "Il marche hors ligne, sans rien installer.",
+        f"Statut : {status_nav}",
         "",
     ]
-    for f, label in [("vues", "Vues en vidéo"), ("possedees", "Possédées"), ("a-acheter", "À acheter"), ("toutes", "Toutes")]:
+    if cat_nav_line:
+        lines += [cat_nav_line, ""]
+    lines += [
+        "> [!tip] Version interactive (clic sur une couleur → nom, marque, catégorie, vidéos)",
+        "> Ouvre le fichier `Paints/Nuancier.html` du coffre dans un navigateur : "
+        "sur ordinateur, double-clic depuis le Finder / l'Explorateur. "
+        "Il marche hors ligne, sans rien installer. "
+        "Les filtres Statut et Catégorie se combinent (ex. Pas possédées + Huile).",
+        "",
+    ]
+
+    for f, label in md_filters:
         items = views[f]
-        lines += [f"## {label}", "", f"![[Paints/attachments/nuancier-{f}.svg]]", ""]
-        table = _paint_table(ctx, items, hex_notes, type_notes)
-        if f == "toutes" and items:
-            lines += [f"> [!note]- Liste des {len(items)} peintures (clique pour déplier)"]
-            lines += [("> " + r) if r else ">" for r in table[:-1]]
-            lines.append("")
+        lines += [f"## {label}", "", _counts_line(items, groups), ""]
+        if f in SPLIT_FILTERS:
+            if not items:
+                lines += [EMPTY_FILTER[f] + ".", ""]
+                continue
+            for g in groups:
+                sub = ctx.wheel_items(f, g)
+                gl = WHEEL_GROUP_LABEL[g]
+                lines += [f"### {gl} ({label.lower()})", ""]
+                if not sub:
+                    lines += [f"Aucune peinture dans cette combinaison ({label} + {gl}).", ""]
+                    continue
+                lines += [f"![[Paints/attachments/nuancier-{f}-{g}.svg]]", ""]
+                _append_table(lines, sub, ctx, hex_notes, type_notes, collapse=len(sub) > 16)
+        elif not items:
+            lines += [EMPTY_FILTER[f] + ".", ""]
         else:
-            lines += table
+            lines += [f"![[Paints/attachments/nuancier-{f}.svg]]", ""]
+            _append_table(
+                lines, items, ctx, hex_notes, type_notes,
+                collapse=(f == "toutes") or len(items) > 16,
+            )
+
     lines += [
         "---", "",
         "_Régénéré automatiquement (`ingest --render-only`, `add_owned`, `add_wishlist`). Les hex sont des approximations._", "",
     ]
     NUANCIER_MD.write_text("\n".join(lines), encoding="utf-8")
-    NUANCIER_HTML.write_text(render_html(ctx, views), encoding="utf-8")
+    NUANCIER_HTML.write_text(render_html(ctx, views, groups), encoding="utf-8")
 
 
 # --------------------------------------------------------------------------- HTML
@@ -1040,10 +1275,12 @@ def _rel_from_paints(vault_path: str) -> str:
     return "/".join(quote(s, safe="-_.()") if s != ".." else s for s in rel.split("/"))
 
 
-def render_html(ctx: Context, views: dict[str, list[dict[str, Any]]]) -> str:
+def render_html(ctx: Context, views: dict[str, list[dict[str, Any]]],
+                groups: list[str] | None = None) -> str:
     from render import TYPE_TITLES, display_title, video_note_path
 
     all_items = views["toutes"]
+    groups = groups or active_wheel_groups(all_items)
     cards, data = [], []
     for it in all_items:
         vids = []
@@ -1063,9 +1300,13 @@ def render_html(ctx: Context, views: dict[str, list[dict[str, Any]]]) -> str:
             for ph in _photo_paths(it["wishlist"]):
                 if ph not in photos:
                     photos.append(ph)
-        data.append({"id": it["id"], "brand": it.get("brand"), "name": it["name"], "hex": it.get("hex"),
-                     "type": it.get("type"), "owned": it["owned"] is not None,
-                     "wishlist": it["wishlist"] is not None, "seen": bool(it["videos"])})
+        group = it.get("wheel_group") or "acrylique"
+        glabel = WHEEL_GROUP_LABEL.get(group, group)
+        data.append({
+            "id": it["id"], "brand": it.get("brand"), "name": it["name"], "hex": it.get("hex"),
+            "type": it.get("type"), "group": group, "owned": it["owned"] is not None,
+            "wishlist": it["wishlist"] is not None, "seen": bool(it["videos"]),
+        })
         h = it.get("hex")
         c = [f'<section class="card" id="p-{it["id"]}" aria-label="{_esc(paint_label(it))}">',
              '<a class="close" href="#_" aria-label="Fermer">×</a>',
@@ -1077,14 +1318,15 @@ def render_html(ctx: Context, views: dict[str, list[dict[str, Any]]]) -> str:
              f'{(" · " + _esc(it.get("range"))) if it.get("range") else ""}'
              f'{(" · réf. " + _esc(it.get("code"))) if it.get("code") else ""}</p>',
              '<p class="badges">'
-             + ('<span class="b own">✔ Possédée</span>' if it["owned"] is not None else '<span class="b">Non possédée</span>')
+             + f'<span class="b cat cat-{_esc(group)}">{_esc(glabel)}</span>'
+             + ('<span class="b own">✔ Possédée</span>' if it["owned"] is not None else '<span class="b">Pas possédée</span>')
              + ('<span class="b wish">🛒 À acheter</span>' if it["wishlist"] is not None else "")
              + (f'<span class="b seen">▶ Vue dans {len(it["videos"])} vidéo(s)</span>' if it["videos"] else "")
              + "</p>"]
         if h:
             c.append(f'<p class="src">Hex : {HEX_SOURCE_LABELS.get(it.get("hex_source"), "")}</p>')
-        for p in photos:
-            c.append(f'<img class="photo" src="{_rel_from_paints(p)}" alt="Photo {_esc(it["name"])}" loading="lazy">')
+        for pth in photos:
+            c.append(f'<img class="photo" src="{_rel_from_paints(pth)}" alt="Photo {_esc(it["name"])}" loading="lazy">')
         if it["wishlist"] is not None:
             w = it["wishlist"]
             note = (w.get("notes") or w.get("note") or "").strip()
@@ -1133,49 +1375,84 @@ def render_html(ctx: Context, views: dict[str, list[dict[str, Any]]]) -> str:
         c.append("</section>")
         cards.append("".join(c))
 
-    def chips(items):
+    def chips_html(items):
         out = []
         for it in sorted(items, key=lambda i: (normalize(i.get("brand") or "~"), normalize(i["name"]))):
             h = it.get("hex")
+            group = it.get("wheel_group") or "acrylique"
+            glabel = WHEEL_GROUP_LABEL.get(group, group)
+            q = normalize(paint_label(it) + " " + (h or "") + " " + group + " " + glabel + " " + (it.get("type") or ""))
             out.append(
-                f'<a class="chip" href="#p-{it["id"]}" data-q="{_esc(normalize(paint_label(it) + " " + (h or "")))}">'
+                f'<a class="chip" href="#p-{it["id"]}" data-q="{_esc(q)}" '
+                f'data-owned="{1 if it["owned"] is not None else 0}" '
+                f'data-wishlist="{1 if it["wishlist"] is not None else 0}" '
+                f'data-seen="{1 if it["videos"] else 0}" data-cat="{_esc(group)}">'
                 f'<span class="sw" style="background:#{h or "333"}"></span><code>{("#" + h) if h else "—"}</code>'
-                f'<span class="nm">{_esc(it["name"])}<small>{_esc(it.get("brand") or "")}</small></span>'
+                f'<span class="nm">{_esc(it["name"])}<small>{_esc(it.get("brand") or "")} · {_esc(glabel)}</small></span>'
                 f'{"<i title=Possédée>●</i>" if it["owned"] is not None else ""}</a>'
             )
         return "".join(out)
 
-    sections = []
-    labels = dict(FILTERS)
-    empty = {"toutes": "Aucune peinture", "possedees": "Aucune peinture possédée pour l'instant",
-             "vues": "Aucune peinture vue en vidéo", "a-acheter": "Aucune peinture à acheter pour l'instant"}
+    store = []
     for f, label in FILTERS:
-        items = views[f]
-        svg = wheel_svg(items, f"{label} ({len(items)})", empty[f], interactive=True, mark_owned=f not in ("possedees", "a-acheter"))
-        sections.append(
-            f'<section class="view v-{f}"><div class="wheel">{svg}</div>'
-            f'<h2>{_esc(label)} — {len(items)} peinture(s)</h2>'
-            f'<div class="chips">{chips(items) or "<p class=none>Rien à afficher.</p>"}</div></section>'
-        )
+        mark = f not in ("possedees", "a-acheter")
+        for g_key, g_items, title, empty_msg in (
+            [("tous", views[f], f"{label} ({len(views[f])})", EMPTY_FILTER[f])]
+            + [
+                (g, ctx.wheel_items(f, g),
+                 f"{label} · {WHEEL_GROUP_LABEL[g]} ({len(ctx.wheel_items(f, g))})",
+                 _combo_empty_msg(f, g))
+                for g in groups
+            ]
+        ):
+            if not g_items:
+                continue
+            svg = wheel_svg(g_items, title, empty_msg, interactive=True, mark_owned=mark)
+            store.append(f'<div data-key="{f}|{g_key}">{svg}</div>')
+
+    initial_svg = wheel_svg(
+        all_items, f"Toutes ({len(all_items)})", EMPTY_FILTER["toutes"],
+        interactive=True, mark_owned=True,
+    )
+
+    def btn_row(kind: str, options: list[tuple[str, str]]) -> str:
+        bits = [f'<div class="row" role="group" aria-label="{_esc(kind)}">',
+                f'<span class="row-label">{_esc(kind)}</span>']
+        for key, label in options:
+            attr = "data-status" if kind == "Statut" else "data-cat"
+            on = " on" if key in ("toutes", "tous") else ""
+            bits.append(
+                f'<button type="button" class="fb{on}" {attr}="{_esc(key)}">'
+                f'{_esc(label)} <em>0</em></button>'
+            )
+        bits.append("</div>")
+        return "".join(bits)
+
+    status_opts = list(FILTERS)
+    cat_opts = [("tous", "Tous")] + [(g, WHEEL_GROUP_LABEL[g]) for g in groups]
 
     css = """
 :root{color-scheme:dark}*{box-sizing:border-box}
 body{margin:0;background:#0f0f13;color:#eee;font:15px/1.45 -apple-system,'Segoe UI',Roboto,Arial,sans-serif}
 header{padding:16px 16px 4px;max-width:1100px;margin:auto}h1{margin:0 0 4px;font-size:22px}
 header p{margin:0;color:#a8a8b3;font-size:13px}
-.f{position:absolute;opacity:0;pointer-events:none}
-nav{position:sticky;top:0;z-index:5;background:#0f0f13ee;padding:10px 16px;display:flex;gap:8px;flex-wrap:wrap;justify-content:center;border-bottom:1px solid #26262e}
-nav label{cursor:pointer;padding:8px 14px;border-radius:999px;border:1px solid #3a3a44;color:#ddd;user-select:none}
-#f-toutes:checked~nav [for=f-toutes],#f-possedees:checked~nav [for=f-possedees],#f-vues:checked~nav [for=f-vues],#f-a-acheter:checked~nav [for=f-a-acheter]{background:#e8e8ef;color:#111;border-color:#e8e8ef;font-weight:600}
-nav input[type=search]{flex:1 1 180px;max-width:260px;padding:8px 12px;border-radius:999px;border:1px solid #3a3a44;background:#17171c;color:#eee}
-.view{display:none;max-width:1100px;margin:auto;padding:12px}
-#f-toutes:checked~main .v-toutes,#f-possedees:checked~main .v-possedees,#f-vues:checked~main .v-vues,#f-a-acheter:checked~main .v-a-acheter{display:block}
+nav{position:sticky;top:0;z-index:5;background:#0f0f13ee;padding:10px 16px 12px;border-bottom:1px solid #26262e;display:flex;flex-direction:column;gap:8px}
+.row{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;align-items:center}
+.row-label{font-size:11px;color:#8a8a96;text-transform:uppercase;letter-spacing:.04em;min-width:6.2em}
+nav button.fb{cursor:pointer;padding:8px 14px;border-radius:999px;border:1px solid #3a3a44;color:#ddd;background:transparent;font:inherit}
+nav button.fb.on{background:#e8e8ef;color:#111;border-color:#e8e8ef;font-weight:600}
+nav button.fb em{font-style:normal;opacity:.7;margin-left:.3em;font-size:12px}
+nav button.fb.on em{opacity:.55}
+nav input[type=search]{flex:1 1 180px;max-width:280px;padding:8px 12px;border-radius:999px;border:1px solid #3a3a44;background:#17171c;color:#eee}
+main{max-width:1100px;margin:auto;padding:12px}
 .wheel svg{display:block;width:100%;height:auto;max-width:900px;margin:auto}
 .seg{cursor:pointer}.seg:hover path,.seg:focus path{stroke:#fff;stroke-width:3}
 .seg.dim{opacity:.12}
+#empty{display:none;text-align:center;color:#c9c9d3;padding:48px 16px;border:1px dashed #3a3a44;border-radius:16px;margin:16px 0}
+#empty.show{display:block}
 h2{font-size:17px;margin:18px 4px 8px}
 .chips{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:6px}
-.chip{display:flex;align-items:center;gap:8px;padding:6px 8px;border-radius:10px;background:#17171c;color:#eee;text-decoration:none;border:1px solid #23232b}
+.chip{display:flex;align-items:center;gap:8px;padding:6px 8px;border-radius:10px;background:#17171c;color:#eee;text-decoration:none;border:1px solid #23232b;min-width:0}
 .chip:hover{border-color:#555}.chip.hide{display:none}
 .sw{width:26px;height:26px;border-radius:6px;flex:none;border:1px solid #444}
 .chip code{font-size:12px;color:#cfcfd8}.nm{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
@@ -1187,47 +1464,144 @@ h2{font-size:17px;margin:18px 4px 8px}
 .card h3{margin:12px 0 2px;font-size:19px}.meta,.src{margin:0;color:#a8a8b3;font-size:13px}
 .badges{margin:8px 0}.b{display:inline-block;padding:2px 8px;border-radius:999px;background:#2a2a33;font-size:12px;margin:0 6px 4px 0}
 .b.own{background:#1f4d2a;color:#b9f5c4}.b.wish{background:#4d3a1f;color:#f5d9a8}.b.seen{background:#1f3550;color:#bcd9ff}
+.b.cat-aerographe{background:#153a4d;color:#9ee7ff}.b.cat-huile{background:#5a3a14;color:#f5d9a8}
+.b.cat-acrylique{background:#2a3350;color:#c8d4ff}.b.cat-email{background:#3a2a50;color:#e2d4ff}
 .photo{width:100%;border-radius:10px;margin-top:8px}
 .links a,.vids a{color:#9cc8ff}.card h4{margin:14px 0 6px}
 .vids{list-style:none;padding:0;margin:0}.vids li{display:flex;gap:8px;margin-bottom:8px}
 .vids img{width:96px;border-radius:6px;flex:none}.none{color:#8a8a96}
-.chip{min-width:0}
+noscript p{max-width:1100px;margin:8px auto;padding:0 16px;color:#f5d9a8;font-size:13px}
+#svg-store{display:none}
 @media (max-width:700px){.card{left:8px;right:8px;top:auto;bottom:8px;width:auto;max-height:72vh}
-.chips{grid-template-columns:minmax(0,1fr)}}
+.chips{grid-template-columns:minmax(0,1fr)}.row-label{min-width:100%;text-align:center}}
 """
     js = """
-(function(){var q=document.getElementById('q');if(!q)return;
-function norm(s){return s.normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').toLowerCase();}
-q.addEventListener('input',function(){var v=norm(q.value.trim().replace('#',''));
-document.querySelectorAll('.chip').forEach(function(c){c.classList.toggle('hide',!!v&&c.dataset.q.indexOf(v)<0);});
-var ok={};document.querySelectorAll('.chip').forEach(function(c){if(!c.classList.contains('hide'))ok[c.getAttribute('href').slice(3)]=1;});
-document.querySelectorAll('.seg').forEach(function(s){s.classList.toggle('dim',!!v&&!ok[s.dataset.id]);});});
-document.addEventListener('keydown',function(e){if(e.key==='Escape'&&location.hash.indexOf('#p-')===0){location.hash='_';}});
+(function(){
+  var q=document.getElementById('q');
+  var wheel=document.getElementById('wheel');
+  var empty=document.getElementById('empty');
+  var heading=document.getElementById('heading');
+  var store=document.getElementById('svg-store');
+  var chips=[].slice.call(document.querySelectorAll('.chip'));
+  var statusBtns=[].slice.call(document.querySelectorAll('[data-status]'));
+  var catBtns=[].slice.call(document.querySelectorAll('[data-cat]'));
+  var status='toutes', cat='tous';
+  var statusLabel={};
+  statusBtns.forEach(function(b){statusLabel[b.getAttribute('data-status')]=b.childNodes[0].textContent.trim();});
+  var catLabel={};
+  catBtns.forEach(function(b){catLabel[b.getAttribute('data-cat')]=b.childNodes[0].textContent.trim();});
+  function norm(s){return (s||'').normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').toLowerCase();}
+  function matchStatus(c,st){
+    if(st==='toutes')return true;
+    if(st==='possedees')return c.dataset.owned==='1';
+    if(st==='pas-possedees')return c.dataset.owned==='0';
+    if(st==='a-acheter')return c.dataset.wishlist==='1';
+    if(st==='vues')return c.dataset.seen==='1';
+    return true;
+  }
+  function matchCat(c,g){return g==='tous'||c.dataset.cat===g;}
+  function count(st,g){return chips.filter(function(c){return matchStatus(c,st)&&matchCat(c,g);}).length;}
+  function updateCounts(){
+    statusBtns.forEach(function(b){
+      var n=count(b.getAttribute('data-status'),cat);
+      var em=b.querySelector('em'); if(em)em.textContent=n;
+    });
+    catBtns.forEach(function(b){
+      var n=count(status,b.getAttribute('data-cat'));
+      var em=b.querySelector('em'); if(em)em.textContent=n;
+    });
+  }
+  function emptyMsg(){
+    var sl=statusLabel[status]||status, cl=catLabel[cat]||cat;
+    if(status==='possedees'&&count(status,'tous')===0) return "Aucune peinture possédée pour l'instant.";
+    if(count(status,cat)===0) return "Aucune peinture dans cette combinaison ("+sl+" + "+cl+").";
+    return "";
+  }
+  function apply(){
+    var v=q?norm(q.value.trim().replace('#','')):'';
+    var okIds={};
+    chips.forEach(function(c){
+      var vis=matchStatus(c,status)&&matchCat(c,cat);
+      var qok=!v||(c.dataset.q||'').indexOf(v)>=0;
+      var show=vis&&qok;
+      c.classList.toggle('hide',!show);
+      if(show) okIds[c.getAttribute('href').slice(3)]=1;
+    });
+    var key=status+'|'+cat;
+    var src=store?store.querySelector('[data-key="'+key+'"]'):null;
+    var n=count(status,cat);
+    var title=(statusLabel[status]||status)+(cat==='tous'?'':' · '+(catLabel[cat]||cat))+' — '+n+' peinture'+(n>1?'s':'');
+    if(heading) heading.textContent=title;
+    updateCounts();
+    if(!src){
+      if(wheel) wheel.innerHTML='';
+      if(empty){empty.textContent=emptyMsg(); empty.classList.add('show');}
+      return;
+    }
+    if(empty) empty.classList.remove('show');
+    if(wheel && wheel.getAttribute('data-key')!==key){
+      wheel.innerHTML=src.innerHTML;
+      wheel.setAttribute('data-key',key);
+    }
+    document.querySelectorAll('#wheel .seg').forEach(function(s){
+      s.classList.toggle('dim',!!v&&!okIds[s.dataset.id]);
+    });
+  }
+  statusBtns.forEach(function(b){
+    b.addEventListener('click',function(){
+      status=b.getAttribute('data-status');
+      statusBtns.forEach(function(x){x.classList.toggle('on',x===b);});
+      apply();
+    });
+  });
+  catBtns.forEach(function(b){
+    b.addEventListener('click',function(){
+      cat=b.getAttribute('data-cat');
+      catBtns.forEach(function(x){x.classList.toggle('on',x===b);});
+      apply();
+    });
+  });
+  if(q) q.addEventListener('input',apply);
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&location.hash.indexOf('#p-')===0){location.hash='_';}});
+  apply();
 })();
 """
-    n_owned, n_seen, n_wish = len(views["possedees"]), len(views["vues"]), len(views["a-acheter"])
+
+    n_owned = len(views["possedees"])
+    n_not = len(views["pas-possedees"])
+    n_seen = len(views["vues"])
+    n_wish = len(views["a-acheter"])
+    group_bits = " · ".join(
+        f"{WHEEL_GROUP_LABEL[g]} {sum(1 for i in all_items if i.get('wheel_group')==g)}"
+        for g in groups
+    )
     return "\n".join([
         "<!DOCTYPE html>", '<html lang="fr"><head><meta charset="utf-8">',
         '<meta name="viewport" content="width=device-width,initial-scale=1">',
         "<title>Nuancier — Miniature-Bot</title>", f"<style>{css}</style></head><body>",
-        '<input class="f" type="radio" name="f" id="f-toutes" checked>',
-        '<input class="f" type="radio" name="f" id="f-possedees">',
-        '<input class="f" type="radio" name="f" id="f-vues">',
-        '<input class="f" type="radio" name="f" id="f-a-acheter">',
-        '<header><h1>Nuancier circulaire</h1>'
-        f"<p>{len(all_items)} peintures · {n_owned} possédée(s) · {n_wish} à acheter · {n_seen} vue(s) en vidéo · "
-        f"touche ou clique une couleur pour le détail. "
+        "<header><h1>Nuancier circulaire</h1>",
+        f"<p>{len(all_items)} peintures · {n_owned} possédée(s) · {n_not} pas possédée(s) · "
+        f"{n_wish} à acheter · {n_seen} vue(s) en vidéo · {group_bits}. "
+        "Combine un statut et une catégorie, puis touche ou clique une couleur pour le détail. "
         "Hex approximatifs.</p></header>",
-        '<nav><label for="f-toutes">Toutes</label><label for="f-possedees">Possédées</label>'
-        '<label for="f-vues">Vues (en vidéo)</label><label for="f-a-acheter">À acheter</label>'
-        '<input id="q" type="search" placeholder="Chercher nom, marque, hex…" aria-label="Chercher"></nav>',
-        "<main>", *sections, "</main>", *cards,
+        "<nav>",
+        btn_row("Statut", status_opts),
+        btn_row("Catégorie", cat_opts),
+        '<div class="row"><input id="q" type="search" placeholder="Chercher nom, marque, hex, catégorie…" aria-label="Chercher"></div>',
+        "</nav>",
+        "<noscript><p>Active JavaScript pour combiner les filtres Statut et Catégorie. "
+        "La roue ci-dessous montre toutes les peintures.</p></noscript>",
+        "<main>",
+        f'<div id="wheel" class="wheel" data-key="toutes|tous">{initial_svg}</div>',
+        '<p id="empty"></p>',
+        f'<h2 id="heading">Toutes — {len(all_items)} peintures</h2>',
+        f'<div class="chips">{chips_html(all_items) or "<p class=none>Rien à afficher.</p>"}</div>',
+        "</main>",
+        *cards,
+        f'<div id="svg-store">{"".join(store)}</div>',
         f'<script type="application/json" id="nuancier-data">{json.dumps(data, ensure_ascii=False).replace("</", "<\\/")}</script>',
         f"<script>{js}</script>", "</body></html>", "",
     ])
-
-
-# --------------------------------------------------------------------------- entry point
 
 
 def write_outputs(ctx: Context, hex_notes: set[str], type_notes: set[str]) -> None:

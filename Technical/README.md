@@ -242,17 +242,20 @@ Généré à chaque `ingest`, `ingest --render-only`, `add_owned` et `add_wishli
 
 | Fichier | Rôle |
 | --- | --- |
-| `Paints/Nuancier.md` | Note Obsidian : quatre roues (Vues en vidéo, Possédées, À acheter, Toutes) + tableaux. Aucun plugin. |
-| `Paints/attachments/nuancier-{vues,possedees,a-acheter,toutes}.svg` | Roues statiques embarquées par `![[…svg]]` (format image natif d'Obsidian, desktop et mobile). |
-| `Paints/Nuancier.html` | Version interactive autonome : HTML + CSS, sans CDN, hors ligne. |
+| `Paints/Nuancier.md` | Note Obsidian : statuts (Possédées, Pas possédées, À acheter, Vues en vidéo, Toutes) et, pour Possédées / Pas possédées, roues séparées Aérographe / Huile / Acrylique / Émail. Aucun plugin. |
+| `Paints/attachments/nuancier-{toutes,possedees,pas-possedees,a-acheter,vues}.svg` | Roues d'ensemble par statut. |
+| `Paints/attachments/nuancier-{statut}-{categorie}.svg` | Roues de combinaison (ex. `nuancier-pas-possedees-huile.svg`), uniquement si le groupe n'est pas vide. |
+| `Paints/Nuancier.html` | Version interactive autonome : deux rangées de filtres combinables (statut × catégorie), sans CDN, hors ligne. |
 | `Technical/config/nuancier.yaml` | Nom du coffre pour les liens `obsidian://`, types exclus (Medium, Vernis). |
 
 Lecture de la roue : les couleurs sont rangées par teinte autour du cercle, dans le sens horaire à partir du rouge en haut (rouge → orange → jaune → vert → bleu → violet). Quand un anneau est plein, les cases sont réparties régulièrement dans cet ordre, l'angle n'est donc plus exact (beaucoup de bruns prennent de la place), les anneaux vont des neutres (gris, noirs, blancs, métaux, au centre) au foncé, au moyen, puis au clair (extérieur). Chaque case affiche son hex ; ● = possédée. Les anneaux se dédoublent automatiquement quand il y a trop de couleurs pour garder les hex lisibles.
 
-« Toutes » = `paints_db.yaml` + peintures citées dans les vidéos + peintures possédées + peintures à acheter. « Vues » = citée dans au moins une fiche vidéo. « Possédées » = dans `owned_paints.yaml`. « À acheter » = dans `wishlist_paints.yaml`. Une peinture peut appartenir à plusieurs filtres.
+« Toutes » = `paints_db.yaml` + peintures citées dans les vidéos + peintures possédées + peintures à acheter. « Vues » = citée dans au moins une fiche vidéo. « Possédées » = dans `owned_paints.yaml`. « Pas possédées » = absente de cette liste. « À acheter » = dans `wishlist_paints.yaml`. Une peinture peut appartenir à plusieurs filtres de statut.
+
+Catégories (déduites automatiquement, surcharge possible via `wheel_group` dans `paints_db.yaml`) : **Aérographe** (Vallejo Model Air / Game Air / Metal Color, Tamiya, Kaleido Colorworks, gammes Air / XF / X), **Huile** (`type: Huile`), **Acrylique** (acryliques au pinceau, Contrast, lavis acryliques, métalliques au pinceau, primers), **Émail** (émaux / effets, ex. AK Winter Streaking Grime).
 
 Pourquoi deux formats : Obsidian **n'ouvre pas** les `.html` et retire `<script>` du HTML des notes ([doc HTML](https://help.obsidian.md/html), [formats acceptés](https://help.obsidian.md/file-formats)). Le `.svg` est un format d'image natif, donc la note marche partout sans plugin. Le `.html` reste invisible dans Obsidian (sauf si « Détecter toutes les extensions » est activé) et ne gêne rien.
 
-Le HTML : boutons Toutes / Possédées / Vues (en vidéo) / À acheter en CSS pur (marche même JavaScript coupé), clic ou toucher sur une couleur → fiche (nom, marque, type, hex, photo, statut possédée / à acheter avec la note et le lien, vidéos avec liens YouTube et `obsidian://open?vault=…`). Un petit script optionnel ajoute la recherche (nom, marque, hex) et Échap pour fermer. Si ton coffre ne s'appelle pas `Miniature-Bot` dans Obsidian, change `vault_name` dans `Technical/config/nuancier.yaml` puis `--render-only`.
+Le HTML : deux rangées de filtres combinables, Statut (Toutes, Possédées, Pas possédées, À acheter, Vues en vidéo) et Catégorie (Tous, Aérographe, Huile, Acrylique, Émail s'il y en a), avec le nombre de peintures à jour sur chaque bouton. Clic ou toucher sur une couleur → fiche (nom, marque, type, catégorie, hex, photo, statut possédée / pas possédée / à acheter, vidéos avec liens YouTube et `obsidian://open?vault=…`). La recherche (nom, marque, hex, catégorie) et Échap pour fermer ont besoin de JavaScript, comme les filtres combinés ; sans JS, la roue « Toutes » reste visible. Si ton coffre ne s'appelle pas `Miniature-Bot` dans Obsidian, change `vault_name` dans `Technical/config/nuancier.yaml` puis `--render-only`.
 
 Note : dans les tableaux, les `|` des liens `[[cible|alias]]` sont échappés en `\|`, comme l'exige Obsidian.

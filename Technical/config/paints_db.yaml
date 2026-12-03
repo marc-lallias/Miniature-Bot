@@ -2,6 +2,15 @@ meta:
   hex_approximate: true
   note: Les valeurs hex sont des approximations communautaires, pas des mesures officielles des fabricants.
     Elles servent à regrouper les fiches Paints/By-Hex et à afficher un swatch.
+  # Classification optionnelle pour le nuancier, par peinture :
+  #   wheel_group: aerographe | huile | acrylique | email
+  # Aliases acceptés : application, category (même valeurs), ou airbrush: true → aerographe.
+  # Si le champ est absent, le groupe est déduit automatiquement :
+  #   type Huile → huile
+  #   type Email / Enamel, ou Wash de gamme « Enamel Effects » → email
+  #   Vallejo Model Air, Vallejo Game Air, Vallejo Metal Color, Tamiya, Kaleido Colorworks,
+  #   ou une gamme Air / Model Air / Game Air / Metal Color / XF / X → aerographe
+  #   le reste (Acrylique, Contrast, Wash acrylique, Metallique au pinceau, Primer…) → acrylique
 paints:
 - brand: Citadel
   name: Abaddon Black

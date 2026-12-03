@@ -11,3 +11,7 @@ obsidian_links: true
 exclude_types:
   - Medium
   - Vernis
+
+# Classification Aérographe / Huile / Acrylique / Émail : voir le champ optionnel
+# wheel_group dans paints_db.yaml, et les règles par défaut dans palette.py
+# (infer_wheel_group). Les types ci-dessus restent exclus de la roue.
