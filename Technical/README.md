@@ -81,6 +81,21 @@ Le JSON accepte un plan très détaillé via `pieces[]` (plusieurs figurines ou 
 | `Technical/data/<id>.json` | Format intermédiaire (source de vérité du rendu) |
 | `Technical/transcripts/<id>.txt` | Transcription lisible, horodatée |
 
+## Règle de rédaction : Aérographe / Pinceau + hex partout
+
+Chaque fiche vidéo doit toujours dire **comment** chaque étape est appliquée, et montrer la **couleur** de chaque peinture, même quand elle n'est citée que dans le texte.
+
+1. **`tool` obligatoire sur chaque étape** (`steps[]` et `pieces[].steps[]`).
+   - Valeurs : `Aérographe`, `Pinceau`, `Brossage à sec`, `Éponge`, `Coton-tige`, `Pinceau (stippling)`… ; plusieurs outils séparés par ` + ` (`Pinceau + Éponge`).
+   - Étape sans application de peinture (montage, bilan, références) : `Sans objet (raison)`.
+   - Quand la vidéo ne le dit pas : mettre la valeur la plus plausible suivie de **`(non précisé)`** (ex. `Pinceau (non précisé)`), jamais de supposition silencieuse. Une vidéo sans transcription (description seule) est marquée ainsi.
+   - `tool_detail` (optionnel) : réglages ou précisions (`aiguille 0,4 mm, 25 PSI`, `ou bombe si pas d'aérographe`).
+   - Rendu : une ligne en tête de chaque étape (`🎯 **Aérographe**`, `🖌️ **Pinceau**`, `➖ **Sans objet**`).
+2. **Colonne « Application »** dans chaque tableau de peintures : déduite automatiquement des `tool` des étapes où la peinture apparaît (pour une pièce : d'abord ses propres étapes). On peut la forcer avec `"application": "…"` sur la peinture (utile pour une peinture hors étapes, ou un outil partagé par plusieurs peintures dans une même étape).
+3. **Hex visible partout** : le rendu (`render.py`, `annotate_paints`) ajoute automatiquement, derrière tout nom de peinture connu (liste de la vidéo + `paints_db.yaml`), une pastille de couleur et le code hex : ``Sepia ▮ `#1D1612` ``. Il saute les wikilinks, liens, balises HTML, code inline et les noms déjà annotés ou répétés à moins de 90 caractères ; les noms très courts ou génériques (`Black`, `Steel`, `Bronze`…) exigent la casse exacte. Les listes « Peintures : » des étapes affichent toujours pastille + hex.
+   - Donc : **toujours donner un `hex`** à chaque peinture (même approximatif, `hex_approximate: true` dans `paints_db.yaml`), y compris pour les peintures non nommées, avec un hex indicatif.
+   - Ne pas écrire à la main les pastilles dans le JSON : elles sont ajoutées au rendu.
+
 ## Schéma JSON (aperçu)
 
 ```json
@@ -96,7 +111,7 @@ Le JSON accepte un plan très détaillé via `pieces[]` (plusieurs figurines ou 
   "manual_edits": false,
   "extraction_source": "heuristic",
   "paints": [
-    {"brand": "Citadel", "type": "Acrylique", "name": "Karak Stone", "code": null, "hex": "#BB9D73", "mention_context": "…"}
+    {"brand": "Citadel", "type": "Acrylique", "name": "Karak Stone", "code": null, "hex": "#BB9D73", "mention_context": "…", "application": "Pinceau (optionnel)"}
   ],
   "steps": [],
   "pieces": [
@@ -114,6 +129,8 @@ Le JSON accepte un plan très détaillé via `pieces[]` (plusieurs figurines ou 
           "timestamp": "03:12",
           "timestamp_end": "05:00",
           "paints": [{"brand": "…", "name": "…", "mix": "…"}],
+          "tool": "Aérographe",
+          "tool_detail": "aiguille 0,4 mm, 25 PSI",
           "dilution": "1:1 au white spirit",
           "tools": ["pinceau plat"],
           "duration": "attendre 10 min",

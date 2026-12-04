@@ -2177,3 +2177,75 @@ paints:
   aliases:
   - lucky varnish
   - lucky matte varnish
+- brand: Villainy Ink
+  name: Goon's Grime
+  type: Email
+  range: Phase I — Washes
+  hex: 5A4A2A
+  hex_approximate: true
+  code: null
+  aliases:
+  - goons grime
+  - goon grime
+  - goons-grime
+  - goon's grime
+- brand: Villainy Ink
+  name: Sector Rust
+  type: Email
+  range: Phase I — Washes
+  hex: 8A4A22
+  hex_approximate: true
+  code: null
+  aliases:
+  - sector rust
+- brand: Villainy Ink
+  name: Decay of Death
+  type: Email
+  range: Phase I — Washes
+  hex: 8A9A84
+  hex_approximate: true
+  code: null
+  aliases:
+  - decay of death
+- brand: Villainy Ink
+  name: Coelia Green
+  type: Email
+  range: Phase I — Effects
+  hex: 1F6F6A
+  hex_approximate: true
+  code: null
+  aliases:
+  - kolia green
+  - colia green
+  - coelia green
+  - celia green
+- brand: Citadel
+  name: Typhus Corrosion
+  type: Technical
+  range: Technical
+  hex: 5B4630
+  hex_approximate: true
+  code: null
+  aliases:
+  - typhus corrosion
+- brand: AK Interactive
+  name: Bronze
+  type: Metallique
+  range: 3rd Gen Metallic
+  hex: 9A6B3C
+  hex_approximate: true
+  code: AK11196
+  aliases:
+  - ak bronze
+- brand: Dirty Down
+  name: Dirty Down Rust
+  type: Technical
+  range: Rust Effect (eau)
+  hex: 9A4E24
+  hex_approximate: true
+  code: null
+  aliases:
+  - dirty down rust
+  - dirty downs rust
+  - dirty down rust effect
+  - modelmates rust effect

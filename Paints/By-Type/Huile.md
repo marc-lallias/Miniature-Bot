@@ -13,6 +13,7 @@ Index régénéré automatiquement à partir des JSON des vidéos.
 
 | Swatch | Marque | Nom | Hex | Possédée | À acheter | Vidéos |
 | --- | --- | --- | --- | --- | --- | --- |
+| <span style="display:inline-block;width:1em;height:1em;background:#8E4A22;border:1px solid #555;vertical-align:middle;border-radius:2px;margin-right:.3em;" title="#8E4A22"></span>`#8E4A22` | — | Huiles de rouille et de terre (non nommées) | [[Paints/By-Hex/8E4A22\|#8E4A22]] |  |  | [[Videos/Rouille, vert-de-gris et décomposition — recettes faciles de weathering]] |
 | <span style="display:inline-block;width:1em;height:1em;background:#8A2018;border:1px solid #555;vertical-align:middle;border-radius:2px;margin-right:.3em;" title="#8A2018"></span>`#8A2018` | — | Rouge (non nommé) | [[Paints/By-Hex/8A2018\|#8A2018]] |  |  | [[Videos/Huiles - 3 techniques de fondu (bleu vs vert)]] |
 | <span style="display:inline-block;width:1em;height:1em;background:#F5F5F5;border:1px solid #555;vertical-align:middle;border-radius:2px;margin-right:.3em;" title="#F5F5F5"></span>`#F5F5F5` | AMMO by MIG | Oilbrusher White | [[Paints/By-Hex/F5F5F5\|#F5F5F5]] |  |  | [[Videos/Plasma en 3 étapes sans aéro (Zero Skill)]] |
 | <span style="display:inline-block;width:1em;height:1em;background:#D8D0C4;border:1px solid #555;vertical-align:middle;border-radius:2px;margin-right:.3em;" title="#D8D0C4"></span>`#D8D0C4` | Abteilung 502 | Blancs, gris clairs et teintes poussiéreuses | [[Paints/By-Hex/D8D0C4\|#D8D0C4]] |  |  | [[Videos/Huiles - 3 techniques de fondu (bleu vs vert)]] |

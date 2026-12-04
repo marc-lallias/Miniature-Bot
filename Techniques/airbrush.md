@@ -24,5 +24,6 @@ D'après la même vidéo, variante **huile à l'aérographe** (« oil and air »
 ## Vidéos qui utilisent cette technique
 
 - [[Videos/Knight Lancer House Malinax en army painting (squelette gras, armure filtrée à l'huile)]]
+- [[Videos/Rouille, vert-de-gris et décomposition — recettes faciles de weathering]]
 - [[Videos/Huiles - 3 techniques de fondu (bleu vs vert)]]
 <!-- END GENERATED -->

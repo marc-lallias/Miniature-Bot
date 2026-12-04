@@ -67,11 +67,15 @@ Unique véhicule traité dans l'épisode. Préparer les huiles et le matériel (
 
 **1. Préparer les huiles et le matériel** — _01:06–03:12_
 
+➖ **Sans objet (préparation)**
+
 Chapitre officiel « Preparing the oil and kit ». Marques, teintes et diluant exacts non confirmés (pas de liste dans la description, transcription non persistée).
 
 - **Durée / attente :** environ 2 min
 
 **2. Oil dot filtering** — _03:12–15:17_
+
+🖌️ **Pinceau (non précisé)** — Chapitre sans transcription : application non vérifiée (aucune mention d'aérographe dans la description).
 
 Chapitre officiel « Oil Dot Filtering » — technique favorite de Henry dans cette vidéo, pour commencer à ajouter du détail sur l'armure déjà peinte et ombrée.
 
@@ -79,11 +83,15 @@ Chapitre officiel « Oil Dot Filtering » — technique favorite de Henry dans c
 
 **3. Pin washing** — _15:17–22:25_
 
+🖌️ **Pinceau (non précisé)** — Chapitre sans transcription : application non vérifiée (aucune mention d'aérographe dans la description).
+
 Chapitre officiel « Pin Washing » — lavis ciblé dans les creux après le filtre à l'huile.
 
 - **Durée / attente :** environ 7 min
 
 **4. Résultat** — _22:25_
+
+➖ **Sans objet (bilan)**
 
 Chapitre officiel « Final Results ».
 

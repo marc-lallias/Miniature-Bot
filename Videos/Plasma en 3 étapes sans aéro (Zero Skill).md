@@ -52,13 +52,13 @@ thumbnail: "[[Videos/attachments/YVKz5Kw6Irs.jpg]]"
 
 Juan Hidalgo (chaîne **JuanHidalgo Miniatures**) ouvre sa série **Zero Skill** avec un effet plasma en **trois étapes**, volontairement sans aérographe et « without any skill whatsoever ». La démo se fait sur un **gros modèle** (arme de véhicule), mais la même méthode vaut pour l'infanterie.
 
-Les bobines sont **déjà basées** en **Baharroth Blue** (Citadel ; le sous-titre auto dit « baharov blue »). Ensuite :
+Les bobines sont **déjà basées** en **Baharroth Blue <span style="display:inline-block;width:0.9em;height:0.9em;background:#54BDCA;border:1px solid #888;border-radius:2px;vertical-align:middle"></span> `#54BDCA`** (Citadel ; le sous-titre auto dit « baharov blue »). Ensuite :
 
-1. **Brossage à sec** au **Temple Guard Blue** (ASR : « temper card blue ») sur les bobines, avec un pinceau à sec rond et souple (il recommande les *Model Drybrush* de **Rosemary & Co**). C'est aussi le moment d'un **OSL très subtil** sur les arêtes et le véhicule, plus léger quand la surface est loin de la lueur.
-2. **Deuxième brossage à sec**, avec un tout petit pinceau, au **Sotek Green** (ASR répété : « salty / salted green » — aucune peinture officielle de ce nom ; Sotek Green est la correction la plus probable, à confirmer si besoin). On ne couvre **que le haut** des bobines, en laissant du Temple Guard Blue visible en bas, avec autant de passes que nécessaire, chaque passe un peu plus vers le haut, jusqu'à une couverture solide.
-3. **Lavis à l'huile**, pas un lavis acrylique : **Oilbrusher White** d'**AMMO by MIG** (bouteilles pratiques, consistence proche de l'acrylique, « low oil » donc séchage plus rapide que les huiles classiques) coupé d'**une goutte** de diluant inodore AMMO. On dépose le lavis **en bas de la bobine**, avec un pinceau synthétique. Les huiles se corrigent : un peu de diluant efface un débord. On laisse d'abord les diluants s'évaporer (pas un séchage complet), puis on lisse la transition entre le **blanc** et le **Baharroth Blue** avec un pinceau à peine humide de diluant (surtout pas dégoulinant), et on essuie le blanc indésirable sur le dessus des spires.
+1. **Brossage à sec** au **Temple Guard Blue <span style="display:inline-block;width:0.9em;height:0.9em;background:#239489;border:1px solid #888;border-radius:2px;vertical-align:middle"></span> `#239489`** (ASR : « temper card blue ») sur les bobines, avec un pinceau à sec rond et souple (il recommande les *Model Drybrush* de **Rosemary & Co**). C'est aussi le moment d'un **OSL très subtil** sur les arêtes et le véhicule, plus léger quand la surface est loin de la lueur.
+2. **Deuxième brossage à sec**, avec un tout petit pinceau, au **Sotek Green <span style="display:inline-block;width:0.9em;height:0.9em;background:#0B6371;border:1px solid #888;border-radius:2px;vertical-align:middle"></span> `#0B6371`** (ASR répété : « salty / salted green » — aucune peinture officielle de ce nom ; Sotek Green est la correction la plus probable, à confirmer si besoin). On ne couvre **que le haut** des bobines, en laissant du Temple Guard Blue <span style="display:inline-block;width:0.9em;height:0.9em;background:#239489;border:1px solid #888;border-radius:2px;vertical-align:middle"></span> `#239489` visible en bas, avec autant de passes que nécessaire, chaque passe un peu plus vers le haut, jusqu'à une couverture solide.
+3. **Lavis à l'huile**, pas un lavis acrylique : **Oilbrusher White <span style="display:inline-block;width:0.9em;height:0.9em;background:#F5F5F5;border:1px solid #888;border-radius:2px;vertical-align:middle"></span> `#F5F5F5`** d'**AMMO by MIG** (bouteilles pratiques, consistence proche de l'acrylique, « low oil » donc séchage plus rapide que les huiles classiques) coupé d'**une goutte** de diluant inodore AMMO. On dépose le lavis **en bas de la bobine**, avec un pinceau synthétique. Les huiles se corrigent : un peu de diluant efface un débord. On laisse d'abord les diluants s'évaporer (pas un séchage complet), puis on lisse la transition entre le **blanc** et le **Baharroth Blue <span style="display:inline-block;width:0.9em;height:0.9em;background:#54BDCA;border:1px solid #888;border-radius:2px;vertical-align:middle"></span> `#54BDCA`** avec un pinceau à peine humide de diluant (surtout pas dégoulinant), et on essuie le blanc indésirable sur le dessus des spires.
 
-Étape **optionnelle** : si la bobine a des **angles vifs**, un tout petit point d'**Ulthuan Grey** (ASR : « a full and gray ») juste dans le coin.
+Étape **optionnelle** : si la bobine a des **angles vifs**, un tout petit point d'**Ulthuan Grey <span style="display:inline-block;width:0.9em;height:0.9em;background:#C6D3D0;border:1px solid #888;border-radius:2px;vertical-align:middle"></span> `#C6D3D0`** (ASR : « a full and gray ») juste dans le coin.
 
 Il renvoie aussi, sans le détailler ici, à une autre vidéo (coin supérieur droit) pour un **OSL rouge**. L'intérêt de la méthode : elle est assez simple pour une **armée entière** — le temps de finir la série, les premières pièces sont déjà sèches.
 
@@ -80,19 +80,23 @@ Il renvoie aussi, sans le détailler ici, à une autre vidéo (coin supérieur d
 
 **1. Base déjà en place : Baharroth Blue** — _01:31–01:38_
 
+➖ **Sans objet (base déjà en place)**
+
 Les bobines de plasma « have been base coated with baharov blue » (1:31). Rien n'est montré pour cette sous-couche dans la vidéo : elle est un prérequis.
 
-- **Peintures :** Citadel Baharroth Blue
+- **Peintures :** Citadel Baharroth Blue <span style="display:inline-block;width:0.9em;height:0.9em;background:#54BDCA;border:1px solid #888;border-radius:2px;vertical-align:middle"></span> `#54BDCA`
 - **Dilution / médium :** Non précisée (base déjà sèche).
 
 - **Astuces / précautions :**
-  - La démo commence après cette base : avoir les bobines déjà couvertes en Baharroth Blue.
+  - La démo commence après cette base : avoir les bobines déjà couvertes en Baharroth Blue <span style="display:inline-block;width:0.9em;height:0.9em;background:#54BDCA;border:1px solid #888;border-radius:2px;vertical-align:middle"></span> `#54BDCA`.
 
 **2. Brossage à sec au Temple Guard Blue (et OSL optionnel)** — _01:38–02:19_
 
-Premier geste : brossage à sec au Temple Guard Blue sur les bobines, avec un pinceau à sec rond et souple. Contrôler la charge (« that looks about right ») avant de poser. On peut aussi « pick up some of the edge » très prudemment, et, si on veut de l'OSL sur le véhicule, c'est le moment : un frottis très subtil, encore plus léger sur les surfaces éloignées de la lueur.
+🖌️ **Brossage à sec** — Sans aérographe (tout le tutoriel est au pinceau).
 
-- **Peintures :** Citadel Temple Guard Blue
+Premier geste : brossage à sec au Temple Guard Blue <span style="display:inline-block;width:0.9em;height:0.9em;background:#239489;border:1px solid #888;border-radius:2px;vertical-align:middle"></span> `#239489` sur les bobines, avec un pinceau à sec rond et souple. Contrôler la charge (« that looks about right ») avant de poser. On peut aussi « pick up some of the edge » très prudemment, et, si on veut de l'OSL sur le véhicule, c'est le moment : un frottis très subtil, encore plus léger sur les surfaces éloignées de la lueur.
+
+- **Peintures :** Citadel Temple Guard Blue <span style="display:inline-block;width:0.9em;height:0.9em;background:#239489;border:1px solid #888;border-radius:2px;vertical-align:middle"></span> `#239489`
 - **Dilution / médium :** Peinture relativement sèche sur le pinceau à sec (charge contrôlée à l'œil, sans ratio chiffré).
 - **Outils :** Pinceau à sec rond et souple (Rosemary & Co Model Drybrush recommandé, ou équivalent)
 
@@ -102,21 +106,25 @@ Premier geste : brossage à sec au Temple Guard Blue sur les bobines, avec un pi
 
 **3. Brossage à sec au Sotek Green, uniquement sur le haut** — _02:21–03:16_
 
-On passe à un tout petit pinceau à sec. Le deuxième brossage (Sotek Green / ASR « salted green ») ne couvre pas toute la bobine : seulement le haut, en laissant un peu de Temple Guard Blue visible en bas. Autant de passes que nécessaire pour une couverture solide, chaque passe un peu plus vers le haut.
+🖌️ **Brossage à sec**
 
-- **Peintures :** Citadel Sotek Green, Citadel Temple Guard Blue
+On passe à un tout petit pinceau à sec. Le deuxième brossage (Sotek Green <span style="display:inline-block;width:0.9em;height:0.9em;background:#0B6371;border:1px solid #888;border-radius:2px;vertical-align:middle"></span> `#0B6371` / ASR « salted green ») ne couvre pas toute la bobine : seulement le haut, en laissant un peu de Temple Guard Blue <span style="display:inline-block;width:0.9em;height:0.9em;background:#239489;border:1px solid #888;border-radius:2px;vertical-align:middle"></span> `#239489` visible en bas. Autant de passes que nécessaire pour une couverture solide, chaque passe un peu plus vers le haut.
+
+- **Peintures :** Citadel Sotek Green <span style="display:inline-block;width:0.9em;height:0.9em;background:#0B6371;border:1px solid #888;border-radius:2px;vertical-align:middle"></span> `#0B6371`, Citadel Temple Guard Blue <span style="display:inline-block;width:0.9em;height:0.9em;background:#239489;border:1px solid #888;border-radius:2px;vertical-align:middle"></span> `#239489`
 - **Dilution / médium :** Brossage à sec, couverture solide par passes successives (pas de ratio).
 - **Outils :** Tout petit pinceau à sec (« teeny tiny dry brush »).
 
 - **Astuces / précautions :**
   - La même méthode fonctionne en infanterie comme sur un gros modèle (2:28–2:36).
-  - Ne pas tout recouvrir : le Temple Guard Blue doit rester visible en bas des spires (2:51).
+  - Ne pas tout recouvrir : le Temple Guard Blue <span style="display:inline-block;width:0.9em;height:0.9em;background:#239489;border:1px solid #888;border-radius:2px;vertical-align:middle"></span> `#239489` doit rester visible en bas des spires (2:51).
 
 **4. Lavis d'Oilbrusher White AMMO en bas de la bobine** — _03:23–04:52_
 
-Le « truc » qui rend l'effet vraiment bon est un lavis, mais à l'huile : Oilbrusher White AMMO (bouteille avec pinceau intégré, consistence proche de l'acrylique, moins d'huile donc séchage plus rapide) + une goutte de diluant inodore AMMO. Très peu de peinture suffit. On charge un pinceau synthétique (pas les beaux pinceaux) et on pose le lavis en bas de la bobine. Si on en met trop, on corrige au diluant : on a le temps de travailler. Idéal pour une armée.
+🖌️ **Pinceau**
 
-- **Peintures :** AMMO by MIG Oilbrusher White, AMMO by MIG Odourless Thinner
+Le « truc » qui rend l'effet vraiment bon est un lavis, mais à l'huile : Oilbrusher White <span style="display:inline-block;width:0.9em;height:0.9em;background:#F5F5F5;border:1px solid #888;border-radius:2px;vertical-align:middle"></span> `#F5F5F5` AMMO (bouteille avec pinceau intégré, consistence proche de l'acrylique, moins d'huile donc séchage plus rapide) + une goutte de diluant inodore AMMO. Très peu de peinture suffit. On charge un pinceau synthétique (pas les beaux pinceaux) et on pose le lavis en bas de la bobine. Si on en met trop, on corrige au diluant : on a le temps de travailler. Idéal pour une armée.
+
+- **Peintures :** AMMO by MIG Oilbrusher White <span style="display:inline-block;width:0.9em;height:0.9em;background:#F5F5F5;border:1px solid #888;border-radius:2px;vertical-align:middle"></span> `#F5F5F5`, AMMO by MIG Odourless Thinner
 - **Dilution / médium :** « Just a drop » de diluant AMMO dans un peu d'huile, jusqu'à une consistance de lavis jugée à l'œil (« this looks just about right »). Aucun ratio chiffré.
 - **Outils :** Oilbrusher AMMO (pinceau intégré pour prélever), Pinceau synthétique pour poser le lavis, Diluant inodore AMMO
 - **Durée / attente :** Laisser d'abord les diluants s'évaporer, pas un séchage complet, avant l'étape suivante (4:36–4:44).
@@ -127,9 +135,11 @@ Le « truc » qui rend l'effet vraiment bon est un lavis, mais à l'huile : Oilb
 
 **5. Lisser la transition blanc / Baharroth au diluant** — _04:52–05:35_
 
-Quand c'est « dry enough », prendre un pinceau juste humide de diluant — très peu, pas dégoulinant — et lisser le léger durcissement de transition entre le blanc et le Baharroth Blue. Le blanc indésirable sur le dessus des bobines s'essuie de la même façon. Pour une armée, le temps d'arriver au bout de la série, les premières pièces sont déjà sèches ; on laisse ensuite sécher complètement.
+🖌️ **Pinceau**
 
-- **Peintures :** AMMO by MIG Oilbrusher White, Citadel Baharroth Blue, AMMO by MIG Odourless Thinner
+Quand c'est « dry enough », prendre un pinceau juste humide de diluant — très peu, pas dégoulinant — et lisser le léger durcissement de transition entre le blanc et le Baharroth Blue <span style="display:inline-block;width:0.9em;height:0.9em;background:#54BDCA;border:1px solid #888;border-radius:2px;vertical-align:middle"></span> `#54BDCA`. Le blanc indésirable sur le dessus des bobines s'essuie de la même façon. Pour une armée, le temps d'arriver au bout de la série, les premières pièces sont déjà sèches ; on laisse ensuite sécher complètement.
+
+- **Peintures :** AMMO by MIG Oilbrusher White <span style="display:inline-block;width:0.9em;height:0.9em;background:#F5F5F5;border:1px solid #888;border-radius:2px;vertical-align:middle"></span> `#F5F5F5`, Citadel Baharroth Blue <span style="display:inline-block;width:0.9em;height:0.9em;background:#54BDCA;border:1px solid #888;border-radius:2px;vertical-align:middle"></span> `#54BDCA`, AMMO by MIG Odourless Thinner
 - **Dilution / médium :** Pinceau à peine humide de diluant, jamais « dripping » (4:52–5:01).
 - **Outils :** Pinceau (synthétique) à peine humide de diluant AMMO.
 - **Durée / attente :** Séchage complet après le lissage (5:26–5:32).
@@ -139,9 +149,11 @@ Quand c'est « dry enough », prendre un pinceau juste humide de diluant — tr�
 
 **6. Optionnel : point d'Ulthuan Grey sur les angles vifs** — _05:37–05:53_
 
-Si la bobine a des coins bien tranchants, on peut ajouter « a small dot with a full and gray just in the very corner » (5:37–5:51). Correction ASR : Ulthuan Grey. C'est un plus, pas une des trois étapes de base.
+🖌️ **Pinceau**
 
-- **Peintures :** Citadel Ulthuan Grey
+Si la bobine a des coins bien tranchants, on peut ajouter « a small dot with a full and gray just in the very corner » (5:37–5:51). Correction ASR : Ulthuan Grey <span style="display:inline-block;width:0.9em;height:0.9em;background:#C6D3D0;border:1px solid #888;border-radius:2px;vertical-align:middle"></span> `#C6D3D0`. C'est un plus, pas une des trois étapes de base.
+
+- **Peintures :** Citadel Ulthuan Grey <span style="display:inline-block;width:0.9em;height:0.9em;background:#C6D3D0;border:1px solid #888;border-radius:2px;vertical-align:middle"></span> `#C6D3D0`
 - **Dilution / médium :** Non précisée (petit point, peinture plutôt opaque).
 - **Outils :** Pinceau fin (non précisé).
 
@@ -150,29 +162,29 @@ Si la bobine a des coins bien tranchants, on peut ajouter « a small dot with a 
 
 ## Peintures (toutes les pièces)
 
-| Swatch | Marque | Nom | Type | Hex | Possédée | À acheter |
-| --- | --- | --- | --- | --- | --- | --- |
-| <span style="display:inline-block;width:1em;height:1em;background:#54BDCA;border:1px solid #555;vertical-align:middle;border-radius:2px;margin-right:.3em;" title="#54BDCA"></span>`#54BDCA` | Citadel | Baharroth Blue | [[Paints/By-Type/Acrylique\|Acrylique]] | [[Paints/By-Hex/54BDCA\|#54BDCA]] |  |  |
-| <span style="display:inline-block;width:1em;height:1em;background:#239489;border:1px solid #555;vertical-align:middle;border-radius:2px;margin-right:.3em;" title="#239489"></span>`#239489` | Citadel | Temple Guard Blue | [[Paints/By-Type/Acrylique\|Acrylique]] | [[Paints/By-Hex/239489\|#239489]] |  |  |
-| <span style="display:inline-block;width:1em;height:1em;background:#0B6371;border:1px solid #555;vertical-align:middle;border-radius:2px;margin-right:.3em;" title="#0B6371"></span>`#0B6371` | Citadel | Sotek Green | [[Paints/By-Type/Acrylique\|Acrylique]] | [[Paints/By-Hex/0B6371\|#0B6371]] |  |  |
-| <span style="display:inline-block;width:1em;height:1em;background:#F5F5F5;border:1px solid #555;vertical-align:middle;border-radius:2px;margin-right:.3em;" title="#F5F5F5"></span>`#F5F5F5` | AMMO by MIG | Oilbrusher White | [[Paints/By-Type/Huile\|Huile]] | [[Paints/By-Hex/F5F5F5\|#F5F5F5]] |  |  |
-| — | AMMO by MIG | Odourless Thinner | [[Paints/By-Type/Medium\|Medium / Diluant]] | — |  |  |
-| <span style="display:inline-block;width:1em;height:1em;background:#C6D3D0;border:1px solid #555;vertical-align:middle;border-radius:2px;margin-right:.3em;" title="#C6D3D0"></span>`#C6D3D0` | Citadel | Ulthuan Grey | [[Paints/By-Type/Acrylique\|Acrylique]] | [[Paints/By-Hex/C6D3D0\|#C6D3D0]] |  |  |
+| Swatch | Marque | Nom | Type | Application | Hex | Possédée | À acheter |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| <span style="display:inline-block;width:1em;height:1em;background:#54BDCA;border:1px solid #555;vertical-align:middle;border-radius:2px;margin-right:.3em;" title="#54BDCA"></span>`#54BDCA` | Citadel | Baharroth Blue | [[Paints/By-Type/Acrylique\|Acrylique]] | Pinceau | [[Paints/By-Hex/54BDCA\|#54BDCA]] |  |  |
+| <span style="display:inline-block;width:1em;height:1em;background:#239489;border:1px solid #555;vertical-align:middle;border-radius:2px;margin-right:.3em;" title="#239489"></span>`#239489` | Citadel | Temple Guard Blue | [[Paints/By-Type/Acrylique\|Acrylique]] | Brossage à sec | [[Paints/By-Hex/239489\|#239489]] |  |  |
+| <span style="display:inline-block;width:1em;height:1em;background:#0B6371;border:1px solid #555;vertical-align:middle;border-radius:2px;margin-right:.3em;" title="#0B6371"></span>`#0B6371` | Citadel | Sotek Green | [[Paints/By-Type/Acrylique\|Acrylique]] | Brossage à sec | [[Paints/By-Hex/0B6371\|#0B6371]] |  |  |
+| <span style="display:inline-block;width:1em;height:1em;background:#F5F5F5;border:1px solid #555;vertical-align:middle;border-radius:2px;margin-right:.3em;" title="#F5F5F5"></span>`#F5F5F5` | AMMO by MIG | Oilbrusher White | [[Paints/By-Type/Huile\|Huile]] | Pinceau | [[Paints/By-Hex/F5F5F5\|#F5F5F5]] |  |  |
+| — | AMMO by MIG | Odourless Thinner | [[Paints/By-Type/Medium\|Medium / Diluant]] | Pinceau | — |  |  |
+| <span style="display:inline-block;width:1em;height:1em;background:#C6D3D0;border:1px solid #555;vertical-align:middle;border-radius:2px;margin-right:.3em;" title="#C6D3D0"></span>`#C6D3D0` | Citadel | Ulthuan Grey | [[Paints/By-Type/Acrylique\|Acrylique]] | Pinceau | [[Paints/By-Hex/C6D3D0\|#C6D3D0]] |  |  |
 
 ## Bobines de plasma (véhicule)
 
-Démo sur l'arme à plasma d'un gros modèle (un véhicule, d'après le cadre et l'OSL « on the vehicle itself »). La même enchaînement s'applique aux armes d'infanterie (2:28). Base Baharroth Blue déjà en place ; Temple Guard Blue en brossage à sec sur toute la bobine (et OSL optionnel, très léger, sur le véhicule) ; Sotek Green sur le haut seulement ; lavis d'Oilbrusher White en bas des spires, lissé au diluant ; point optionnel d'Ulthuan Grey dans les angles vifs.
+Démo sur l'arme à plasma d'un gros modèle (un véhicule, d'après le cadre et l'OSL « on the vehicle itself »). La même enchaînement s'applique aux armes d'infanterie (2:28). Base Baharroth Blue <span style="display:inline-block;width:0.9em;height:0.9em;background:#54BDCA;border:1px solid #888;border-radius:2px;vertical-align:middle"></span> `#54BDCA` déjà en place ; Temple Guard Blue <span style="display:inline-block;width:0.9em;height:0.9em;background:#239489;border:1px solid #888;border-radius:2px;vertical-align:middle"></span> `#239489` en brossage à sec sur toute la bobine (et OSL optionnel, très léger, sur le véhicule) ; Sotek Green <span style="display:inline-block;width:0.9em;height:0.9em;background:#0B6371;border:1px solid #888;border-radius:2px;vertical-align:middle"></span> `#0B6371` sur le haut seulement ; lavis d'Oilbrusher White en bas des spires, lissé au diluant ; point optionnel d'Ulthuan Grey dans les angles vifs.
 
 ### Peintures utilisées
 
-| Swatch | Marque | Nom | Type | Hex | Possédée | À acheter |
-| --- | --- | --- | --- | --- | --- | --- |
-| <span style="display:inline-block;width:1em;height:1em;background:#54BDCA;border:1px solid #555;vertical-align:middle;border-radius:2px;margin-right:.3em;" title="#54BDCA"></span>`#54BDCA` | Citadel | Baharroth Blue | [[Paints/By-Type/Acrylique\|Acrylique]] | [[Paints/By-Hex/54BDCA\|#54BDCA]] |  |  |
-| <span style="display:inline-block;width:1em;height:1em;background:#239489;border:1px solid #555;vertical-align:middle;border-radius:2px;margin-right:.3em;" title="#239489"></span>`#239489` | Citadel | Temple Guard Blue | [[Paints/By-Type/Acrylique\|Acrylique]] | [[Paints/By-Hex/239489\|#239489]] |  |  |
-| <span style="display:inline-block;width:1em;height:1em;background:#0B6371;border:1px solid #555;vertical-align:middle;border-radius:2px;margin-right:.3em;" title="#0B6371"></span>`#0B6371` | Citadel | Sotek Green | [[Paints/By-Type/Acrylique\|Acrylique]] | [[Paints/By-Hex/0B6371\|#0B6371]] |  |  |
-| <span style="display:inline-block;width:1em;height:1em;background:#F5F5F5;border:1px solid #555;vertical-align:middle;border-radius:2px;margin-right:.3em;" title="#F5F5F5"></span>`#F5F5F5` | AMMO by MIG | Oilbrusher White | [[Paints/By-Type/Huile\|Huile]] | [[Paints/By-Hex/F5F5F5\|#F5F5F5]] |  |  |
-| — | AMMO by MIG | Odourless Thinner | [[Paints/By-Type/Medium\|Medium / Diluant]] | — |  |  |
-| <span style="display:inline-block;width:1em;height:1em;background:#C6D3D0;border:1px solid #555;vertical-align:middle;border-radius:2px;margin-right:.3em;" title="#C6D3D0"></span>`#C6D3D0` | Citadel | Ulthuan Grey | [[Paints/By-Type/Acrylique\|Acrylique]] | [[Paints/By-Hex/C6D3D0\|#C6D3D0]] |  |  |
+| Swatch | Marque | Nom | Type | Application | Hex | Possédée | À acheter |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| <span style="display:inline-block;width:1em;height:1em;background:#54BDCA;border:1px solid #555;vertical-align:middle;border-radius:2px;margin-right:.3em;" title="#54BDCA"></span>`#54BDCA` | Citadel | Baharroth Blue | [[Paints/By-Type/Acrylique\|Acrylique]] | Pinceau | [[Paints/By-Hex/54BDCA\|#54BDCA]] |  |  |
+| <span style="display:inline-block;width:1em;height:1em;background:#239489;border:1px solid #555;vertical-align:middle;border-radius:2px;margin-right:.3em;" title="#239489"></span>`#239489` | Citadel | Temple Guard Blue | [[Paints/By-Type/Acrylique\|Acrylique]] | Brossage à sec | [[Paints/By-Hex/239489\|#239489]] |  |  |
+| <span style="display:inline-block;width:1em;height:1em;background:#0B6371;border:1px solid #555;vertical-align:middle;border-radius:2px;margin-right:.3em;" title="#0B6371"></span>`#0B6371` | Citadel | Sotek Green | [[Paints/By-Type/Acrylique\|Acrylique]] | Brossage à sec | [[Paints/By-Hex/0B6371\|#0B6371]] |  |  |
+| <span style="display:inline-block;width:1em;height:1em;background:#F5F5F5;border:1px solid #555;vertical-align:middle;border-radius:2px;margin-right:.3em;" title="#F5F5F5"></span>`#F5F5F5` | AMMO by MIG | Oilbrusher White | [[Paints/By-Type/Huile\|Huile]] | Pinceau | [[Paints/By-Hex/F5F5F5\|#F5F5F5]] |  |  |
+| — | AMMO by MIG | Odourless Thinner | [[Paints/By-Type/Medium\|Medium / Diluant]] | Pinceau | — |  |  |
+| <span style="display:inline-block;width:1em;height:1em;background:#C6D3D0;border:1px solid #555;vertical-align:middle;border-radius:2px;margin-right:.3em;" title="#C6D3D0"></span>`#C6D3D0` | Citadel | Ulthuan Grey | [[Paints/By-Type/Acrylique\|Acrylique]] | Pinceau | [[Paints/By-Hex/C6D3D0\|#C6D3D0]] |  |  |
 
 ### Outils
 
@@ -185,23 +197,29 @@ Démo sur l'arme à plasma d'un gros modèle (un véhicule, d'après le cadre et
 
 **1. Base Baharroth Blue (déjà faite)** — _01:31–01:38_
 
-Bobines préalablement couvertes en Baharroth Blue.
+➖ **Sans objet (base déjà en place)**
 
-- **Peintures :** Citadel Baharroth Blue
+Bobines préalablement couvertes en Baharroth Blue <span style="display:inline-block;width:0.9em;height:0.9em;background:#54BDCA;border:1px solid #888;border-radius:2px;vertical-align:middle"></span> `#54BDCA`.
+
+- **Peintures :** Citadel Baharroth Blue <span style="display:inline-block;width:0.9em;height:0.9em;background:#54BDCA;border:1px solid #888;border-radius:2px;vertical-align:middle"></span> `#54BDCA`
 
 **2. Brossage à sec Temple Guard Blue sur les bobines** — _01:38–01:55_
 
+🖌️ **Brossage à sec** — Sans aérographe (tout le tutoriel est au pinceau).
+
 Premier brossage à sec sur les spires, après avoir contrôlé la charge du pinceau.
 
-- **Peintures :** Citadel Temple Guard Blue
+- **Peintures :** Citadel Temple Guard Blue <span style="display:inline-block;width:0.9em;height:0.9em;background:#239489;border:1px solid #888;border-radius:2px;vertical-align:middle"></span> `#239489`
 - **Dilution / médium :** Brossage à sec, charge contrôlée à l'œil.
 - **Outils :** Pinceau à sec rond et souple.
 
 **3. OSL optionnel et très léger sur le véhicule** — _01:55–02:19_
 
-Au même Temple Guard Blue, on peut accrocher quelques arêtes et poser un OSL « over style » très subtil sur le véhicule, encore plus discret loin de la source.
+🖌️ **Brossage à sec**
 
-- **Peintures :** Citadel Temple Guard Blue
+Au même Temple Guard Blue <span style="display:inline-block;width:0.9em;height:0.9em;background:#239489;border:1px solid #888;border-radius:2px;vertical-align:middle"></span> `#239489`, on peut accrocher quelques arêtes et poser un OSL « over style » très subtil sur le véhicule, encore plus discret loin de la source.
+
+- **Peintures :** Citadel Temple Guard Blue <span style="display:inline-block;width:0.9em;height:0.9em;background:#239489;border:1px solid #888;border-radius:2px;vertical-align:middle"></span> `#239489`
 - **Dilution / médium :** Encore plus desséché / plus léger que sur les bobines (effet « very subtle »).
 - **Outils :** Le même type de pinceau à sec, avec beaucoup de retenue.
 
@@ -211,9 +229,11 @@ Au même Temple Guard Blue, on peut accrocher quelques arêtes et poser un OSL �
 
 **4. Sotek Green au petit pinceau à sec, haut des bobines seulement** — _02:21–03:16_
 
-Couverture solide du haut des spires par passes successives, en montant un peu à chaque passe, sans noyer le Temple Guard Blue du bas.
+🖌️ **Brossage à sec**
 
-- **Peintures :** Citadel Sotek Green
+Couverture solide du haut des spires par passes successives, en montant un peu à chaque passe, sans noyer le Temple Guard Blue <span style="display:inline-block;width:0.9em;height:0.9em;background:#239489;border:1px solid #888;border-radius:2px;vertical-align:middle"></span> `#239489` du bas.
+
+- **Peintures :** Citadel Sotek Green <span style="display:inline-block;width:0.9em;height:0.9em;background:#0B6371;border:1px solid #888;border-radius:2px;vertical-align:middle"></span> `#0B6371`
 - **Dilution / médium :** Brossage à sec, plusieurs passes jusqu'à couverture solide.
 - **Outils :** Tout petit pinceau à sec.
 
@@ -222,9 +242,11 @@ Couverture solide du haut des spires par passes successives, en montant un peu �
 
 **5. Lavis Oilbrusher White en bas des spires, puis lissage** — _03:23–05:35_
 
+🖌️ **Pinceau**
+
 Lavis (huile blanche AMMO + une goutte de diluant) déposé en bas de la bobine au pinceau synthétique. Après évaporation des diluants, lisser la transition blanc / Baharroth avec un pinceau à peine humide, et essuyer le blanc trop haut sur les spires. Laisser sécher complètement.
 
-- **Peintures :** AMMO by MIG Oilbrusher White, AMMO by MIG Odourless Thinner, Citadel Baharroth Blue
+- **Peintures :** AMMO by MIG Oilbrusher White <span style="display:inline-block;width:0.9em;height:0.9em;background:#F5F5F5;border:1px solid #888;border-radius:2px;vertical-align:middle"></span> `#F5F5F5`, AMMO by MIG Odourless Thinner, Citadel Baharroth Blue <span style="display:inline-block;width:0.9em;height:0.9em;background:#54BDCA;border:1px solid #888;border-radius:2px;vertical-align:middle"></span> `#54BDCA`
 - **Dilution / médium :** Une goutte de diluant dans un peu d'huile ; puis pinceau presque sec de diluant pour le lissage.
 - **Outils :** Pinceaux synthétiques, Diluant AMMO
 - **Durée / attente :** Évaporation des diluants avant le lissage, puis séchage complet (4:36–5:32).
@@ -235,9 +257,11 @@ Lavis (huile blanche AMMO + une goutte de diluant) déposé en bas de la bobine 
 
 **6. Point optionnel d'Ulthuan Grey dans les angles vifs** — _05:37–05:53_
 
-Si le canon a des coins bien découpés, un minuscule point de gris très clair (Ulthuan Grey) juste dans l'angle.
+🖌️ **Pinceau**
 
-- **Peintures :** Citadel Ulthuan Grey
+Si le canon a des coins bien découpés, un minuscule point de gris très clair (Ulthuan Grey <span style="display:inline-block;width:0.9em;height:0.9em;background:#C6D3D0;border:1px solid #888;border-radius:2px;vertical-align:middle"></span> `#C6D3D0`) juste dans l'angle.
+
+- **Peintures :** Citadel Ulthuan Grey <span style="display:inline-block;width:0.9em;height:0.9em;background:#C6D3D0;border:1px solid #888;border-radius:2px;vertical-align:middle"></span> `#C6D3D0`
 - **Outils :** Pinceau fin.
 
 - **Astuces / précautions :**

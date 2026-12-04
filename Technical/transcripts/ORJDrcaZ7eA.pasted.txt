@@ -1,0 +1,181 @@
+# video_id: ORJDrcaZ7eA
+# title: Paint RUST, VERDIGRIS & DECAY with these Easy recipes | Warhammer Weathering Tips
+# channel: Grimdark Compendium
+# language: en (collé par Marc depuis YouTube, avec chapitres ; s'arrête à ~22:40)
+# note: la version complète récupérée automatiquement est ORJDrcaZ7eA.txt (jusqu'à 22:53)
+
+Chapitre 1 : Introduction to corrosion
+0:044 secondesCorrosion, rust, and decay. Real metal breaks down in very specific ways. Iron bleeds orange, bronze rots green, and
+0:1313 secondessurfaces pit and flake apart. But how do you recreate that in a truly authentic way? In this video, I'll show you
+0:2121 secondesexactly how. I'm Nate, the fal painter, and welcome to the Grim Dark Compendium.
+0:2929 secondes[Music]
+0:4242 secondes[Music]
+0:4646 secondesPainting corrosion on miniatures is challenging because you're trying to replicate a complex natural process on a
+0:5353 secondesvery small scale. Real corrosion has some subtle textures, pits, flakes, and tons of color variation. On a miniature,
+1:021 minute et 2 secondesthe surface area is quite small, so capturing that level of irregularity without it looking exaggerated or messy
+1:101 minute et 10 secondesis quite difficult. Rust and verdigrees aren't just a single color. They shift in tone depending on the metal,
+1:181 minute et 18 secondesexposure, and age. Iron can range from deep browns to bright oranges, while copper can go from a blue green to a
+1:271 minute et 27 secondespale green. And mixing and layering these colors convincingly can take a little bit of practice. Corrosion isn't
+1:351 minute et 35 secondesjust flat. It builds up in layers over time, and painting it requires creating the illusion of depth and sometimes
+1:431 minute et 43 secondesusing washes and dry brushing and stippling and a plethora of other techniques that we'll get into in this video to make it look correct. On small
+1:521 minute et 52 secondesmodels, too much detail can make it visually confusing. You need to suggest corrosion realistically without losing
+2:002 minutesthe miniatures form and clarity. In short, painting corrosion on miniatures is all about balancing scale, color, and
+2:072 minutes et 7 secondestexture. And subtly getting all of those to work together. And this is what makes this process challenging. So, let's
+2:142 minutes et 14 secondesstart right at the beginning where we'll break each step down, discover how to get the best results, and as always,
+2:212 minutes et 21 secondesI'll show you a few variations along the way. before even picking up my miniatures.
+Chapitre 2 : Texture and base layering
+2:302 minutes et 30 secondesThe first thing to do is look at real life references. You can find countless images online, but inspiration is
+2:372 minutes et 37 secondesliterally everywhere around you. I recently visited the Magna Center, which is near me where I live. And this is an old steel factory full of unique
+2:452 minutes et 45 secondescorrosion, and it's got tons of textures and rust. And studying references like this helps you understand textures,
+2:522 minutes et 52 secondestones, and how corrosion naturally develops, giving you a strong starting point or creative spark for your work.
+3:063 minutes et 6 secondesBecause corrosion feature rich varied tones, flaking crust, and tiny granular details, that's where we're going to
+3:143 minutes et 14 secondesstart. So to replicate this on a miniature, it's best to use products with a fine grainy texture. I have found
+3:203 minutes et 20 secondesthat typhus corrosion and certain rust texture paints work really well, but avoid using coarse products like the AK
+3:293 minutes et 29 secondesmods or general ground textures as they can be overpowering on the miniature and you do find that the granules inside
+3:363 minutes et 36 secondesthem are slightly too large for this scale. I start by stippling the texture onto the selected areas. At first, it
+3:443 minutes et 44 secondesmight look quite heavy because of that brown pigment that's involved with the actual product itself, but the key is those little tiny granules, but
+3:533 minutes et 53 secondesstippling them on allows you to build up that texture gradually, but keep your placement random to avoid patterns and
+4:014 minutes et 1 secondethink about the actual locations as well. So moving parts tend to be less corroded while exposed surfaces accumulate more damage and corrosion.
+4:134 minutes et 13 secondesFor flaky crusted corrosion, I apply a crackle paint sparingly over small sections. With crackle paint, the
+4:224 minutes et 22 secondesthicker the layer, that'll produce larger cracks, while a thinner layer will give that finer detail. But just
+4:294 minutes et 29 secondesapply it subtly as too much can overwhelm that effect. And always refer to your references to guide that placement and the intensity of that corrosion.
+4:404 minutes et 40 secondesThere's also a more subtle texturing technique which is perfect for the copper and bronze elements and for some
+4:474 minutes et 47 secondesof the softer rust effects, but using things like putties such as liquid green stuff, tamilia putty or other surface
+4:554 minutes et 55 secondesfinishes. And I do this and I apply it by a stippling motion or you can even use a stabbing motion. And this will
+5:025 minutes et 2 secondesjust help create that texture that we're after. But once it is dry, just remember to lightly sand over that surface. And
+5:115 minutes et 11 secondesthis will just reveal those tiny little bumps and imperfections, giving the impression of early corrosion and surface breakdown.
+Chapitre 3 : Priming and color chipping
+5:255 minutes et 25 secondesSo now let's talk about priming and some base coats. tend to go with a brown primer when I'm creating rust. The only
+5:335 minutes et 33 secondesreason I do that is because it cuts out some additional steps, and it also works perfectly as a base for our rusty tones.
+5:415 minutes et 41 secondesYou could also prime it in black if you want to and then apply something like rhoxide, but I'll cover a more decayed alternative version very shortly, but
+5:485 minutes et 48 secondesfor now, I'm going to be demonstrating a more subtle corrosion with some natural weathering.
+5:545 minutes et 54 secondesAfter I've applied that primer, I'm then going to come in with some chipping medium. While chipping could easily fill an entire video on its own, I'll just
+6:036 minutes et 3 secondesgive it a quick overview here, but chipping fluid acts as a barrier between your base layer and the top coat. Using
+6:116 minutes et 11 secondeswater, you can reactivate and chip the top layer, revealing the brown beneath that rust tone that we originally
+6:186 minutes et 18 secondesapplied, creating a realistic paint chipped effect, perfect for corrosion.
+6:296 minutes et 29 secondes[Music]
+6:316 minutes et 31 secondesEven without chipping fluid, you can simply paint your miniatures, sponge on some chipping using rhinoxide, and continue following these steps.
+6:466 minutes et 46 secondesIf you're working with generic painted miniatures, filters are another excellent way to subtly introduce some
+6:536 minutes et 53 secondescorrosive elements. I use contrast paints or washes to shift that color temperature. warmer tones for one area
+7:017 minutes et 1 secondeand a cooler bluish tone for an alternative piece. If this was a figure, you would tilt the model back and apply
+7:097 minutes et 9 secondesthe effect into the shadows. Whilst I've also got that warm tone out, I sometimes lightly spray around some of the larger
+7:187 minutes et 18 secondeschips, turning them into streaks. And this were done just using a 0.2 needle and nozzle. And I lowered my airbrush
+7:277 minutes et 27 secondescompressor pressure right down to about 15 PSI. And then I'm moving a little bit closer to the model for more control.
+7:357 minutes et 35 secondesAnd these streaks will also act as a guide for later on in the weathering steps whilst subtly tinting the surface with some decay.
+Chapitre 4 : Applying weathering washes
+7:537 minutes et 53 secondesOnce that is done, we can move on to the first of our weathering washes. And for this, I'm going to be using Villain ink
+8:008 minutesgoons grime. But adding a weathering is essential as exposed parts of metal naturally accumulate dust and dirt and
+8:088 minutes et 8 secondesgrime. And if you take a look at your references, you'll notice tons of varying elements all mixed together with that rust.
+8:168 minutes et 16 secondesAfter applying the goons grime, I'll let it dry for around 15 minutes. Then I remove the excess with a clean large
+8:248 minutes et 24 secondesbrush in an up and down motion, mimicking years of dirt and grime flowing downwards. Alternatively, you
+8:318 minutes et 31 secondescan use a Q-tip for the removal or even combine both techniques.
+8:418 minutes et 41 secondes[Music]
+8:478 minutes et 47 secondesFor a heavier rust effect, I switched to Villain ink sector rust. And I apply this in the same removal method as I've just done with the goons grime.
+9:089 minutes et 8 secondesAt this stage, the miniature could already look convincing, but we can push that realism even further using some oils.
+Chapitre 5 : Oil paint filtering
+9:189 minutes et 18 secondesOils are incredibly versatile. They're easy to blend, rework with mineral spirits, or even remove completely. One effective method is oil dot filtering.
+9:299 minutes et 29 secondesAnd this is done by adding a small random dots of rust and earthly oil tones around the model's surface. And
+9:369 minutes et 36 secondesusing a slightly damp clean brush, blend those dots in an up and down motion as well. And this will just subtly
+9:449 minutes et 44 secondesintegrate the oils with the enamel layer beneath, creating even more color variation across that surface.
+10:0310 minutes et 3 secondesYou can also reinforce rust streaks by drawing rough lines of rust tones and using a clean brush to streak them down
+10:1110 minutes et 11 secondesafterwards. If you prefer, you can skip the oil dot filtering and simply sketch in some rust tones. then lightly blend
+10:1810 minutes et 18 secondesthem with a clean dry brush for a softer effect. But for more precise work, I tend to use a brush just to modulate
+10:2710 minutes et 27 secondesthat surface and the grime to create some unique variation with the oils and enamels. Just working my way around just having a little bit of fun streaking
+10:3510 minutes et 35 secondessome parts and also making that grime into some unique formations.
+10:4510 minutes et 45 secondes[Music]
+10:5010 minutes et 50 secondesOnce all that is complete, the final step is to add some fresh metal accents.
+Chapitre 6 : Final metallic highlights
+10:5510 minutes et 55 secondesEven heavily rusted objects often have areas of exposed or scuffed metal.
+11:0011 minutesMoving parts or surfaces that frequently contact each other. And you can use a medium steel metallic color like Iron
+11:0811 minutes et 8 secondesWarriors and dry brush them onto some raised areas. or like me, I tend to like to use these AK weathering pencils for a
+11:1611 minutes et 16 secondescontrolled application. How much you apply at this point all depends entirely on the part and the desired effect that you're going for.
+11:2511 minutes et 25 secondes[Music]
+11:4311 minutes et 43 secondesSo now at this point we have covered basic rust and decay but what about something heavier like a really rusted
+11:5011 minutes et 50 secondesdecayed part but one products I've found is this new AK rust effect. It's quite unique only requiring two products and
+11:5911 minutes et 59 secondesthe paint contains real iron particles which rust when activated with that special solution. The results are quite
+Chapitre 7 : Advanced rust techniques
+12:0812 minutes et 8 secondesimpressively realistic with rich textures and varied tones. However, there are some significant limitations
+12:1412 minutes et 14 secondeswith this product. It's not ideal for small scale miniatures. Textures is a little bit too large for the scale that
+12:2212 minutes et 22 secondeswe're trying to recreate. And the reaction can take up to 2 hours with unpredictable results as well. They do
+12:2912 minutes et 29 secondesalso have toxic chemicals, so safety gear is required when using this product. And after you've completed it and once you've put all them on and it's
+12:3712 minutes et 37 secondestook that time to do it, you can't add any additional layers after because that'll just continue to react and it'll just mess about with everything and it's
+12:4612 minutes et 46 secondesjust it's not really good. Even with varnishes and stuff like that, it tends to just react it even further. But while that product is fantastic for large
+12:5312 minutes et 53 secondesscale projects or diaramas, it offers limited control and uncertain outcomes.
+12:5912 minutes et 59 secondesI have experimented with it quite intensively, but results still remain inconsistent. But don't worry, there's also a manual method to achieve similar
+13:0813 minutes et 8 secondesresults. It takes a few extra steps, but the finish is fully under our control, giving us the realism and consistency
+13:1613 minutes et 16 secondesthat's difficult to achieve with reactive rust products.
+13:2213 minutes et 22 secondesSo, to start this heavier rust effect, we need to start with varied brown tones. I begin with our pre-exturing
+Chapitre 8 : Dirty down rust application
+13:2913 minutes et 29 secondesmethods like we did earlier, but I applied it more heavily this time as we're going for that more corroded effect. And starting with a brown
+13:3713 minutes et 37 secondesprimer, I added some additional rust tones. Don't worry about the exact colors. You can literally use a mix of
+13:4313 minutes et 43 secondesany browns, oranges, and yellows, or other rusted tones that you may have laying about. For example, mixing rhinoxide with yellow in different
+13:5213 minutes et 52 secondesratios also works perfect for this effect.
+13:5613 minutes et 56 secondesThere are a few ways to apply these rust acrylics. The first, and I wish I'd have done this at the time just to save some time, is by either using a brush or a
+14:0514 minutes et 5 secondessponge and stippling those brown tones on. This just allows you to randomly build up layers with small precise dots, giving a textured, natural look.
+14:1514 minutes et 15 secondesAlternatively, you can use an airbrush for a softer, smoother tone. But for heavier textures, brushes or a combination of both do work best. And
+14:2414 minutes et 24 secondesI've used AK stencils to overlay some irregular patterns. Or you could even, if you don't have these stencils, you could even try the brillow pad method
+14:3314 minutes et 33 secondesthat I demonstrated in my Emperor's Children video. The goal is to simply lay down a foundation of random rust
+14:4014 minutes et 40 secondestones using whatever method works best for you.
+14:4714 minutes et 47 secondesA small little additional tip that I'd like to give you is if you do look at heavily rusted surfaces for areas that haven't fully oxidized often have a
+14:5614 minutes et 56 secondesslight gray tone and I've incorporated some of that into my base layer for some added realism. After this, I applied
+15:0515 minutes et 5 secondessector rust in a controlled random fashion this time to selected areas. And once dry, this adds even more variation
+15:1315 minutes et 13 secondesand it's going to introduce that chalky and matte texture that mixes naturally with the underlying tones.
+15:2115 minutes et 21 secondesSo for this heavier rust effect, I am going to skip the oil phase for this and I'm going to turn to Dirty Down's rust
+15:2815 minutes et 28 secondesinstead. If you haven't seen Dirty Downs Rush before, it's an incredible product with a wide range of tonal variation and it is water soluble. Results can be
+15:3715 minutes et 37 secondesunpredictable at first, but with some practice, you can gain control using these tips. For this application, I took a different approach. Instead of
+15:4615 minutes et 46 secondesbrushing it on directly onto the surface of the model, I used a splatter and a speckled method. To start, make sure
+15:5415 minutes et 54 secondesthat you are shaking your bottle well, ensuring that the product is well mixed.
+15:5815 minutes et 58 secondesThen, I moistened my brush with a little bit of water. So, just dip it into your water. And then I'm going to dip it into
+16:0516 minutes et 5 secondesthe Dirty Downs roast. And then using a needle or a toothpick to spatter the product across the surface. And you may
+16:1316 minutes et 13 secondesfind that you doing multiple passes creates some depth. And reactivating it with water between those layers produces
+16:2016 minutes et 20 secondessome unique color variation. So I typically do about two passes with a dirty downs rust. And once I've done
+16:2716 minutes et 27 secondesthat, I then just do a pass with water on its own. And this will just add a little bit more variation if needed. And
+16:3416 minutes et 34 secondesit'll just help create that more variation across the entire surface.
+16:4016 minutes et 40 secondesAnother technique that I do like to do with dirty downs rust is to use it with a cotton Q-tip. Either dry or you can
+16:4716 minutes et 47 secondespremoisten that Q-tip. And then I found that just dabbing and rolling it, it'll just help create some crusty and irregular textures.
+16:5816 minutes et 58 secondesOnce satisfied, if desired, you can dry brush some steel tones again over some of those raised areas, especially around those gray zones that we originally
+17:0717 minutes et 7 secondesadded. And to simulate that exposed metal, finally, a dusting with some pigment powders also adds a dusty crusty
+17:1517 minutes et 15 secondesfinish that completes this effect.
+Chapitre 9 : Combining rust methods
+17:2317 minutes et 23 secondesSo, even though I've demonstrated three different methods here and three different color recipes, all of them can be combined. The key takeaway is that
+17:3317 minutes et 33 secondesthe techniques that are given you here are tools and knowledge so that you can select what works best for you and the effect that you want. You can swap and
+17:4217 minutes et 42 secondesmix or layer them to achieve some different interesting rust effects and corrosion. for whatever style that you need. The choice is yours.
+17:5617 minutes et 56 secondesJust before we jump into the next part of this video, I'd like to take a moment to let you know that if you've been enjoying what you've seen so far and
+18:0318 minutes et 3 secondeswant to dive deeper into the dark and gritty style, then head over to the grim dark compendium.com.
+18:1018 minutes et 10 secondesThere you'll find a wide range of videos and dedicated courses available right now along with course and villain inc
+18:1818 minutes et 18 secondesbundles and this is the best way to support us at the GDC.
+Chapitre 10 : Verdigris variations
+18:2518 minutes et 25 secondesSo now let's move on to some verdigree and I'll show you three different variations and as with the rust you can mix and match these techniques to best
+18:3418 minutes et 34 secondessuit your project. The first method uses again very similar to the AK rust. There's also one called AK verdigree.
+18:4318 minutes et 43 secondesThis process is similar to the rust technique I demonstrated earlier. And the results can be a little bit unpredictable as well, but the realism
+18:5118 minutes et 51 secondesis quite impressive on this one. And you just brush on that bronze first of all.
+18:5618 minutes et 56 secondesThen once that's dry, you apply some layers of the activator or you can even mix that activator with water for some different effects. And while it produces
+19:0519 minutes et 5 secondessome striking results, control again is quite limited and you can't layer additional effects afterwards. And for this reason, I think this product works
+19:1319 minutes et 13 secondesbest on larger displays or gaming board builds rather than small scale miniatures.
+19:2319 minutes et 23 secondesSo my personal favorite recipe for verdigree uses villain ink colia green and decay of death. I start by painting
+19:3119 minutes et 31 secondesthe model in AK bronze. And once that is dry, I apply a wash of Kolia green thinned one to one with mineral spirits.
+19:4019 minutes et 40 secondesThere's no cleanup or removal needed.
+19:4319 minutes et 43 secondesJust let it dry on that surface. And you'll notice that Kolia green does dry a little bit more with a satin finish,
+19:5019 minutes et 50 secondeswhich we can adjust to a matte when introducing that decay of death. Um, I apply the decay of death directly
+19:5819 minutes et 58 secondeswithout thinning. And it mixes with that colia green and dries chalky and matte.
+20:0420 minutes et 4 secondesAnd the effects strength depends on how heavily that you apply it. But to speed up that drying, I tend to use a blow dryer, which will also help achieve that
+20:1320 minutes et 13 secondeschalkier finish. You can tone it down a little bit with a clean dry brush to blend and soften that effect if it's too
+20:2020 minutes et 20 secondesmuch. But this method produces a subtle verdigree, ideal for armor trim or decorative elements on a miniature.
+20:3020 minutes et 30 secondesSo now I'm going to do a similar process, but I want to create a stronger verdigree effect. And you can adjust
+20:3820 minutes et 38 secondesthis process slightly depending on how you want to do it. But this time I'm going to start with a blue and green turquoise tones. And I apply them really
+20:4720 minutes et 47 secondesthinly so that that model texture underneath shows through. And you'll notice because I've done that that I've skipped the priming phase here. As that
+20:5520 minutes et 55 secondespre-exturing that we've done and the sanding will provide enough bite for the paint to bite onto. But once dry, I'll
+Chapitre 11 : Conclusion and recap
+21:0321 minutes et 3 secondeslightly dry brush over with the bronze again. And at this point, the verdig is more pronounced this time because it's stuck in those recesses and we've only
+21:1221 minutes et 12 secondescaptured those raised areas. But I can still enhance it by applying that kol green and decay of death mix again on
+21:1921 minutes et 19 secondestop which will make it even more realistic. And this just allows you to control the intensity and ultimately
+21:2621 minutes et 26 secondeshave more control over the finish and application.
+21:3421 minutes et 34 secondesSo just before we end this video, there's just a couple of key points that I want to recap. And the first one of those, and it's probably the biggest tip
+21:4221 minutes et 42 secondesthroughout painting corrosion is references. References are a great resource what we can choose and where we can look at different colors and
+21:5021 minutes et 50 secondesdifferent tones that are applied to that miniature. We can also see where those grains and those corrosion and those texture marks start to appear and
+21:5921 minutes et 59 secondesoverall it just helps us understand how that corrosion has formed. Second is scale. It's quite easy to come onto a
+22:0722 minutes et 7 secondesminiature looking at it from our scale of reference and just attack it with texture paste and build up all that dirt and corrosion, but we've got to keep in
+22:1622 minutes et 16 secondesmind that scale. So, that's why I've chosen the products that I've explained in this video because they offer the smallest grains and the overall effects
+22:2422 minutes et 24 secondesthat they produce are in scale. And thirdly, and finally, is remember to have fun. You don't have to follow this
+22:3122 minutes et 31 secondesstrictly step by step. I've designed it in a way that you can mix and match these products and the ways that you apply them. The world is yours and you
+22:4022 minutes et 40 secondescan experiment. And most of all, remember to have fun. And with all that said, I'd like to personally thank you, the viewer, for coming along and

@@ -240,21 +240,214 @@ def wishlist_mark(brand: str | None, name: str | None) -> str:
     return _CTX.wishlist_link(brand, name)
 
 
-def paint_table(paints: list[dict[str, Any]]) -> str:
+# --------------------------------------------------------------------------- application & hex inline
+#
+# Règle de rédaction (Marc) : toujours préciser Aérographe / Pinceau pour chaque étape
+# (champ `tool` dans le JSON) et montrer le hex de chaque peinture citée, même dans le texte.
+# Le rendu ajoute automatiquement pastille + hex derrière tout nom de peinture connu.
+
+_NOT_PAINTING_TOOLS = ("sans objet", "n/a", "aucun", "—")
+
+# Noms trop génériques pour être détectés automatiquement depuis paints_db
+# (ils restent détectés quand la peinture figure dans la liste de la vidéo).
+_GENERIC_NAMES = {
+    "black", "white", "grey", "gray", "red", "blue", "green", "yellow", "brown", "steel",
+    "silver", "gold", "bronze", "copper", "brass", "chrome", "primer", "bone", "flesh",
+}
+
+_PROTECTED_RE = (
+    r"\[\[.*?\]\]"                 # wikilinks
+    r"|!\[\[.*?\]\]"               # embeds
+    r"|\[[^\]\n]*\]\([^)\n]*\)"    # liens Markdown
+    r"|<[^>\n]+>"                  # balises HTML (swatchs déjà posés…)
+    r"|`[^`\n]*`"                  # code inline (hex déjà affichés…)
+)
+
+_DOC_CTX: dict[str, Any] = {"vocab": {}, "regex": None, "usage": {}, "doc_usage": {}}
+
+
+def inline_swatch(hexv: str | None) -> str:
+    h = normalize_hex(hexv)
+    if not h:
+        return ""
+    return (
+        f'<span style="display:inline-block;width:0.9em;height:0.9em;background:#{h};'
+        f'border:1px solid #888;border-radius:2px;vertical-align:middle"></span> `#{h}`'
+    )
+
+
+def _name_key(brand: str | None, name: str | None) -> tuple[str, str]:
+    return (re.sub(r"\s+", " ", (brand or "").strip().lower()), re.sub(r"\s+", " ", (name or "").strip().lower()))
+
+
+def tool_labels(tool: Any) -> list[str]:
+    """'Aérographe + Pinceau (non précisé)' -> ['Aérographe', 'Pinceau (non précisé)']."""
+    if not tool:
+        return []
+    raw = tool if isinstance(tool, list) else re.split(r"\s+\+\s+|\s*/\s*", str(tool))
+    out: list[str] = []
+    for part in raw:
+        part = str(part).strip()
+        if not part or part.lower() in _NOT_PAINTING_TOOLS or part.lower().startswith("sans objet"):
+            continue
+        part = part[0].upper() + part[1:]
+        if part.lower() not in {o.lower() for o in out}:
+            out.append(part)
+    return out
+
+
+def tool_icon(tool: Any) -> str:
+    low = " ".join(tool if isinstance(tool, list) else [str(tool or "")]).lower()
+    if low.strip() in _NOT_PAINTING_TOOLS or low.startswith("sans objet"):
+        return "➖"
+    air = "aérographe" in low or "aerographe" in low or "airbrush" in low or "bombe" in low
+    brush = any(k in low for k in ("pinceau", "brossage", "éponge", "eponge", "stipp", "tampon", "q-tip", "coton", "main", "doigt"))
+    if air and brush:
+        return "🎯🖌️"
+    if air:
+        return "🎯"
+    return "🖌️"
+
+
+def _collect_doc_paints(doc: dict[str, Any]) -> list[dict[str, Any]]:
+    out = list(doc.get("paints") or [])
+    for s in doc.get("steps") or []:
+        out.extend(s.get("paints") or [])
+    for piece in doc.get("pieces") or []:
+        out.extend(piece.get("paints") or [])
+        for s in piece.get("steps") or []:
+            out.extend(s.get("paints") or [])
+    return [p for p in out if isinstance(p, dict) and p.get("name")]
+
+
+def _usage_from_steps(steps: list[dict[str, Any]]) -> dict[tuple[str, str], list[str]]:
+    usage: dict[tuple[str, str], list[str]] = {}
+    for s in steps or []:
+        labels = tool_labels(s.get("tool"))
+        if not labels:
+            continue
+        for p in s.get("paints") or []:
+            if not isinstance(p, dict) or not p.get("name"):
+                continue
+            cur = usage.setdefault(_name_key(p.get("brand"), p.get("name")), [])
+            for lab in labels:
+                if lab.lower() not in {c.lower() for c in cur}:
+                    cur.append(lab)
+    # « Pinceau » précisé ailleurs → inutile de garder aussi « Pinceau (non précisé) »
+    for cur in usage.values():
+        sure = {c.lower() for c in cur if "(non précisé" not in c.lower()}
+        cur[:] = [c for c in cur if "(non précisé" not in c.lower() or c.lower().split(" (")[0] not in sure]
+    return usage
+
+
+def set_doc_context(doc: dict[str, Any]) -> None:
+    """Prépare la détection des noms de peintures (liste de la vidéo + paints_db) et l'usage par outil."""
+    vocab: dict[str, str] = {}  # nom (lower) -> hex
+    cased: dict[str, str] = {}  # nom exact -> nom (lower)
+    for p in _collect_doc_paints(doc):
+        h = normalize_hex(p.get("hex"))
+        name = str(p["name"]).strip()
+        if not h or len(name) < 3:
+            continue
+        low = name.lower()
+        if low not in vocab:
+            vocab[low] = h
+            cased[low] = name
+    try:
+        import palette
+
+        for e in palette.db().paints:
+            low = e.name.strip().lower()
+            h = normalize_hex(e.hex)
+            if not h or low in vocab or low in _GENERIC_NAMES or len(low) < 6:
+                continue
+            vocab[low] = h
+            cased[low] = e.name.strip()
+    except Exception:  # pragma: no cover - le rendu reste possible sans le catalogue
+        pass
+    names = sorted(vocab, key=len, reverse=True)
+    regex = None
+    if names:
+        alt = "|".join(re.escape(cased[n]) for n in names)
+        regex = re.compile(
+            rf"(?P<prot>{_PROTECTED_RE})|(?<![\w'’])(?P<name>{alt})(?![\w'’])",
+            re.IGNORECASE,
+        )
+    doc_usage = _usage_from_steps(
+        list(doc.get("steps") or []) + [s for piece in doc.get("pieces") or [] for s in piece.get("steps") or []]
+    )
+    _DOC_CTX.update({"vocab": vocab, "regex": regex, "doc_usage": doc_usage, "cased": cased})
+
+
+_ALREADY_RE = re.compile(r'\s*<span style="display:inline-block[^>]*></span>|\s*`#[0-9A-Fa-f]{6}`')
+
+
+def annotate_paints(text: str | None) -> str:
+    """Ajoute pastille + hex derrière chaque nom de peinture connu (sans double annotation)."""
+    if not text:
+        return text or ""
+    rx = _DOC_CTX.get("regex")
+    if rx is None:
+        return text
+    vocab = _DOC_CTX["vocab"]
+    cased = _DOC_CTX.get("cased", {})
+    last: dict[str, int] = {}
+
+    def repl(m: re.Match) -> str:
+        if m.group("prot") is not None:
+            return m.group(0)
+        raw = m.group("name")
+        low = raw.lower()
+        if low not in vocab:
+            return raw
+        # noms courts (≤ 5 lettres) : casse exacte exigée (évite « buff » le verbe)
+        if (len(low) <= 5 or low in _GENERIC_NAMES) and raw != cased.get(low, raw):
+            return raw
+        pre = m.string[max(0, m.start() - 14):m.start()].lower().rstrip(' «"\'“')
+        if pre.endswith(("vidéo", "video", "série", "course", "épisode")):
+            return raw  # titre de vidéo/série, pas une peinture
+        if _ALREADY_RE.match(m.string, m.end()):
+            return raw
+        if low in last and m.start() - last[low] < 90:
+            return raw
+        last[low] = m.end()
+        return f"{raw} {inline_swatch(vocab[low])}"
+
+    return rx.sub(repl, text)
+
+
+def application_for(p: dict[str, Any], scope_usage: dict[tuple[str, str], list[str]] | None = None) -> str:
+    explicit = p.get("application")
+    if explicit:
+        return explicit if isinstance(explicit, str) else " · ".join(explicit)
+    key = _name_key(p.get("brand"), p.get("name"))
+    for usage in (scope_usage or {}, _DOC_CTX.get("doc_usage") or {}):
+        if key in usage and usage[key]:
+            return " · ".join(usage[key])
+    # secours : même nom, autre marque
+    for usage in (scope_usage or {}, _DOC_CTX.get("doc_usage") or {}):
+        for (b, n), labs in usage.items():
+            if n == key[1] and labs:
+                return " · ".join(labs)
+    return "—"
+
+
+def paint_table(paints: list[dict[str, Any]], scope_steps: list[dict[str, Any]] | None = None) -> str:
     from palette import table_row
 
     if not paints:
         return "_Aucune peinture identifiée._\n"
+    scope_usage = _usage_from_steps(scope_steps or [])
     lines = [
-        "| Swatch | Marque | Nom | Type | Hex | Possédée | À acheter |",
-        "| --- | --- | --- | --- | --- | --- | --- |",
+        "| Swatch | Marque | Nom | Type | Application | Hex | Possédée | À acheter |",
+        "| --- | --- | --- | --- | --- | --- | --- | --- |",
     ]
     for p in paints:
         name = p.get("name") or "—"
         brand = p.get("brand") or "—"
         typ = type_link(p.get("type"))
         lines.append(table_row([
-            swatch(p.get("hex")), brand, name, typ, hex_link(p.get("hex")),
+            swatch(p.get("hex")), brand, name, typ, application_for(p, scope_usage), hex_link(p.get("hex")),
             owned_mark(p.get("brand"), p.get("name")),
             wishlist_mark(p.get("brand"), p.get("name")),
         ]))
@@ -262,14 +455,18 @@ def paint_table(paints: list[dict[str, Any]]) -> str:
 
 
 def _paint_label(paints) -> str:
+    """Liste « Marque Nom ▮ #HEX » (pastille + hex toujours visibles)."""
     if not paints:
         return ""
-    if paints and isinstance(paints[0], dict):
-        return ", ".join(
-            " ".join(filter(None, [p.get("brand"), p.get("name"), f"({p['mix']})" if p.get("mix") else ""]))
-            for p in paints
-        )
-    return ", ".join(str(p) for p in paints)
+    out = []
+    for p in paints:
+        if isinstance(p, dict):
+            label = " ".join(filter(None, [p.get("brand"), p.get("name"), f"({p['mix']})" if p.get("mix") else ""]))
+            sw = inline_swatch(p.get("hex"))
+            out.append(f"{label} {sw}".strip() if sw else label)
+        else:
+            out.append(str(p))
+    return ", ".join(out)
 
 
 def detailed_steps_table(steps: list[dict[str, Any]]) -> str:
@@ -278,13 +475,15 @@ def detailed_steps_table(steps: list[dict[str, Any]]) -> str:
         return "_Pas d'étapes détaillées._\n"
     rich = any(
         s.get("title") or s.get("dilution") or s.get("tools") or s.get("duration") or s.get("tips") or s.get("paints")
+        or s.get("tool")
         for s in steps
     )
     if not rich:
-        lines = ["| # | Temps | Étape |", "| --- | --- | --- |"]
+        lines = ["| # | Temps | Application | Étape |", "| --- | --- | --- | --- |"]
         for s in steps:
             lines.append(
-                f"| {s.get('order', '')} | {s.get('timestamp') or '—'} | {s.get('text') or s.get('title') or ''} |"
+                f"| {s.get('order', '')} | {s.get('timestamp') or '—'} | {s.get('tool') or '—'} | "
+                f"{annotate_paints(s.get('text') or s.get('title') or '')} |"
             )
         return "\n".join(lines) + "\n"
 
@@ -298,8 +497,17 @@ def detailed_steps_table(steps: list[dict[str, Any]]) -> str:
         if ts:
             head += f" — _{ts}_"
         lines = [head, ""]
+        tool = s.get("tool")
+        if tool:
+            tool_txt = tool if isinstance(tool, str) else " + ".join(tool)
+            line = f"{tool_icon(tool)} **{tool_txt}**"
+            if s.get("tool_detail"):
+                line += f" — {annotate_paints(s['tool_detail'])}"
+            lines += [line, ""]
+        else:
+            lines += ["🖌️ **Application : (non précisé)**", ""]
         if s.get("text"):
-            lines += [s["text"].rstrip(), ""]
+            lines += [annotate_paints(s["text"].rstrip()), ""]
         paints = _paint_label(s.get("paints") or [])
         tools = s.get("tools") or []
         tools_txt = ", ".join(tools) if isinstance(tools, list) else str(tools)
@@ -307,9 +515,9 @@ def detailed_steps_table(steps: list[dict[str, Any]]) -> str:
         if paints:
             meta.append(f"- **Peintures :** {paints}")
         if s.get("dilution"):
-            meta.append(f"- **Dilution / médium :** {s['dilution']}")
+            meta.append(f"- **Dilution / médium :** {annotate_paints(s['dilution'])}")
         if tools_txt:
-            meta.append(f"- **Outils :** {tools_txt}")
+            meta.append(f"- **Outils :** {annotate_paints(tools_txt)}")
         if s.get("duration"):
             meta.append(f"- **Durée / attente :** {s['duration']}")
         if meta:
@@ -318,7 +526,7 @@ def detailed_steps_table(steps: list[dict[str, Any]]) -> str:
         if tips:
             lines.append("- **Astuces / précautions :**")
             for tip in tips:
-                lines.append(f"  - {tip}")
+                lines.append(f"  - {annotate_paints(tip)}")
             lines.append("")
         blocks.append("\n".join(lines).rstrip())
     return "\n\n".join(blocks) + "\n"
@@ -442,6 +650,7 @@ def render_video_note(doc: dict[str, Any]) -> str:
         fm_fields["thumbnail"] = cover
     fm = frontmatter(fm_fields)
 
+    set_doc_context(doc)
     youtube_url = doc.get("url") or f"https://www.youtube.com/watch?v={vid}"
     parts = [
         fm,
@@ -489,7 +698,7 @@ def render_video_note(doc: dict[str, Any]) -> str:
         return "\n".join(parts).rstrip() + "\n"
 
     if doc.get("overview"):
-        parts += ["## Vue d'ensemble", "", doc["overview"].rstrip(), ""]
+        parts += ["## Vue d'ensemble", "", annotate_paints(doc["overview"].rstrip()), ""]
 
     if doc.get("chapters"):
         parts += ["## Chapitres", ""]
@@ -513,9 +722,9 @@ def render_video_note(doc: dict[str, Any]) -> str:
             name = piece.get("name") or piece.get("id") or "Pièce"
             parts += [f"## {name}", ""]
             if piece.get("description"):
-                parts += [piece["description"].rstrip(), ""]
+                parts += [annotate_paints(piece["description"].rstrip()), ""]
             if piece.get("paints"):
-                parts += ["### Peintures utilisées", "", paint_table(piece["paints"])]
+                parts += ["### Peintures utilisées", "", paint_table(piece["paints"], piece.get("steps") or [])]
             if piece.get("tools"):
                 parts += ["### Outils", "", "- " + "\n- ".join(piece["tools"]), ""]
             parts += ["### Plan étape par étape", "", detailed_steps_table(piece.get("steps") or [])]
@@ -531,7 +740,7 @@ def render_video_note(doc: dict[str, Any]) -> str:
         for c in comments:
             ts = f"**{c['timestamp']}** — " if c.get("timestamp") else ""
             who = f" _(pièce : {c['piece']})_" if c.get("piece") else ""
-            parts.append(f"- {ts}{c.get('text', '')}{who}")
+            parts.append(f"- {ts}{annotate_paints(c.get('text', ''))}{who}")
         parts.append("")
 
     if doc.get("tools"):

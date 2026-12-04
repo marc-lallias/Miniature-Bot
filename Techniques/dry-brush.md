@@ -27,6 +27,7 @@ Dans [[Videos/Huiles - 3 techniques de fondu (bleu vs vert)]], le « scrubbing o
 ## Vidéos qui utilisent cette technique
 
 - [[Videos/Knight Lancer House Malinax en army painting (squelette gras, armure filtrée à l'huile)]]
+- [[Videos/Rouille, vert-de-gris et décomposition — recettes faciles de weathering]]
 - [[Videos/Plasma en 3 étapes sans aéro (Zero Skill)]]
 - [[Videos/Huiles - 3 techniques de fondu (bleu vs vert)]]
 <!-- END GENERATED -->

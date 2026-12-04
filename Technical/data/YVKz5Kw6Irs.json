@@ -119,7 +119,8 @@
       "duration": null,
       "tips": [
         "La démo commence après cette base : avoir les bobines déjà couvertes en Baharroth Blue."
-      ]
+      ],
+      "tool": "Sans objet (base déjà en place)"
     },
     {
       "order": 2,
@@ -145,7 +146,9 @@
       "tips": [
         "Recommandation d'outils : « soft round dry brushes », en particulier les Model Drybrush de Rosemary & Co ; n'importe quel équivalent convient (1:21–1:31).",
         "OSL du véhicule : « very subtle because this is quite far away backwards from the glow so we don't have to do a lot » (2:07–2:18)."
-      ]
+      ],
+      "tool": "Brossage à sec",
+      "tool_detail": "Sans aérographe (tout le tutoriel est au pinceau)."
     },
     {
       "order": 3,
@@ -179,7 +182,8 @@
       "tips": [
         "La même méthode fonctionne en infanterie comme sur un gros modèle (2:28–2:36).",
         "Ne pas tout recouvrir : le Temple Guard Blue doit rester visible en bas des spires (2:51)."
-      ]
+      ],
+      "tool": "Brossage à sec"
     },
     {
       "order": 4,
@@ -215,7 +219,8 @@
       "tips": [
         "Ne pas utiliser ses beaux pinceaux : « I'm not using my nice brushes with this […] using some synthetic ones because this is not nice for your brushes » (4:03–4:11).",
         "Les débordements sur une arête s'effacent au diluant « as if they were never there » (4:44)."
-      ]
+      ],
+      "tool": "Pinceau"
     },
     {
       "order": 5,
@@ -256,7 +261,8 @@
       "duration": "Séchage complet après le lissage (5:26–5:32).",
       "tips": [
         "Le pinceau doit être presque sec de diluant : « look at how very little thinner there is there you don't want this dripping » (4:52–5:01)."
-      ]
+      ],
+      "tool": "Pinceau"
     },
     {
       "order": 6,
@@ -281,7 +287,8 @@
       "duration": null,
       "tips": [
         "Uniquement si la bobine a des « sharp corners » comme sur le modèle de la démo."
-      ]
+      ],
+      "tool": "Pinceau"
     }
   ],
   "pieces": [
@@ -366,7 +373,8 @@
           "dilution": null,
           "tools": [],
           "duration": null,
-          "tips": []
+          "tips": [],
+          "tool": "Sans objet (base déjà en place)"
         },
         {
           "order": 2,
@@ -389,7 +397,9 @@
             "Pinceau à sec rond et souple."
           ],
           "duration": null,
-          "tips": []
+          "tips": [],
+          "tool": "Brossage à sec",
+          "tool_detail": "Sans aérographe (tout le tutoriel est au pinceau)."
         },
         {
           "order": 3,
@@ -415,7 +425,8 @@
           "tips": [
             "Plus la surface est loin de la lueur, moins on en met (2:15–2:18).",
             "Un OSL rouge est renvoyé à une autre vidéo (lien en haut à droite, 0:58–1:06), pas traité ici."
-          ]
+          ],
+          "tool": "Brossage à sec"
         },
         {
           "order": 4,
@@ -440,7 +451,8 @@
           "duration": null,
           "tips": [
             "Valable aussi sur les armes d'infanterie (2:28–2:36)."
-          ]
+          ],
+          "tool": "Brossage à sec"
         },
         {
           "order": 5,
@@ -483,7 +495,8 @@
           "tips": [
             "Corrigeable tant que c'est de l'huile : diluant et on recommence (4:20–4:28, 4:44).",
             "Pratique en série : « by the time you end doing this this will already be dry » (5:17–5:26)."
-          ]
+          ],
+          "tool": "Pinceau"
         },
         {
           "order": 6,
@@ -508,7 +521,8 @@
           "duration": null,
           "tips": [
             "Optionnel, en plus des trois étapes principales."
-          ]
+          ],
+          "tool": "Pinceau"
         }
       ]
     }

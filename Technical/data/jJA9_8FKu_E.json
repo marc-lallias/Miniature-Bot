@@ -100,7 +100,8 @@
       "name": "Hull Red",
       "code": "70.985",
       "hex": "#4A2018",
-      "mention_context": "Dit « we just based it out in the whole red » (6:47). ASR probable pour « Hull Red » (nom courant, souvent Vallejo Model Color 70.985). Marque non dite explicitement — inféré. Hex approximatif."
+      "mention_context": "Dit « we just based it out in the whole red » (6:47). ASR probable pour « Hull Red » (nom courant, souvent Vallejo Model Color 70.985). Marque non dite explicitement — inféré. Hex approximatif.",
+      "application": "Non précisé (base déjà posée avant la vidéo)"
     },
     {
       "brand": null,
@@ -108,7 +109,8 @@
       "name": "Chipping medium",
       "code": null,
       "hex": null,
-      "mention_context": "« did a layer of chipping medium » (6:56). Marque non dite."
+      "mention_context": "« did a layer of chipping medium » (6:56). Marque non dite.",
+      "application": "Non précisé (étape préalable, vidéo à part)"
     },
     {
       "brand": null,
@@ -116,7 +118,8 @@
       "name": "Vert (non nommé)",
       "code": null,
       "hex": "#3A6A38",
-      "mention_context": "« came back over it with a green » (6:56) par-dessus le chipping medium. Marque et nom exacts non dits."
+      "mention_context": "« came back over it with a green » (6:56) par-dessus le chipping medium. Marque et nom exacts non dits.",
+      "application": "Non précisé (base déjà posée avant la vidéo)"
     },
     {
       "brand": "Abteilung 502",
@@ -196,7 +199,8 @@
       "name": "Mineral spirits (white spirit)",
       "code": null,
       "hex": null,
-      "mention_context": "Diluant pour l'huile à l'aérographe et pour retirer l'excédent (6:03, 7:05–7:46). Aucun rapport de dilution chiffré."
+      "mention_context": "Diluant pour l'huile à l'aérographe et pour retirer l'excédent (6:03, 7:05–7:46). Aucun rapport de dilution chiffré.",
+      "application": "Aérographe (oil and air) · Pinceau"
     }
   ],
   "steps": [
@@ -213,7 +217,8 @@
       "tips": [
         "Ne pas substituer des huiles fine art sans s'attendre à un séchage beaucoup plus long.",
         "« Make sure you're using the Abteilung 502 oils » (11:03) — elles sèchent plus vite que les huiles d'artiste."
-      ]
+      ],
+      "tool": "Sans objet (choix du matériel)"
     },
     {
       "order": 2,
@@ -228,7 +233,8 @@
       "tips": [
         "Le frottis de couche de fondu se fait **directement depuis la palette, sans aucun diluant** (2:21–2:28).",
         "La méthode « oil and air » est la seule, à ce stade, qui utilise des mineral spirits."
-      ]
+      ],
+      "tool": "Sans objet (cadre des techniques)"
     },
     {
       "order": 3,
@@ -243,7 +249,8 @@
       "tips": [
         "Si la teinte d'huile n'est pas juste « right out the tube », la mélanger.",
         "Deux façons de poser cette couche : frottis (scrubbing / dry-brush type) ou huile à l'aérographe."
-      ]
+      ],
+      "tool": "Sans objet (principe)"
     },
     {
       "order": 4,
@@ -269,7 +276,8 @@
       "tips": [
         "Le vernis permet de « work on top of this with different types of mediums ».",
         "Sans cette barrière, de nouvelles couches d'huile/émail risqueraient de remobiliser le travail précédent (formulation de l'auteur : le clear coat « puts a barrier on that oil »)."
-      ]
+      ],
+      "tool": "Non précisé (aérographe ou pinceau)"
     }
   ],
   "pieces": [
@@ -351,7 +359,8 @@
           "duration": null,
           "tips": [
             "Toujours baser les figurines en acrylique avant la couche de fondu à l'huile."
-          ]
+          ],
+          "tool": "Non précisé (aérographe ou pinceau)"
         },
         {
           "order": 2,
@@ -379,7 +388,9 @@
             "L'huile doit être proche de la teinte de la base acrylique ; ici Blue Green sur Thousand Sons Blue.",
             "Sur une teinte identique, la couche est difficile à voir : c'est normal (9:24).",
             "Plus tard (11:03–11:25) il montre à quel point c'est fin : « completely translucent, almost 100% translucent » — viser cette finesse pour un séchage raisonnable."
-          ]
+          ],
+          "tool": "Pinceau",
+          "tool_detail": "Frottis à la palette, sans diluant."
         },
         {
           "order": 3,
@@ -406,7 +417,8 @@
           "tips": [
             "On n'est pas encore dans le détail : technique de couleur de base, de l'intérêt visuel rapide.",
             "On peut à peine voir les taches une fois plumées — c'est le but."
-          ]
+          ],
+          "tool": "Pinceau"
         },
         {
           "order": 4,
@@ -433,7 +445,8 @@
           "tips": [
             "Planifier la palette à l'avance.",
             "Les coulures se jugent après le passage de feathering, pas à l'application brute."
-          ]
+          ],
+          "tool": "Pinceau"
         },
         {
           "order": 5,
@@ -459,7 +472,8 @@
           "tips": [
             "La rouille est esquissée, pas saturée, à ce stade de couleur de base.",
             "Attribution : cette passe vient après le turquoise et le rouge sur la démo en cours ; la pièce verte a ensuite son propre focus rouille plus appuyé (17:40)."
-          ]
+          ],
+          "tool": "Pinceau"
         }
       ]
     },
@@ -475,7 +489,8 @@
           "name": "Hull Red",
           "code": "70.985",
           "hex": "#4A2018",
-          "mention_context": "Dit « we just based it out in the whole red » (6:47). ASR probable pour « Hull Red » (nom courant, souvent Vallejo Model Color 70.985). Marque non dite explicitement — inféré. Hex approximatif."
+          "mention_context": "Dit « we just based it out in the whole red » (6:47). ASR probable pour « Hull Red » (nom courant, souvent Vallejo Model Color 70.985). Marque non dite explicitement — inféré. Hex approximatif.",
+          "application": "Non précisé (base déjà posée avant la vidéo)"
         },
         {
           "brand": null,
@@ -483,7 +498,8 @@
           "name": "Chipping medium",
           "code": null,
           "hex": null,
-          "mention_context": "« did a layer of chipping medium » (6:56). Marque non dite."
+          "mention_context": "« did a layer of chipping medium » (6:56). Marque non dite.",
+          "application": "Non précisé (étape préalable, vidéo à part)"
         },
         {
           "brand": null,
@@ -491,7 +507,8 @@
           "name": "Vert (non nommé)",
           "code": null,
           "hex": "#3A6A38",
-          "mention_context": "« came back over it with a green » (6:56) par-dessus le chipping medium. Marque et nom exacts non dits."
+          "mention_context": "« came back over it with a green » (6:56) par-dessus le chipping medium. Marque et nom exacts non dits.",
+          "application": "Non précisé (base déjà posée avant la vidéo)"
         },
         {
           "brand": "Abteilung 502",
@@ -547,7 +564,8 @@
           "name": "Mineral spirits (white spirit)",
           "code": null,
           "hex": null,
-          "mention_context": "Diluant pour l'huile à l'aérographe et pour retirer l'excédent (6:03, 7:05–7:46). Aucun rapport de dilution chiffré."
+          "mention_context": "Diluant pour l'huile à l'aérographe et pour retirer l'excédent (6:03, 7:05–7:46). Aucun rapport de dilution chiffré.",
+          "application": "Aérographe (oil and air) · Pinceau"
         }
       ],
       "tools": [
@@ -572,7 +590,8 @@
               "name": "Hull Red",
               "code": "70.985",
               "hex": "#4A2018",
-              "mention_context": "Dit « we just based it out in the whole red » (6:47). ASR probable pour « Hull Red » (nom courant, souvent Vallejo Model Color 70.985). Marque non dite explicitement — inféré. Hex approximatif."
+              "mention_context": "Dit « we just based it out in the whole red » (6:47). ASR probable pour « Hull Red » (nom courant, souvent Vallejo Model Color 70.985). Marque non dite explicitement — inféré. Hex approximatif.",
+              "application": "Non précisé (base déjà posée avant la vidéo)"
             },
             {
               "brand": null,
@@ -580,7 +599,8 @@
               "name": "Chipping medium",
               "code": null,
               "hex": null,
-              "mention_context": "« did a layer of chipping medium » (6:56). Marque non dite."
+              "mention_context": "« did a layer of chipping medium » (6:56). Marque non dite.",
+              "application": "Non précisé (étape préalable, vidéo à part)"
             },
             {
               "brand": null,
@@ -588,7 +608,8 @@
               "name": "Vert (non nommé)",
               "code": null,
               "hex": "#3A6A38",
-              "mention_context": "« came back over it with a green » (6:56) par-dessus le chipping medium. Marque et nom exacts non dits."
+              "mention_context": "« came back over it with a green » (6:56) par-dessus le chipping medium. Marque et nom exacts non dits.",
+              "application": "Non précisé (base déjà posée avant la vidéo)"
             }
           ],
           "dilution": "Non précisée (travail déjà fait).",
@@ -599,7 +620,8 @@
           "tips": [
             "« The whole red » : transcription automatique, probablement **Hull Red** (inféré). Marque non dite.",
             "Le vert acrylique n'est pas nommé (marque / teinte exacte inconnues)."
-          ]
+          ],
+          "tool": "Sans objet (étape préalable déjà faite)"
         },
         {
           "order": 2,
@@ -622,7 +644,8 @@
               "name": "Mineral spirits (white spirit)",
               "code": null,
               "hex": null,
-              "mention_context": "Diluant pour l'huile à l'aérographe et pour retirer l'excédent (6:03, 7:05–7:46). Aucun rapport de dilution chiffré."
+              "mention_context": "Diluant pour l'huile à l'aérographe et pour retirer l'excédent (6:03, 7:05–7:46). Aucun rapport de dilution chiffré.",
+              "application": "Aérographe (oil and air) · Pinceau"
             }
           ],
           "dilution": "Mineral spirits « enough to where we can spray them through the airbrush ». Aucun ratio chiffré n'est donné.",
@@ -637,7 +660,9 @@
             "Si on n'a pas l'habitude : diluer d'abord dans un petit récipient, pas directement dans l'aéro (lui le fait à l'œil « I've done this so many times »).",
             "Couleur de l'huile dans l'aéro : non nommée. Consigne générale (5:30) : rapprocher l'huile de la base acrylique — ici un vert proche du vert acrylique (inféré).",
             "Le film brillant à la pulvérisation est « perfectly natural, perfectly fine »."
-          ]
+          ],
+          "tool": "Aérographe",
+          "tool_detail": "« Oil and air » : huile + mineral spirits pulvérisés, puis retrait."
         },
         {
           "order": 3,
@@ -682,7 +707,8 @@
             "Modulation = clarté (plus foncé / plus clair). Filtrage = teinte (ici un bleu très léger).",
             "Le mélange exact des « two » teintes n'est pas nommé.",
             "Le timestamp 03:53 est l'exemple déjà montré en introduction ; le geste est repris dans la démo vers 11:17."
-          ]
+          ],
+          "tool": "Pinceau"
         },
         {
           "order": 4,
@@ -716,7 +742,8 @@
           "tips": [
             "Le vert est volontairement simple pour laisser la place à la rouille.",
             "Blanc/gris dans l'huile = look désaturé / faded."
-          ]
+          ],
+          "tool": "Pinceau"
         },
         {
           "order": 5,
@@ -758,7 +785,8 @@
           "tips": [
             "Sur le vert, la rouille est le sujet principal, pas un simple accent.",
             "Bien séparer : première rouille en **huile** avant vernis ; couches secondaires en **émail** après le clear coat."
-          ]
+          ],
+          "tool": "Pinceau"
         }
       ]
     },
@@ -832,7 +860,8 @@
           "duration": null,
           "tips": [
             "Adapter la taille du pinceau à l'échelle du modèle."
-          ]
+          ],
+          "tool": "Pinceau"
         },
         {
           "order": 2,
@@ -860,7 +889,8 @@
           "tips": [
             "Creux d'abord, puis on ressort — le contraste se construit ainsi.",
             "L'huile offre « complete control » : on peut toujours en retirer."
-          ]
+          ],
+          "tool": "Pinceau"
         }
       ]
     }

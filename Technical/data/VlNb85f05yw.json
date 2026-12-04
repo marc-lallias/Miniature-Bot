@@ -21,7 +21,8 @@
       "name": "Plaguebearer Flesh",
       "code": null,
       "hex": "#8A9A4A",
-      "mention_context": "Liste officielle « Paints Used » dans la description YouTube (GW)."
+      "mention_context": "Liste officielle « Paints Used » dans la description YouTube (GW).",
+      "application": "Pinceau (non précisé)"
     },
     {
       "brand": "Citadel",
@@ -29,7 +30,8 @@
       "name": "Karak Stone",
       "code": null,
       "hex": "#BB9D73",
-      "mention_context": "Liste officielle « Paints Used » (GW, Layer)."
+      "mention_context": "Liste officielle « Paints Used » (GW, Layer).",
+      "application": "Pinceau (non précisé)"
     },
     {
       "brand": "Citadel",
@@ -37,7 +39,8 @@
       "name": "Wyldwood",
       "code": null,
       "hex": "#3A2010",
-      "mention_context": "Liste officielle « Paints Used » (GW)."
+      "mention_context": "Liste officielle « Paints Used » (GW).",
+      "application": "Pinceau (non précisé)"
     },
     {
       "brand": "Citadel",
@@ -45,7 +48,8 @@
       "name": "Thondia Brown",
       "code": null,
       "hex": "#5A3018",
-      "mention_context": "Liste officielle « Paints Used » (GW)."
+      "mention_context": "Liste officielle « Paints Used » (GW).",
+      "application": "Pinceau (non précisé)"
     },
     {
       "brand": "Citadel",
@@ -53,7 +57,8 @@
       "name": "Garaghak's Sewer",
       "code": null,
       "hex": "#5A4020",
-      "mention_context": "Liste officielle « Paints Used » (GW — « Garaghaks Sewer » dans la description)."
+      "mention_context": "Liste officielle « Paints Used » (GW — « Garaghaks Sewer » dans la description).",
+      "application": "Pinceau (non précisé)"
     },
     {
       "brand": "Citadel",
@@ -61,7 +66,8 @@
       "name": "Skeleton Horde",
       "code": null,
       "hex": "#C8B898",
-      "mention_context": "Liste officielle « Paints Used » (GW)."
+      "mention_context": "Liste officielle « Paints Used » (GW).",
+      "application": "Pinceau (non précisé)"
     },
     {
       "brand": "Vallejo Model Color",
@@ -69,7 +75,8 @@
       "name": "Deck Tan",
       "code": "70.986",
       "hex": "#C8C0A8",
-      "mention_context": "Liste officielle « Paints Used » (VMC)."
+      "mention_context": "Liste officielle « Paints Used » (VMC).",
+      "application": "Pinceau (non précisé)"
     },
     {
       "brand": "Vallejo Model Color",
@@ -77,7 +84,8 @@
       "name": "Olive Drab",
       "code": "70.887",
       "hex": "#4A5A32",
-      "mention_context": "Liste officielle « Paints Used » (VMC)."
+      "mention_context": "Liste officielle « Paints Used » (VMC).",
+      "application": "Pinceau (non précisé)"
     },
     {
       "brand": "Vallejo Model Color",
@@ -85,7 +93,8 @@
       "name": "Black",
       "code": "70.950",
       "hex": "#000000",
-      "mention_context": "Liste officielle « Paints Used » (VMC)."
+      "mention_context": "Liste officielle « Paints Used » (VMC).",
+      "application": "Pinceau (non précisé)"
     },
     {
       "brand": "Scale75",
@@ -93,7 +102,8 @@
       "name": "Gobi Brown",
       "code": null,
       "hex": "#A07840",
-      "mention_context": "Liste officielle « Paints Used » (S75)."
+      "mention_context": "Liste officielle « Paints Used » (S75).",
+      "application": "Pinceau (non précisé)"
     }
   ],
   "steps": [],
@@ -142,7 +152,9 @@
           "dilution": null,
           "tools": [],
           "duration": "environ 9 min de démonstration",
-          "tips": []
+          "tips": [],
+          "tool": "Pinceau (non précisé)",
+          "tool_detail": "Chapitre sans transcription : application non vérifiée (aucune mention d'aérographe dans la description)."
         }
       ]
     },
@@ -163,7 +175,9 @@
           "dilution": null,
           "tools": [],
           "duration": "environ 3 min",
-          "tips": []
+          "tips": [],
+          "tool": "Pinceau (non précisé)",
+          "tool_detail": "Chapitre sans transcription : application non vérifiée (aucune mention d'aérographe dans la description)."
         }
       ]
     },
@@ -184,7 +198,9 @@
           "dilution": null,
           "tools": [],
           "duration": "environ 7 min",
-          "tips": []
+          "tips": [],
+          "tool": "Pinceau (non précisé)",
+          "tool_detail": "Chapitre sans transcription : application non vérifiée (aucune mention d'aérographe dans la description)."
         },
         {
           "order": 2,
@@ -195,7 +211,8 @@
           "dilution": null,
           "tools": [],
           "duration": null,
-          "tips": []
+          "tips": [],
+          "tool": "Sans objet (bilan)"
         }
       ]
     }

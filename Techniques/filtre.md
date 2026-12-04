@@ -23,5 +23,6 @@ D'après la même vidéo : le **filtrage** se distingue de la modulation. La mod
 
 - [[Videos/Knight Lancer House Malinax en army painting (squelette gras, armure filtrée à l'huile)]]
 - [[Videos/Filtre à points d'huile et pin wash - Cult of Paint]]
+- [[Videos/Rouille, vert-de-gris et décomposition — recettes faciles de weathering]]
 - [[Videos/Huiles - 3 techniques de fondu (bleu vs vert)]]
 <!-- END GENERATED -->
